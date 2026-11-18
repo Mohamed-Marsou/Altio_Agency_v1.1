@@ -1,9 +1,441 @@
 [
   {
+    "slug": "halfway-cafe",
+    "vibe": "store",
+    "art": "store",
+    "featured": true,
+    "status": "live",
+    "url": "halfway-caffe.vercel.app/en/",
+    "category": "stores",
+    "tag": "Commande café",
+    "title": "halfway coffee",
+    "featuredTitle": "halfway : commandez à l'avance, récupérez en 8 minutes",
+    "teaser": "Un site de café de spécialité où l'on commande depuis son téléphone, on paie au retrait et on trouve sa commande prête.",
+    "result": "Commande à l'avance, sans file",
+    "stats": [
+      {
+        "value": "20",
+        "label": "produits, filtrables"
+      },
+      {
+        "value": "3",
+        "label": "façons de commander"
+      },
+      {
+        "value": "3",
+        "label": "langues"
+      }
+    ],
+    "case": {
+      "heroTitle": "halfway,",
+      "heroAccent": "commandez à l'avance, récupérez en 8 minutes.",
+      "heroLead": "Un café de spécialité et sandwicherie à Tanger qui voulait faire disparaître la file. Nous avons créé un site de commande qui marche dans le navigateur, sans application à installer.",
+      "liveSince": "En ligne",
+      "facts": {
+        "client": "Café de spécialité",
+        "service": "Site de commande en ligne",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Un bon café, une file à la porte",
+        "lead": "Les clients voulaient leur café vite et l'équipe voulait rester à la machine.",
+        "pains": [
+          "Commandes prises une par une au comptoir",
+          "Impossible de commander à l'avance pendant une pause",
+          "Pas de moyen simple de fidéliser les habitués"
+        ],
+        "notes": [
+          "File d'attente",
+          "Comptoir seulement",
+          "Pas de fidélité"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons appris le menu, les heures de pointe et la façon dont l'équipe travaille."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un design chaleureux et appétissant, avec le menu au premier plan."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Création",
+          "text": "Un menu en direct avec filtres, panier, créneaux de retrait et commande à table."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Lancement",
+          "text": "En ligne sur son propre lien, en anglais, français et arabe."
+        }
+      ],
+      "built": [
+        {
+          "title": "Commande au retrait",
+          "text": "Choisissez un créneau, payez au retrait et recevez un message quand c'est prêt.",
+          "visual": "cart"
+        },
+        {
+          "title": "Commande à table",
+          "text": "Scannez un QR code, commandez, l'équipe vous apporte tout.",
+          "visual": "admin"
+        },
+        {
+          "title": "WhatsApp et club fidélité",
+          "text": "Commandez par message, et la 8e tasse est offerte avec un simple numéro de téléphone.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Commande en ligne",
+            "value": 0
+          },
+          {
+            "label": "Commande à table",
+            "value": 0
+          },
+          {
+            "label": "Fidélité des habitués",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Commande en ligne",
+            "value": 100
+          },
+          {
+            "label": "Commande à table",
+            "value": 100
+          },
+          {
+            "label": "Fidélité des habitués",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "~8 min",
+          "label": "Délai de retrait affiché",
+          "note": "Visible avant de commander"
+        },
+        {
+          "value": "3",
+          "label": "Façons de commander",
+          "note": "Retrait, table, WhatsApp"
+        },
+        {
+          "value": "0",
+          "label": "Application à installer",
+          "note": "Fonctionne dans le navigateur"
+        }
+      ],
+      "quote": {
+        "text": "Commandez à l'avance. Récupérez en 8 minutes.",
+        "by": "La promesse du site en ligne"
+      }
+    }
+  },
+  {
+    "slug": "bus-tours-morocco",
+    "vibe": "app",
+    "art": "app",
+    "featured": false,
+    "status": "live",
+    "url": "web-ten-delta-83.vercel.app/en/",
+    "category": "apps",
+    "tag": "Voyages et boutique photo",
+    "title": "Theo Hartley, voyages à travers le Maroc",
+    "featuredTitle": "",
+    "teaser": "Des voyages en bus en petit groupe avec réservation de places, et une boutique photo qui vend tirages et fichiers haute définition.",
+    "result": "Réservation et boutique sur un seul site",
+    "stats": [
+      {
+        "value": "12",
+        "label": "places par voyage"
+      },
+      {
+        "value": "4",
+        "label": "départs ouverts"
+      },
+      {
+        "value": "3",
+        "label": "langues"
+      }
+    ],
+    "case": {
+      "heroTitle": "Theo Hartley,",
+      "heroAccent": "le chemin le plus long à travers le Maroc.",
+      "heroLead": "Un conducteur, bâtisseur et photographe qui mène des voyages en petit groupe dans un bus scolaire rénové. Il lui fallait un seul site pour réserver les places et vendre ses photos.",
+      "liveSince": "En ligne",
+      "facts": {
+        "client": "Voyagiste et photographe",
+        "service": "Site de réservation et boutique photo",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Deux activités et aucun endroit pour elles",
+        "lead": "Places et photos se vendaient par message, et l'histoire du bus se perdait.",
+        "pains": [
+          "Disponibilités suivies à la main",
+          "Aucun endroit sûr pour vendre les photos",
+          "Histoire et itinéraire difficiles à partager"
+        ],
+        "notes": [
+          "Places à la main",
+          "Pas de boutique",
+          "Histoire perdue"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons appris les itinéraires, le bus et la façon dont les voyages sont réservés et payés."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un style d'atlas de terrain : cartes, planches et la route elle-même."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Création",
+          "text": "Des départs avec places en direct, une option de 48 h, des comptes et une boutique photo."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Lancement",
+          "text": "En ligne sur son propre lien, en anglais, français et arabe."
+        }
+      ],
+      "built": [
+        {
+          "title": "Départs avec places en direct",
+          "text": "Chaque voyage affiche les places restantes et le prix, et une place peut être bloquée 48 heures.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Une boutique photo",
+          "text": "Aperçu avec filigrane, achat, puis fichier haute définition propre reçu par email.",
+          "visual": "cart"
+        },
+        {
+          "title": "Un compte pour tout",
+          "text": "Réservations et commandes photo réunies dans un seul compte vérifié.",
+          "visual": "admin"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Réservation en ligne",
+            "value": 0
+          },
+          {
+            "label": "Vente de photos",
+            "value": 0
+          },
+          {
+            "label": "Histoire du bus et itinéraire",
+            "value": 20
+          }
+        ],
+        "after": [
+          {
+            "label": "Réservation en ligne",
+            "value": 100
+          },
+          {
+            "label": "Vente de photos",
+            "value": 100
+          },
+          {
+            "label": "Histoire du bus et itinéraire",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "12",
+          "label": "Places par voyage",
+          "note": "Affichées en direct"
+        },
+        {
+          "value": "48 h",
+          "label": "Option sur une place",
+          "note": "Le temps de régler l'acompte"
+        },
+        {
+          "value": "2",
+          "label": "Activités, un seul site",
+          "note": "Voyages et boutique photo"
+        }
+      ],
+      "quote": {
+        "text": "Je ne suis jamais pressé ici. La route montre son meilleur visage à celui qui attend.",
+        "by": "Theo Hartley, sur le site en ligne"
+      }
+    }
+  },
+  {
+    "slug": "ibn-battouta-school",
+    "vibe": "managed",
+    "art": "managed",
+    "featured": false,
+    "status": "live",
+    "url": "groupe-scolaire-ibn-battouta.vercel.app",
+    "category": "websites",
+    "tag": "Site d'école",
+    "title": "Groupe Scolaire Ibn Battouta",
+    "featuredTitle": "",
+    "teaser": "Un site d'école privée en trois langues avec programmes, demande de visite et admissions par WhatsApp.",
+    "result": "Admission en un message",
+    "stats": [
+      {
+        "value": "4",
+        "label": "niveaux"
+      },
+      {
+        "value": "5",
+        "label": "langues enseignées"
+      },
+      {
+        "value": "3",
+        "label": "langues du site"
+      }
+    ],
+    "case": {
+      "heroTitle": "Ibn Battouta,",
+      "heroAccent": "enraciné à Tanger, ouvert sur le monde.",
+      "heroLead": "Une école privée de la maternelle au baccalauréat qui voulait que les parents la comprennent en quelques minutes et demandent une visite sans effort.",
+      "liveSince": "En ligne",
+      "facts": {
+        "client": "École privée, Tanger",
+        "service": "Site d'école",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Les parents décident vite",
+        "lead": "Les familles comparent les écoles sur leur téléphone et veulent des réponses avant d'appeler.",
+        "pains": [
+          "Programmes difficiles à trouver par âge",
+          "Aucun moyen simple de demander une visite",
+          "Des familles arabophones, francophones et anglophones, un site dans une seule langue"
+        ],
+        "notes": [
+          "Difficile à parcourir",
+          "Pas de visites",
+          "Une seule langue"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons appris les niveaux, les langues et ce que les parents demandent d'abord."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un design calme et lumineux, à l'image du campus."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Création",
+          "text": "Programmes par âge, pages robotique et inclusion, admissions et demandes de visite."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Lancement",
+          "text": "En ligne sur son propre lien, en français, anglais et arabe."
+        }
+      ],
+      "built": [
+        {
+          "title": "Programmes par âge",
+          "text": "Maternelle, primaire, collège et lycée, chacun avec sa page.",
+          "visual": "listing"
+        },
+        {
+          "title": "Visites et admissions",
+          "text": "Les parents demandent une visite ou une admission en un message, sur WhatsApp.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Robotique et inclusion",
+          "text": "Horaires des ateliers et accompagnement des besoins particuliers faciles à trouver.",
+          "visual": "calendar"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Programmes par âge",
+            "value": 20
+          },
+          {
+            "label": "Demande de visite en ligne",
+            "value": 0
+          },
+          {
+            "label": "Site en 3 langues",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Programmes par âge",
+            "value": 100
+          },
+          {
+            "label": "Demande de visite en ligne",
+            "value": 100
+          },
+          {
+            "label": "Site en 3 langues",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "4",
+          "label": "Niveaux, de 3 à 17 ans",
+          "note": "Chacun avec sa page"
+        },
+        {
+          "value": "3",
+          "label": "Langues du site",
+          "note": "Français, anglais, arabe"
+        },
+        {
+          "value": "1 message",
+          "label": "Pour demander une visite",
+          "note": "Par WhatsApp"
+        }
+      ],
+      "quote": {
+        "text": "Enracinés à Tanger, ouverts sur le monde.",
+        "by": "La devise de l'école, sur le site en ligne"
+      }
+    }
+  },
+  {
     "slug": "atlas-immo",
     "vibe": "estate",
     "art": "estate",
-    "featured": true,
+    "featured": false,
     "status": "live",
     "url": "atlasimmo.ma",
     "category": "apps",
@@ -13,43 +445,134 @@
     "teaser": "Une refonte complète avec espace d’administration des annonces, demandes par WhatsApp et SEO local.",
     "result": "×3 demandes en 4 mois",
     "stats": [
-      { "value": "×3", "label": "demandes en 4 mois" },
-      { "value": "5 sem.", "label": "du design à la mise en ligne" },
-      { "value": "96", "label": "vitesse mobile" }
+      {
+        "value": "×3",
+        "label": "demandes en 4 mois"
+      },
+      {
+        "value": "5 sem.",
+        "label": "du design à la mise en ligne"
+      },
+      {
+        "value": "96",
+        "label": "vitesse mobile"
+      }
     ],
     "case": {
       "heroTitle": "Atlas Immo,",
       "heroAccent": "l’agence que l’on appelle en premier.",
       "heroLead": "Une agence immobilière de Tanger coincée derrière un modèle dépassé. Nous avons refait son apparence, sa rapidité et sa façon de recevoir les demandes.",
       "liveSince": "En ligne depuis mars 2026",
-      "facts": { "client": "Agence immobilière", "service": "Applications et plateformes web", "timeline": "5 semaines", "stack": "Next.js · Node.js · SQL" },
+      "facts": {
+        "client": "Agence immobilière",
+        "service": "Applications et plateformes web",
+        "timeline": "5 semaines",
+        "stack": "Next.js · Node.js · SQL"
+      },
       "problem": {
         "title": "Une bonne agence cachée derrière un mauvais site",
         "lead": "Les acheteurs jugeaient l’agence en quelques secondes, et le site leur donnait des raisons de partir.",
-        "pains": ["Lent sur téléphone, 7,8 secondes pour afficher les annonces", "Pas de bouton WhatsApp, pas d’étape suivante claire", "Annonces mises à jour en modifiant le code, donc rarement mises à jour"],
-        "notes": ["7,8 s de chargement", "Look de modèle", "Pas de WhatsApp"]
+        "pains": [
+          "Lent sur téléphone, 7,8 secondes pour afficher les annonces",
+          "Pas de bouton WhatsApp, pas d’étape suivante claire",
+          "Annonces mises à jour en modifiant le code, donc rarement mises à jour"
+        ],
+        "notes": [
+          "7,8 s de chargement",
+          "Look de modèle",
+          "Pas de WhatsApp"
+        ]
       },
       "journey": [
-        { "when": "Semaine 1", "title": "Découvrir", "text": "Nous avons appris à connaître l’agence, ses acheteurs et ses concurrents dans la ville." },
-        { "when": "Sous 72 h", "title": "Design gratuit", "text": "Une page d’accueil sur mesure dans Figma. Le propriétaire l’a validée avant de payer." },
-        { "when": "Semaines 2 à 4", "title": "Construire", "text": "Un code propre, un espace d’administration des annonces et des demandes par WhatsApp, avec des modifications gratuites." },
-        { "when": "Semaine 5", "title": "Lancer et grandir", "text": "En ligne, suivi et vérifié après 14 jours. Puis des améliorations mensuelles." }
+        {
+          "when": "Semaine 1",
+          "title": "Découvrir",
+          "text": "Nous avons appris à connaître l’agence, ses acheteurs et ses concurrents dans la ville."
+        },
+        {
+          "when": "Sous 72 h",
+          "title": "Design gratuit",
+          "text": "Une page d’accueil sur mesure dans Figma. Le propriétaire l’a validée avant de payer."
+        },
+        {
+          "when": "Semaines 2 à 4",
+          "title": "Construire",
+          "text": "Un code propre, un espace d’administration des annonces et des demandes par WhatsApp, avec des modifications gratuites."
+        },
+        {
+          "when": "Semaine 5",
+          "title": "Lancer et grandir",
+          "text": "En ligne, suivi et vérifié après 14 jours. Puis des améliorations mensuelles."
+        }
       ],
       "built": [
-        { "title": "Des annonces que l’on peut filtrer", "text": "Recherche par quartier, surface et prix, pensée pour un pouce sur un téléphone.", "visual": "listing" },
-        { "title": "Une administration que l’équipe utilise", "text": "Ajouter, modifier et dépublier des annonces en quelques minutes, sans développeur.", "visual": "admin" },
-        { "title": "Des demandes en un clic", "text": "Chaque annonce ouvre une conversation WhatsApp avec le bien déjà nommé.", "visual": "whatsapp" }
+        {
+          "title": "Des annonces que l’on peut filtrer",
+          "text": "Recherche par quartier, surface et prix, pensée pour un pouce sur un téléphone.",
+          "visual": "listing"
+        },
+        {
+          "title": "Une administration que l’équipe utilise",
+          "text": "Ajouter, modifier et dépublier des annonces en quelques minutes, sans développeur.",
+          "visual": "admin"
+        },
+        {
+          "title": "Des demandes en un clic",
+          "text": "Chaque annonce ouvre une conversation WhatsApp avec le bien déjà nommé.",
+          "visual": "whatsapp"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Vitesse mobile", "value": 38 }, { "label": "Visibilité de recherche", "value": 22 }, { "label": "Demandes mensuelles", "value": 12 }],
-        "after": [{ "label": "Vitesse mobile", "value": 96 }, { "label": "Visibilité de recherche", "value": 81 }, { "label": "Demandes mensuelles", "value": 36 }]
+        "before": [
+          {
+            "label": "Vitesse mobile",
+            "value": 38
+          },
+          {
+            "label": "Visibilité de recherche",
+            "value": 22
+          },
+          {
+            "label": "Demandes mensuelles",
+            "value": 12
+          }
+        ],
+        "after": [
+          {
+            "label": "Vitesse mobile",
+            "value": 96
+          },
+          {
+            "label": "Visibilité de recherche",
+            "value": 81
+          },
+          {
+            "label": "Demandes mensuelles",
+            "value": 36
+          }
+        ]
       },
       "results": [
-        { "value": "×3", "label": "Plus de demandes", "note": "Mesuré sur 4 mois" },
-        { "value": "96", "label": "Score de vitesse mobile", "note": "Contre 38 avant" },
-        { "value": "1 jour", "label": "Pour publier une annonce", "note": "Une semaine auparavant, via un développeur" }
+        {
+          "value": "×3",
+          "label": "Plus de demandes",
+          "note": "Mesuré sur 4 mois"
+        },
+        {
+          "value": "96",
+          "label": "Score de vitesse mobile",
+          "note": "Contre 38 avant"
+        },
+        {
+          "value": "1 jour",
+          "label": "Pour publier une annonce",
+          "note": "Une semaine auparavant, via un développeur"
+        }
       ],
-      "quote": { "text": "Les clients nous écrivent maintenant depuis l’annonce elle-même. Nous ne perdons plus de prospects à cause d’un site lent.", "by": "Propriétaire, Atlas Immo" }
+      "quote": {
+        "text": "Les clients nous écrivent maintenant depuis l’annonce elle-même. Nous ne perdons plus de prospects à cause d’un site lent.",
+        "by": "Propriétaire, Atlas Immo"
+      }
     }
   },
   {
@@ -71,34 +594,116 @@
       "heroAccent": "une boutique qui vend pendant qu’elle dort.",
       "heroLead": "Une boutique de vêtements qui vivait de messages Instagram. Nous lui avons donné un magasin où les clients peuvent parcourir, choisir une taille et payer.",
       "liveSince": "En ligne depuis janvier 2026",
-      "facts": { "client": "Boutique de vêtements", "service": "Boutiques en ligne", "timeline": "4 semaines", "stack": "Next.js · Node.js · SQL" },
+      "facts": {
+        "client": "Boutique de vêtements",
+        "service": "Boutiques en ligne",
+        "timeline": "4 semaines",
+        "stack": "Next.js · Node.js · SQL"
+      },
       "problem": {
         "title": "Chaque vente commençait par une longue discussion",
         "lead": "Les clients demandaient tailles et prix par message, et beaucoup abandonnaient avant de commander.",
-        "pains": ["Prix et stock vivaient dans le téléphone de la propriétaire", "Les commandes étaient écrites sur papier et souvent perdues", "Impossible de vendre quand la boutique était fermée"],
-        "notes": ["Messages seulement", "Pas d’info de stock", "Fermé = pas de ventes"]
+        "pains": [
+          "Prix et stock vivaient dans le téléphone de la propriétaire",
+          "Les commandes étaient écrites sur papier et souvent perdues",
+          "Impossible de vendre quand la boutique était fermée"
+        ],
+        "notes": [
+          "Messages seulement",
+          "Pas d’info de stock",
+          "Fermé = pas de ventes"
+        ]
       },
       "journey": [
-        { "when": "Semaine 1", "title": "Découvrir", "text": "Nous avons cartographié le catalogue, les tailles et la façon dont les clients aiment payer." },
-        { "when": "Sous 72 h", "title": "Design gratuit", "text": "Une page d’accueil lumineuse centrée sur les produits, et une page produit, dans Figma." },
-        { "when": "Semaines 2 à 3", "title": "Construire", "text": "Catalogue, panier, paiement et une liste de commandes que la propriétaire gère seule." },
-        { "when": "Semaine 4", "title": "Lancer et grandir", "text": "En ligne avec une première collection chargée et des photos optimisées pour les téléphones." }
+        {
+          "when": "Semaine 1",
+          "title": "Découvrir",
+          "text": "Nous avons cartographié le catalogue, les tailles et la façon dont les clients aiment payer."
+        },
+        {
+          "when": "Sous 72 h",
+          "title": "Design gratuit",
+          "text": "Une page d’accueil lumineuse centrée sur les produits, et une page produit, dans Figma."
+        },
+        {
+          "when": "Semaines 2 à 3",
+          "title": "Construire",
+          "text": "Catalogue, panier, paiement et une liste de commandes que la propriétaire gère seule."
+        },
+        {
+          "when": "Semaine 4",
+          "title": "Lancer et grandir",
+          "text": "En ligne avec une première collection chargée et des photos optimisées pour les téléphones."
+        }
       ],
       "built": [
-        { "title": "Un catalogue à l’image de la marque", "text": "De grandes photos, des tailles et un stock clairs, qui se chargent vite avec les données mobiles.", "visual": "listing" },
-        { "title": "Un paiement en trois clics", "text": "Panier, coordonnées de livraison et paiement, sans rien de plus à apprendre.", "visual": "cart" },
-        { "title": "Des commandes sous contrôle", "text": "Chaque commande arrive dans une liste, prête à être préparée et suivie.", "visual": "admin" }
+        {
+          "title": "Un catalogue à l’image de la marque",
+          "text": "De grandes photos, des tailles et un stock clairs, qui se chargent vite avec les données mobiles.",
+          "visual": "listing"
+        },
+        {
+          "title": "Un paiement en trois clics",
+          "text": "Panier, coordonnées de livraison et paiement, sans rien de plus à apprendre.",
+          "visual": "cart"
+        },
+        {
+          "title": "Des commandes sous contrôle",
+          "text": "Chaque commande arrive dans une liste, prête à être préparée et suivie.",
+          "visual": "admin"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Vitesse mobile", "value": 41 }, { "label": "Commandes sans discussion", "value": 0 }, { "label": "Produits en ligne", "value": 10 }],
-        "after": [{ "label": "Vitesse mobile", "value": 94 }, { "label": "Commandes sans discussion", "value": 70 }, { "label": "Produits en ligne", "value": 100 }]
+        "before": [
+          {
+            "label": "Vitesse mobile",
+            "value": 41
+          },
+          {
+            "label": "Commandes sans discussion",
+            "value": 0
+          },
+          {
+            "label": "Produits en ligne",
+            "value": 10
+          }
+        ],
+        "after": [
+          {
+            "label": "Vitesse mobile",
+            "value": 94
+          },
+          {
+            "label": "Commandes sans discussion",
+            "value": 70
+          },
+          {
+            "label": "Produits en ligne",
+            "value": 100
+          }
+        ]
       },
       "results": [
-        { "value": "70%", "label": "Commandes sans discussion", "note": "Les clients paient seuls" },
-        { "value": "94", "label": "Score de vitesse mobile", "note": "Contre 41 avant" },
-        { "value": "24/7", "label": "Heures de vente", "note": "Même quand la boutique est fermée" }
+        {
+          "value": "70%",
+          "label": "Commandes sans discussion",
+          "note": "Les clients paient seuls"
+        },
+        {
+          "value": "94",
+          "label": "Score de vitesse mobile",
+          "note": "Contre 41 avant"
+        },
+        {
+          "value": "24/7",
+          "label": "Heures de vente",
+          "note": "Même quand la boutique est fermée"
+        }
       ],
-      "quote": { "text": "J’ajoute une nouvelle pièce en quelques minutes et elle est en vente le jour même.", "by": "Propriétaire, Nour Boutique" }
+      "quote": {
+        "text": "J’ajoute une nouvelle pièce en quelques minutes et elle est en vente le jour même.",
+        "by": "Propriétaire, Nour Boutique"
+      }
     }
   },
   {
@@ -120,34 +725,116 @@
       "heroAccent": "fini l’agenda papier.",
       "heroLead": "Une clinique très occupée qui fonctionnait avec un agenda papier et un téléphone qui sonne. Nous avons construit un outil de réservation et de file d’attente que toute l’équipe utilise.",
       "liveSince": "Projet privé, utilisé en interne",
-      "facts": { "client": "Clinique médicale", "service": "Applications et plateformes web", "timeline": "7 semaines", "stack": "React · Node.js · SQL" },
+      "facts": {
+        "client": "Clinique médicale",
+        "service": "Applications et plateformes web",
+        "timeline": "7 semaines",
+        "stack": "React · Node.js · SQL"
+      },
       "problem": {
         "title": "L’accueil était le goulot d’étranglement",
         "lead": "Chaque réservation passait par un appel, et les doubles réservations étaient fréquentes.",
-        "pains": ["Rendez-vous notés dans un agenda papier", "Doubles réservations et aucun rappel", "Aucune vue sur les personnes qui attendent en ce moment"],
-        "notes": ["Agenda papier", "Doubles réservations", "Pas de rappels"]
+        "pains": [
+          "Rendez-vous notés dans un agenda papier",
+          "Doubles réservations et aucun rappel",
+          "Aucune vue sur les personnes qui attendent en ce moment"
+        ],
+        "notes": [
+          "Agenda papier",
+          "Doubles réservations",
+          "Pas de rappels"
+        ]
       },
       "journey": [
-        { "when": "Semaines 1 à 2", "title": "Découvrir", "text": "Nous nous sommes assis à l’accueil et avons suivi une journée complète de réservations." },
-        { "when": "Sous 72 h", "title": "Design gratuit", "text": "Une interface calme et très contrastée, conçue pour un accueil chargé." },
-        { "when": "Semaines 3 à 6", "title": "Construire", "text": "Réservation, file d’attente des patients, rappels et rôles avec connexion sécurisée." },
-        { "when": "Semaine 7", "title": "Lancer et grandir", "text": "Déploiement salle par salle, avec formation et support dès le premier jour." }
+        {
+          "when": "Semaines 1 à 2",
+          "title": "Découvrir",
+          "text": "Nous nous sommes assis à l’accueil et avons suivi une journée complète de réservations."
+        },
+        {
+          "when": "Sous 72 h",
+          "title": "Design gratuit",
+          "text": "Une interface calme et très contrastée, conçue pour un accueil chargé."
+        },
+        {
+          "when": "Semaines 3 à 6",
+          "title": "Construire",
+          "text": "Réservation, file d’attente des patients, rappels et rôles avec connexion sécurisée."
+        },
+        {
+          "when": "Semaine 7",
+          "title": "Lancer et grandir",
+          "text": "Déploiement salle par salle, avec formation et support dès le premier jour."
+        }
       ],
       "built": [
-        { "title": "Une vue du jour où vit l’accueil", "text": "Chaque rendez-vous et qui attend, sur un seul écran.", "visual": "calendar" },
-        { "title": "Des rappels par message", "text": "Les patients sont rappelés automatiquement, donc moins d’absences.", "visual": "whatsapp" },
-        { "title": "Rôles et accès sécurisé", "text": "L’accueil, les médecins et la direction voient chacun ce dont ils ont besoin.", "visual": "admin" }
+        {
+          "title": "Une vue du jour où vit l’accueil",
+          "text": "Chaque rendez-vous et qui attend, sur un seul écran.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Des rappels par message",
+          "text": "Les patients sont rappelés automatiquement, donc moins d’absences.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Rôles et accès sécurisé",
+          "text": "L’accueil, les médecins et la direction voient chacun ce dont ils ont besoin.",
+          "visual": "admin"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Réservations par téléphone", "value": 100 }, { "label": "Rendez-vous manqués", "value": 30 }, { "label": "Temps pour réserver", "value": 70 }],
-        "after": [{ "label": "Réservations par téléphone", "value": 40 }, { "label": "Rendez-vous manqués", "value": 12 }, { "label": "Temps pour réserver", "value": 20 }]
+        "before": [
+          {
+            "label": "Réservations par téléphone",
+            "value": 100
+          },
+          {
+            "label": "Rendez-vous manqués",
+            "value": 30
+          },
+          {
+            "label": "Temps pour réserver",
+            "value": 70
+          }
+        ],
+        "after": [
+          {
+            "label": "Réservations par téléphone",
+            "value": 40
+          },
+          {
+            "label": "Rendez-vous manqués",
+            "value": 12
+          },
+          {
+            "label": "Temps pour réserver",
+            "value": 20
+          }
+        ]
       },
       "results": [
-        { "value": "−60%", "label": "Appels pour réserver", "note": "Les patients réservent en ligne" },
-        { "value": "−55%", "label": "Rendez-vous manqués", "note": "Grâce aux rappels" },
-        { "value": "0", "label": "Doubles réservations", "note": "Depuis le lancement" }
+        {
+          "value": "−60%",
+          "label": "Appels pour réserver",
+          "note": "Les patients réservent en ligne"
+        },
+        {
+          "value": "−55%",
+          "label": "Rendez-vous manqués",
+          "note": "Grâce aux rappels"
+        },
+        {
+          "value": "0",
+          "label": "Doubles réservations",
+          "note": "Depuis le lancement"
+        }
       ],
-      "quote": { "text": "L’accueil a enfin le temps de s’occuper des personnes qui sont devant lui.", "by": "Directeur, Clinique Tanger" }
+      "quote": {
+        "text": "L’accueil a enfin le temps de s’occuper des personnes qui sont devant lui.",
+        "by": "Directeur, Clinique Tanger"
+      }
     }
   },
   {
@@ -169,34 +856,116 @@
       "heroAccent": "pris en charge, mois après mois.",
       "heroLead": "Un café avec un beau menu et pas de temps pour les sites web. Nous avons construit le site, puis repris définitivement la partie technique.",
       "liveSince": "En ligne depuis octobre 2025",
-      "facts": { "client": "Café et restaurant", "service": "Gestion complète", "timeline": "3 semaines, puis mensuel", "stack": "Next.js · Hébergement inclus" },
+      "facts": {
+        "client": "Café et restaurant",
+        "service": "Gestion complète",
+        "timeline": "3 semaines, puis mensuel",
+        "stack": "Next.js · Hébergement inclus"
+      },
       "problem": {
         "title": "Un site dont personne n’avait le temps de s’occuper",
         "lead": "L’ancien site affichait le menu de l’été dernier et se cassait après chaque mise à jour.",
-        "pains": ["Menu et prix périmés depuis des mois", "Hébergement et mises à jour dont personne n’était responsable", "Personne à appeler quand il tombait en panne"],
-        "notes": ["Ancien menu", "Page cassée", "Pas de support"]
+        "pains": [
+          "Menu et prix périmés depuis des mois",
+          "Hébergement et mises à jour dont personne n’était responsable",
+          "Personne à appeler quand il tombait en panne"
+        ],
+        "notes": [
+          "Ancien menu",
+          "Page cassée",
+          "Pas de support"
+        ]
       },
       "journey": [
-        { "when": "Semaine 1", "title": "Découvrir", "text": "Nous avons appris le rythme du menu : saisons, plats du jour et horaires d’ouverture." },
-        { "when": "Sous 72 h", "title": "Design gratuit", "text": "Une page d’accueil et une page de menu chaleureuses et appétissantes dans Figma." },
-        { "when": "Semaines 2 à 3", "title": "Construire", "text": "Un site de menu rapide avec réservations WhatsApp et Google Maps." },
-        { "when": "À partir de la semaine 4", "title": "Gestion complète", "text": "Nous gérons l’hébergement, les mises à jour et une amélioration mensuelle." }
+        {
+          "when": "Semaine 1",
+          "title": "Découvrir",
+          "text": "Nous avons appris le rythme du menu : saisons, plats du jour et horaires d’ouverture."
+        },
+        {
+          "when": "Sous 72 h",
+          "title": "Design gratuit",
+          "text": "Une page d’accueil et une page de menu chaleureuses et appétissantes dans Figma."
+        },
+        {
+          "when": "Semaines 2 à 3",
+          "title": "Construire",
+          "text": "Un site de menu rapide avec réservations WhatsApp et Google Maps."
+        },
+        {
+          "when": "À partir de la semaine 4",
+          "title": "Gestion complète",
+          "text": "Nous gérons l’hébergement, les mises à jour et une amélioration mensuelle."
+        }
       ],
       "built": [
-        { "title": "Un menu toujours à jour", "text": "Les changements de saison sont faits par nous, en général sous un jour.", "visual": "listing" },
-        { "title": "Réservations sur WhatsApp", "text": "Un clic pour réserver une table, avec la date déjà remplie.", "visual": "whatsapp" },
-        { "title": "Un rapport mensuel en mots simples", "text": "Ce qui a changé, comment cela a performé et ce qui vient ensuite.", "visual": "report" }
+        {
+          "title": "Un menu toujours à jour",
+          "text": "Les changements de saison sont faits par nous, en général sous un jour.",
+          "visual": "listing"
+        },
+        {
+          "title": "Réservations sur WhatsApp",
+          "text": "Un clic pour réserver une table, avec la date déjà remplie.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Un rapport mensuel en mots simples",
+          "text": "Ce qui a changé, comment cela a performé et ce qui vient ensuite.",
+          "visual": "report"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Fraîcheur du menu", "value": 15 }, { "label": "Vitesse mobile", "value": 44 }, { "label": "Réservations en ligne", "value": 5 }],
-        "after": [{ "label": "Fraîcheur du menu", "value": 100 }, { "label": "Vitesse mobile", "value": 95 }, { "label": "Réservations en ligne", "value": 60 }]
+        "before": [
+          {
+            "label": "Fraîcheur du menu",
+            "value": 15
+          },
+          {
+            "label": "Vitesse mobile",
+            "value": 44
+          },
+          {
+            "label": "Réservations en ligne",
+            "value": 5
+          }
+        ],
+        "after": [
+          {
+            "label": "Fraîcheur du menu",
+            "value": 100
+          },
+          {
+            "label": "Vitesse mobile",
+            "value": 95
+          },
+          {
+            "label": "Réservations en ligne",
+            "value": 60
+          }
+        ]
       },
       "results": [
-        { "value": "1 jour", "label": "Pour changer le menu", "note": "Des mois auparavant" },
-        { "value": "99,9%", "label": "Disponibilité", "note": "Surveillée chaque mois" },
-        { "value": "60%", "label": "Réservations en ligne", "note": "Surtout via WhatsApp" }
+        {
+          "value": "1 jour",
+          "label": "Pour changer le menu",
+          "note": "Des mois auparavant"
+        },
+        {
+          "value": "99,9%",
+          "label": "Disponibilité",
+          "note": "Surveillée chaque mois"
+        },
+        {
+          "value": "60%",
+          "label": "Réservations en ligne",
+          "note": "Surtout via WhatsApp"
+        }
       ],
-      "quote": { "text": "Nous envoyons un message, et le site est mis à jour. C’est tout ce que nous voulions.", "by": "Propriétaire, Café Médina" }
+      "quote": {
+        "text": "Nous envoyons un message, et le site est mis à jour. C’est tout ce que nous voulions.",
+        "by": "Propriétaire, Café Médina"
+      }
     }
   }
 ]

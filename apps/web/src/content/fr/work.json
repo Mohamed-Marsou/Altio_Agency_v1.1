@@ -6,25 +6,25 @@
   "previewLabel": "Aperçu du projet",
   "items": [
     {
-      "id": "real-estate",
-      "tag": "Immobilier",
-      "title": "Site d’agence immobilière",
-      "meta": "Next.js · 2026 · ×3 demandes",
-      "href": "/work/atlas-immo/"
+      "id": "halfway-cafe",
+      "tag": "Commande café",
+      "title": "halfway coffee",
+      "meta": "Next.js · 2026 · Commande sans file",
+      "href": "/work/halfway-cafe/"
     },
     {
-      "id": "clothing-shop",
-      "tag": "E-commerce",
-      "title": "Boutique de vêtements",
-      "meta": "Next.js · 2026 · Des commandes dès le premier jour",
-      "href": "/work/nour-boutique/"
+      "id": "bus-tours-morocco",
+      "tag": "Voyages et boutique",
+      "title": "Theo Hartley, voyages au Maroc",
+      "meta": "Next.js · 2026 · Réservation et boutique photo",
+      "href": "/work/bus-tours-morocco/"
     },
     {
-      "id": "clinic",
-      "tag": "Santé",
-      "title": "Site de réservation pour clinique",
-      "meta": "React · 2026 · −60 % d’appels de réservation",
-      "href": "/work/clinique-tanger/"
+      "id": "ibn-battouta-school",
+      "tag": "Site d'école",
+      "title": "Groupe Scolaire Ibn Battouta",
+      "meta": "Next.js · 2026 · Admission en un message",
+      "href": "/work/ibn-battouta-school/"
     },
     {
       "id": "your-project",

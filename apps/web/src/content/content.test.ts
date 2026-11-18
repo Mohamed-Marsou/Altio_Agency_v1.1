@@ -16,7 +16,7 @@ const TECHNICAL_KEYS = new Set([
 
 // English words that are allowed to stay in a translation (brand and tool names).
 const ALLOWED_SAME =
-  /^(Altio|WhatsApp|Figma|Next\.js|React|Node\.js|WordPress|SQL|NoSQL|\.NET|C#|Java|Kotlin|TypeScript|Spring Boot|Launch|Commerce|Custom|Managed|Google|MVP|SEO|FAQ|Blog|Contact|Pack \d+|E-commerce|Instagram|[\d\s·%×+−.,:/-]+)$/;
+  /^(Altio|WhatsApp|Figma|Next\.js|React|Node\.js|WordPress|SQL|NoSQL|\.NET|C#|Java|Kotlin|TypeScript|Spring Boot|Launch|Commerce|Custom|Managed|Google|MVP|SEO|FAQ|Blog|Contact|Pack \d+|E-commerce|Instagram|Groupe Scolaire Ibn Battouta|[a-z0-9-]+(\.[a-z0-9-]+)+(\/[\w/-]*)?|[\d\s·%×+−.,:/-]+)$/;
 
 // Only the LAST part of the path counts (hero.visual.url is text, projects[0].built[1].visual is a code).
 function isTechnical(trail: string): boolean {
@@ -94,7 +94,7 @@ describe("Arabic text", () => {
     const missing: string[] = [];
     function scan(value: Json, trail: string) {
       if (typeof value === "string") {
-        if (!isTechnical(trail) && value.length > 30 && !/[؀-ۿ]/.test(value)) missing.push(`${trail}: ${value.slice(0, 40)}`);
+        if (!isTechnical(trail) && value.length > 30 && !/[؀-ۿ]/.test(value) && !ALLOWED_SAME.test(value)) missing.push(`${trail}: ${value.slice(0, 40)}`);
       } else if (Array.isArray(value)) {
         value.forEach((v, i) => scan(v, `${trail}[${i}]`));
       } else if (value && typeof value === "object") {

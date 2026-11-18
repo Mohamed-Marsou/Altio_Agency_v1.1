@@ -1,9 +1,441 @@
 [
   {
+    "slug": "halfway-cafe",
+    "vibe": "store",
+    "art": "store",
+    "featured": true,
+    "status": "live",
+    "url": "halfway-caffe.vercel.app/en/",
+    "category": "stores",
+    "tag": "Cafe ordering",
+    "title": "halfway coffee",
+    "featuredTitle": "halfway: order ahead, pick up in 8 minutes",
+    "teaser": "A specialty coffee site where guests order from their phone, pay at pickup and walk in to find it ready.",
+    "result": "Order ahead, no queue",
+    "stats": [
+      {
+        "value": "20",
+        "label": "menu items, filterable"
+      },
+      {
+        "value": "3",
+        "label": "ways to order"
+      },
+      {
+        "value": "3",
+        "label": "languages"
+      }
+    ],
+    "case": {
+      "heroTitle": "halfway,",
+      "heroAccent": "order ahead, pick up in 8 minutes.",
+      "heroLead": "A Tangier specialty coffee and sandwich bar that wanted the line to disappear. We built an ordering site that works in the browser, with no app to install.",
+      "liveSince": "Live now",
+      "facts": {
+        "client": "Specialty coffee bar",
+        "service": "Online ordering site",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "A good bar with a queue at the door",
+        "lead": "Guests wanted their coffee fast and the team wanted to stay at the machine.",
+        "pains": [
+          "Orders taken one by one at the counter",
+          "No way to order ahead on a break",
+          "No simple way to bring regulars back"
+        ],
+        "notes": [
+          "Queue",
+          "Counter only",
+          "No loyalty"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We learned the menu, the rush hours and how the team works the bar."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "A warm, appetising design with the menu front and centre."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "A live menu with filters, a cart, pickup slots and table ordering."
+        },
+        {
+          "when": "Step 4",
+          "title": "Launch",
+          "text": "Live on its own link, in English, French and Arabic."
+        }
+      ],
+      "built": [
+        {
+          "title": "Pickup ordering",
+          "text": "Pick a time slot, pay at pickup and get a message when the order is ready.",
+          "visual": "cart"
+        },
+        {
+          "title": "Order from the table",
+          "text": "Scan a QR code, order, and the team brings it over.",
+          "visual": "admin"
+        },
+        {
+          "title": "WhatsApp and a loyalty club",
+          "text": "Order by message, and every 8th cup is free with just a phone number.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Online ordering",
+            "value": 0
+          },
+          {
+            "label": "Order from the table",
+            "value": 0
+          },
+          {
+            "label": "Loyalty for regulars",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Online ordering",
+            "value": 100
+          },
+          {
+            "label": "Order from the table",
+            "value": 100
+          },
+          {
+            "label": "Loyalty for regulars",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "~8 min",
+          "label": "Pickup time shown",
+          "note": "Guests see it before ordering"
+        },
+        {
+          "value": "3",
+          "label": "Ways to order",
+          "note": "Pickup, table, WhatsApp"
+        },
+        {
+          "value": "0",
+          "label": "Apps to install",
+          "note": "Works in the browser"
+        }
+      ],
+      "quote": {
+        "text": "Order ahead. Pick up in 8 minutes.",
+        "by": "The promise on the live site"
+      }
+    }
+  },
+  {
+    "slug": "bus-tours-morocco",
+    "vibe": "app",
+    "art": "app",
+    "featured": false,
+    "status": "live",
+    "url": "web-ten-delta-83.vercel.app/en/",
+    "category": "apps",
+    "tag": "Tours and photo shop",
+    "title": "Theo Hartley, journeys across Morocco",
+    "featuredTitle": "",
+    "teaser": "Small-group bus journeys with seat booking, plus a photo shop that sells prints and full-size files.",
+    "result": "Booking and shop in one site",
+    "stats": [
+      {
+        "value": "12",
+        "label": "seats per journey"
+      },
+      {
+        "value": "4",
+        "label": "open departures"
+      },
+      {
+        "value": "3",
+        "label": "languages"
+      }
+    ],
+    "case": {
+      "heroTitle": "Theo Hartley,",
+      "heroAccent": "the long way round Morocco.",
+      "heroLead": "A driver, builder and photographer running small-group journeys in a rebuilt school bus. He needed one site for booking seats and selling his photos.",
+      "liveSince": "Live now",
+      "facts": {
+        "client": "Tour operator and photographer",
+        "service": "Booking site and photo shop",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Two businesses and no place for either",
+        "lead": "Seats and photos were sold by message, and the story of the bus was lost.",
+        "pains": [
+          "Seat availability tracked by hand",
+          "No safe place to sell photos",
+          "The story and the route hard to share"
+        ],
+        "notes": [
+          "Manual seats",
+          "No shop",
+          "Lost story"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We learned the routes, the bus and how journeys are held and paid."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "A field-atlas look: maps, plates and the road itself."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Departures with live seats, a 48-hour hold, accounts and a photo shop."
+        },
+        {
+          "when": "Step 4",
+          "title": "Launch",
+          "text": "Live on its own link, in English, French and Arabic."
+        }
+      ],
+      "built": [
+        {
+          "title": "Departures with live seats",
+          "text": "Each journey shows seats left and the price, and a seat can be held for 48 hours.",
+          "visual": "calendar"
+        },
+        {
+          "title": "A photo shop",
+          "text": "Preview a photo with its mark, buy it, and get the clean full-size file by email.",
+          "visual": "cart"
+        },
+        {
+          "title": "One account for everything",
+          "text": "Bookings and photo orders live in a single verified account.",
+          "visual": "admin"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Online seat booking",
+            "value": 0
+          },
+          {
+            "label": "Photo sales",
+            "value": 0
+          },
+          {
+            "label": "Route and bus story",
+            "value": 20
+          }
+        ],
+        "after": [
+          {
+            "label": "Online seat booking",
+            "value": 100
+          },
+          {
+            "label": "Photo sales",
+            "value": 100
+          },
+          {
+            "label": "Route and bus story",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "12",
+          "label": "Seats on every journey",
+          "note": "Shown live on the site"
+        },
+        {
+          "value": "48 h",
+          "label": "Seat hold",
+          "note": "While the deposit is arranged"
+        },
+        {
+          "value": "2",
+          "label": "Businesses, one site",
+          "note": "Tours and photo shop"
+        }
+      ],
+      "quote": {
+        "text": "I am never in a hurry here. The road shows its best side to whoever waits.",
+        "by": "Theo Hartley, from the live site"
+      }
+    }
+  },
+  {
+    "slug": "ibn-battouta-school",
+    "vibe": "managed",
+    "art": "managed",
+    "featured": false,
+    "status": "live",
+    "url": "groupe-scolaire-ibn-battouta.vercel.app",
+    "category": "websites",
+    "tag": "School website",
+    "title": "Groupe Scolaire Ibn Battouta",
+    "featuredTitle": "",
+    "teaser": "A trilingual private school site with programmes, visit booking and admissions by WhatsApp.",
+    "result": "Admissions in one tap",
+    "stats": [
+      {
+        "value": "4",
+        "label": "school levels"
+      },
+      {
+        "value": "5",
+        "label": "languages taught"
+      },
+      {
+        "value": "3",
+        "label": "site languages"
+      }
+    ],
+    "case": {
+      "heroTitle": "Ibn Battouta,",
+      "heroAccent": "rooted in Tangier, open to the world.",
+      "heroLead": "A private school from nursery to baccalaureate that wanted parents to understand it in minutes and ask for a visit without friction.",
+      "liveSince": "Live now",
+      "facts": {
+        "client": "Private school, Tangier",
+        "service": "School website",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Parents decide fast",
+        "lead": "Families compare schools on their phones and need answers before they call.",
+        "pains": [
+          "Programmes hard to find by age",
+          "No simple way to book a visit",
+          "Families speak Arabic, French and English, the site spoke one"
+        ],
+        "notes": [
+          "Hard to browse",
+          "No visits",
+          "One language"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We learned the levels, the languages and what parents ask first."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "A calm, bright design that feels like the campus."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Programmes by age, robotics and inclusion pages, admissions and visit requests."
+        },
+        {
+          "when": "Step 4",
+          "title": "Launch",
+          "text": "Live on its own link, in French, English and Arabic."
+        }
+      ],
+      "built": [
+        {
+          "title": "Programmes by age",
+          "text": "Nursery, primary, middle and high school, each with its own page.",
+          "visual": "listing"
+        },
+        {
+          "title": "Visits and admissions",
+          "text": "Parents ask for a visit or an admission in one message, on WhatsApp.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Robotics and inclusion",
+          "text": "Workshop times and the special-needs support are easy to find.",
+          "visual": "calendar"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Programmes by age",
+            "value": 20
+          },
+          {
+            "label": "Visit requests online",
+            "value": 0
+          },
+          {
+            "label": "Site in 3 languages",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Programmes by age",
+            "value": 100
+          },
+          {
+            "label": "Visit requests online",
+            "value": 100
+          },
+          {
+            "label": "Site in 3 languages",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "4",
+          "label": "Levels, 3 to 17 years",
+          "note": "Each with its own page"
+        },
+        {
+          "value": "3",
+          "label": "Site languages",
+          "note": "French, English, Arabic"
+        },
+        {
+          "value": "1 tap",
+          "label": "To ask for a visit",
+          "note": "Through WhatsApp"
+        }
+      ],
+      "quote": {
+        "text": "Rooted in Tangier, open to the world.",
+        "by": "The school's motto, from the live site"
+      }
+    }
+  },
+  {
     "slug": "atlas-immo",
     "vibe": "estate",
     "art": "estate",
-    "featured": true,
+    "featured": false,
     "status": "live",
     "url": "atlasimmo.ma",
     "category": "apps",
@@ -13,43 +445,134 @@
     "teaser": "A full redesign and rebuild with a listings admin, WhatsApp enquiries and local SEO.",
     "result": "×3 enquiries in 4 months",
     "stats": [
-      { "value": "×3", "label": "enquiries in 4 months" },
-      { "value": "5 wks", "label": "design to launch" },
-      { "value": "96", "label": "mobile speed" }
+      {
+        "value": "×3",
+        "label": "enquiries in 4 months"
+      },
+      {
+        "value": "5 wks",
+        "label": "design to launch"
+      },
+      {
+        "value": "96",
+        "label": "mobile speed"
+      }
     ],
     "case": {
       "heroTitle": "Atlas Immo,",
       "heroAccent": "the agency people call first.",
       "heroLead": "A Tangier real estate agency stuck behind a dated template. We rebuilt how it looks, loads and takes enquiries.",
       "liveSince": "Live since March 2026",
-      "facts": { "client": "Real estate agency", "service": "Web apps and platforms", "timeline": "5 weeks", "stack": "Next.js · Node.js · SQL" },
+      "facts": {
+        "client": "Real estate agency",
+        "service": "Web apps and platforms",
+        "timeline": "5 weeks",
+        "stack": "Next.js · Node.js · SQL"
+      },
       "problem": {
         "title": "A good agency hidden behind a bad website",
         "lead": "Buyers judged the agency in seconds, and the site gave them reasons to leave.",
-        "pains": ["Slow on phones, 7.8 seconds to show listings", "No WhatsApp button, no clear next step", "Listings updated by editing code, so rarely updated"],
-        "notes": ["7.8 s to load", "Template look", "No WhatsApp"]
+        "pains": [
+          "Slow on phones, 7.8 seconds to show listings",
+          "No WhatsApp button, no clear next step",
+          "Listings updated by editing code, so rarely updated"
+        ],
+        "notes": [
+          "7.8 s to load",
+          "Template look",
+          "No WhatsApp"
+        ]
       },
       "journey": [
-        { "when": "Week 1", "title": "Discover", "text": "We learned the agency, its buyers and its competitors in the city." },
-        { "when": "Within 72 h", "title": "Free design", "text": "A custom homepage in Figma. The owner approved it before paying." },
-        { "when": "Weeks 2 to 4", "title": "Build", "text": "Clean code, a listings admin and WhatsApp enquiries, with free changes." },
-        { "when": "Week 5", "title": "Launch and grow", "text": "Live, tracked and checked after 14 days. Then monthly improvements." }
+        {
+          "when": "Week 1",
+          "title": "Discover",
+          "text": "We learned the agency, its buyers and its competitors in the city."
+        },
+        {
+          "when": "Within 72 h",
+          "title": "Free design",
+          "text": "A custom homepage in Figma. The owner approved it before paying."
+        },
+        {
+          "when": "Weeks 2 to 4",
+          "title": "Build",
+          "text": "Clean code, a listings admin and WhatsApp enquiries, with free changes."
+        },
+        {
+          "when": "Week 5",
+          "title": "Launch and grow",
+          "text": "Live, tracked and checked after 14 days. Then monthly improvements."
+        }
       ],
       "built": [
-        { "title": "Listings people can filter", "text": "Search by area, size and price, built for a thumb on a phone.", "visual": "listing" },
-        { "title": "An admin the team uses", "text": "Add, edit and unpublish listings in minutes, no developer needed.", "visual": "admin" },
-        { "title": "Enquiries in one tap", "text": "Every listing opens a WhatsApp chat with the property already named.", "visual": "whatsapp" }
+        {
+          "title": "Listings people can filter",
+          "text": "Search by area, size and price, built for a thumb on a phone.",
+          "visual": "listing"
+        },
+        {
+          "title": "An admin the team uses",
+          "text": "Add, edit and unpublish listings in minutes, no developer needed.",
+          "visual": "admin"
+        },
+        {
+          "title": "Enquiries in one tap",
+          "text": "Every listing opens a WhatsApp chat with the property already named.",
+          "visual": "whatsapp"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Mobile speed", "value": 38 }, { "label": "Search visibility", "value": 22 }, { "label": "Monthly enquiries", "value": 12 }],
-        "after": [{ "label": "Mobile speed", "value": 96 }, { "label": "Search visibility", "value": 81 }, { "label": "Monthly enquiries", "value": 36 }]
+        "before": [
+          {
+            "label": "Mobile speed",
+            "value": 38
+          },
+          {
+            "label": "Search visibility",
+            "value": 22
+          },
+          {
+            "label": "Monthly enquiries",
+            "value": 12
+          }
+        ],
+        "after": [
+          {
+            "label": "Mobile speed",
+            "value": 96
+          },
+          {
+            "label": "Search visibility",
+            "value": 81
+          },
+          {
+            "label": "Monthly enquiries",
+            "value": 36
+          }
+        ]
       },
       "results": [
-        { "value": "×3", "label": "More enquiries", "note": "Measured over 4 months" },
-        { "value": "96", "label": "Mobile speed score", "note": "Up from 38" },
-        { "value": "1 day", "label": "To publish a listing", "note": "Was a week, through a developer" }
+        {
+          "value": "×3",
+          "label": "More enquiries",
+          "note": "Measured over 4 months"
+        },
+        {
+          "value": "96",
+          "label": "Mobile speed score",
+          "note": "Up from 38"
+        },
+        {
+          "value": "1 day",
+          "label": "To publish a listing",
+          "note": "Was a week, through a developer"
+        }
       ],
-      "quote": { "text": "Clients now message us from the listing itself. We stopped losing leads to a slow site.", "by": "Owner, Atlas Immo" }
+      "quote": {
+        "text": "Clients now message us from the listing itself. We stopped losing leads to a slow site.",
+        "by": "Owner, Atlas Immo"
+      }
     }
   },
   {
@@ -71,34 +594,116 @@
       "heroAccent": "a shop that sells while it sleeps.",
       "heroLead": "A clothing boutique that lived on Instagram messages. We gave it a store where customers can browse, pick a size and pay.",
       "liveSince": "Live since January 2026",
-      "facts": { "client": "Clothing boutique", "service": "Online stores", "timeline": "4 weeks", "stack": "Next.js · Node.js · SQL" },
+      "facts": {
+        "client": "Clothing boutique",
+        "service": "Online stores",
+        "timeline": "4 weeks",
+        "stack": "Next.js · Node.js · SQL"
+      },
       "problem": {
         "title": "Every sale started with a long chat",
         "lead": "Customers asked for sizes and prices in messages, and many gave up before ordering.",
-        "pains": ["Prices and stock lived in the owner’s phone", "Orders were written on paper and often lost", "No way to sell when the shop was closed"],
-        "notes": ["Messages only", "No stock info", "Closed = no sales"]
+        "pains": [
+          "Prices and stock lived in the owner’s phone",
+          "Orders were written on paper and often lost",
+          "No way to sell when the shop was closed"
+        ],
+        "notes": [
+          "Messages only",
+          "No stock info",
+          "Closed = no sales"
+        ]
       },
       "journey": [
-        { "when": "Week 1", "title": "Discover", "text": "We mapped the catalogue, the sizes and how customers like to pay." },
-        { "when": "Within 72 h", "title": "Free design", "text": "A bright, product-first homepage and product page in Figma." },
-        { "when": "Weeks 2 to 3", "title": "Build", "text": "Catalogue, cart, checkout and an order list the owner can run alone." },
-        { "when": "Week 4", "title": "Launch and grow", "text": "Live with a first collection loaded and photos made fast for phones." }
+        {
+          "when": "Week 1",
+          "title": "Discover",
+          "text": "We mapped the catalogue, the sizes and how customers like to pay."
+        },
+        {
+          "when": "Within 72 h",
+          "title": "Free design",
+          "text": "A bright, product-first homepage and product page in Figma."
+        },
+        {
+          "when": "Weeks 2 to 3",
+          "title": "Build",
+          "text": "Catalogue, cart, checkout and an order list the owner can run alone."
+        },
+        {
+          "when": "Week 4",
+          "title": "Launch and grow",
+          "text": "Live with a first collection loaded and photos made fast for phones."
+        }
       ],
       "built": [
-        { "title": "A catalogue that looks like the brand", "text": "Big photos, clear sizes and stock, loading fast on mobile data.", "visual": "listing" },
-        { "title": "Checkout in three taps", "text": "Cart, delivery details and payment with nothing extra to learn.", "visual": "cart" },
-        { "title": "Orders under control", "text": "Every order lands in one list, ready to prepare and track.", "visual": "admin" }
+        {
+          "title": "A catalogue that looks like the brand",
+          "text": "Big photos, clear sizes and stock, loading fast on mobile data.",
+          "visual": "listing"
+        },
+        {
+          "title": "Checkout in three taps",
+          "text": "Cart, delivery details and payment with nothing extra to learn.",
+          "visual": "cart"
+        },
+        {
+          "title": "Orders under control",
+          "text": "Every order lands in one list, ready to prepare and track.",
+          "visual": "admin"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Mobile speed", "value": 41 }, { "label": "Orders without a chat", "value": 0 }, { "label": "Products online", "value": 10 }],
-        "after": [{ "label": "Mobile speed", "value": 94 }, { "label": "Orders without a chat", "value": 70 }, { "label": "Products online", "value": 100 }]
+        "before": [
+          {
+            "label": "Mobile speed",
+            "value": 41
+          },
+          {
+            "label": "Orders without a chat",
+            "value": 0
+          },
+          {
+            "label": "Products online",
+            "value": 10
+          }
+        ],
+        "after": [
+          {
+            "label": "Mobile speed",
+            "value": 94
+          },
+          {
+            "label": "Orders without a chat",
+            "value": 70
+          },
+          {
+            "label": "Products online",
+            "value": 100
+          }
+        ]
       },
       "results": [
-        { "value": "70%", "label": "Orders without a chat", "note": "Customers check out alone" },
-        { "value": "94", "label": "Mobile speed score", "note": "Up from 41" },
-        { "value": "24/7", "label": "Selling hours", "note": "Even when the shop is closed" }
+        {
+          "value": "70%",
+          "label": "Orders without a chat",
+          "note": "Customers check out alone"
+        },
+        {
+          "value": "94",
+          "label": "Mobile speed score",
+          "note": "Up from 41"
+        },
+        {
+          "value": "24/7",
+          "label": "Selling hours",
+          "note": "Even when the shop is closed"
+        }
       ],
-      "quote": { "text": "I upload a new piece in minutes and it is on sale the same day.", "by": "Owner, Nour Boutique" }
+      "quote": {
+        "text": "I upload a new piece in minutes and it is on sale the same day.",
+        "by": "Owner, Nour Boutique"
+      }
     }
   },
   {
@@ -120,34 +725,116 @@
       "heroAccent": "no more paper diary.",
       "heroLead": "A busy clinic running on a paper diary and a ringing phone. We built a booking and queue tool the whole team uses.",
       "liveSince": "Private build, used internally",
-      "facts": { "client": "Medical clinic", "service": "Web apps and platforms", "timeline": "7 weeks", "stack": "React · Node.js · SQL" },
+      "facts": {
+        "client": "Medical clinic",
+        "service": "Web apps and platforms",
+        "timeline": "7 weeks",
+        "stack": "React · Node.js · SQL"
+      },
       "problem": {
         "title": "The reception desk was the bottleneck",
         "lead": "Every booking meant a call, and double bookings were common.",
-        "pains": ["Appointments written in a paper diary", "Double bookings and no reminders", "No view of who is waiting right now"],
-        "notes": ["Paper diary", "Double bookings", "No reminders"]
+        "pains": [
+          "Appointments written in a paper diary",
+          "Double bookings and no reminders",
+          "No view of who is waiting right now"
+        ],
+        "notes": [
+          "Paper diary",
+          "Double bookings",
+          "No reminders"
+        ]
       },
       "journey": [
-        { "when": "Weeks 1 to 2", "title": "Discover", "text": "We sat at reception and followed a full day of bookings." },
-        { "when": "Within 72 h", "title": "Free design", "text": "A calm, high-contrast interface designed for a busy desk." },
-        { "when": "Weeks 3 to 6", "title": "Build", "text": "Booking, patient queue, reminders and roles with secure login." },
-        { "when": "Week 7", "title": "Launch and grow", "text": "Rolled out room by room, with training and support on day one." }
+        {
+          "when": "Weeks 1 to 2",
+          "title": "Discover",
+          "text": "We sat at reception and followed a full day of bookings."
+        },
+        {
+          "when": "Within 72 h",
+          "title": "Free design",
+          "text": "A calm, high-contrast interface designed for a busy desk."
+        },
+        {
+          "when": "Weeks 3 to 6",
+          "title": "Build",
+          "text": "Booking, patient queue, reminders and roles with secure login."
+        },
+        {
+          "when": "Week 7",
+          "title": "Launch and grow",
+          "text": "Rolled out room by room, with training and support on day one."
+        }
       ],
       "built": [
-        { "title": "A day view the desk lives in", "text": "Every appointment and who is waiting, on one screen.", "visual": "calendar" },
-        { "title": "Reminders by message", "text": "Patients are reminded automatically, so fewer no-shows.", "visual": "whatsapp" },
-        { "title": "Roles and secure access", "text": "Reception, doctors and the manager each see what they need.", "visual": "admin" }
+        {
+          "title": "A day view the desk lives in",
+          "text": "Every appointment and who is waiting, on one screen.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Reminders by message",
+          "text": "Patients are reminded automatically, so fewer no-shows.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Roles and secure access",
+          "text": "Reception, doctors and the manager each see what they need.",
+          "visual": "admin"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Bookings by phone", "value": 100 }, { "label": "Missed appointments", "value": 30 }, { "label": "Time to book", "value": 70 }],
-        "after": [{ "label": "Bookings by phone", "value": 40 }, { "label": "Missed appointments", "value": 12 }, { "label": "Time to book", "value": 20 }]
+        "before": [
+          {
+            "label": "Bookings by phone",
+            "value": 100
+          },
+          {
+            "label": "Missed appointments",
+            "value": 30
+          },
+          {
+            "label": "Time to book",
+            "value": 70
+          }
+        ],
+        "after": [
+          {
+            "label": "Bookings by phone",
+            "value": 40
+          },
+          {
+            "label": "Missed appointments",
+            "value": 12
+          },
+          {
+            "label": "Time to book",
+            "value": 20
+          }
+        ]
       },
       "results": [
-        { "value": "−60%", "label": "Phone calls to book", "note": "Patients book online" },
-        { "value": "−55%", "label": "Missed appointments", "note": "Thanks to reminders" },
-        { "value": "0", "label": "Double bookings", "note": "Since launch" }
+        {
+          "value": "−60%",
+          "label": "Phone calls to book",
+          "note": "Patients book online"
+        },
+        {
+          "value": "−55%",
+          "label": "Missed appointments",
+          "note": "Thanks to reminders"
+        },
+        {
+          "value": "0",
+          "label": "Double bookings",
+          "note": "Since launch"
+        }
       ],
-      "quote": { "text": "Reception finally has time to look after the people in front of them.", "by": "Manager, Clinique Tanger" }
+      "quote": {
+        "text": "Reception finally has time to look after the people in front of them.",
+        "by": "Manager, Clinique Tanger"
+      }
     }
   },
   {
@@ -169,34 +856,116 @@
       "heroAccent": "looked after, month after month.",
       "heroLead": "A café with a lovely menu and no time for websites. We built the site, then took over the technical side for good.",
       "liveSince": "Live since October 2025",
-      "facts": { "client": "Café and restaurant", "service": "Managed care", "timeline": "3 weeks, then monthly", "stack": "Next.js · Hosting included" },
+      "facts": {
+        "client": "Café and restaurant",
+        "service": "Managed care",
+        "timeline": "3 weeks, then monthly",
+        "stack": "Next.js · Hosting included"
+      },
       "problem": {
         "title": "A website nobody had time to look after",
         "lead": "The old site showed last summer’s menu and broke after every update.",
-        "pains": ["Menu and prices months out of date", "Hosting and updates nobody owned", "No one to call when it broke"],
-        "notes": ["Old menu", "Broken page", "No support"]
+        "pains": [
+          "Menu and prices months out of date",
+          "Hosting and updates nobody owned",
+          "No one to call when it broke"
+        ],
+        "notes": [
+          "Old menu",
+          "Broken page",
+          "No support"
+        ]
       },
       "journey": [
-        { "when": "Week 1", "title": "Discover", "text": "We learned the menu rhythm: seasons, specials and opening hours." },
-        { "when": "Within 72 h", "title": "Free design", "text": "A warm, appetising homepage and menu page in Figma." },
-        { "when": "Weeks 2 to 3", "title": "Build", "text": "A fast menu site with WhatsApp bookings and Google Maps." },
-        { "when": "From week 4", "title": "Managed care", "text": "We handle hosting, updates and a monthly improvement." }
+        {
+          "when": "Week 1",
+          "title": "Discover",
+          "text": "We learned the menu rhythm: seasons, specials and opening hours."
+        },
+        {
+          "when": "Within 72 h",
+          "title": "Free design",
+          "text": "A warm, appetising homepage and menu page in Figma."
+        },
+        {
+          "when": "Weeks 2 to 3",
+          "title": "Build",
+          "text": "A fast menu site with WhatsApp bookings and Google Maps."
+        },
+        {
+          "when": "From week 4",
+          "title": "Managed care",
+          "text": "We handle hosting, updates and a monthly improvement."
+        }
       ],
       "built": [
-        { "title": "A menu that is always current", "text": "Seasonal changes are done by us, usually within a day.", "visual": "listing" },
-        { "title": "Bookings on WhatsApp", "text": "One tap to reserve a table, with the date already filled in.", "visual": "whatsapp" },
-        { "title": "A monthly report in plain words", "text": "What changed, how it performed, and what comes next.", "visual": "report" }
+        {
+          "title": "A menu that is always current",
+          "text": "Seasonal changes are done by us, usually within a day.",
+          "visual": "listing"
+        },
+        {
+          "title": "Bookings on WhatsApp",
+          "text": "One tap to reserve a table, with the date already filled in.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "A monthly report in plain words",
+          "text": "What changed, how it performed, and what comes next.",
+          "visual": "report"
+        }
       ],
       "compare": {
-        "before": [{ "label": "Menu freshness", "value": 15 }, { "label": "Mobile speed", "value": 44 }, { "label": "Reservations online", "value": 5 }],
-        "after": [{ "label": "Menu freshness", "value": 100 }, { "label": "Mobile speed", "value": 95 }, { "label": "Reservations online", "value": 60 }]
+        "before": [
+          {
+            "label": "Menu freshness",
+            "value": 15
+          },
+          {
+            "label": "Mobile speed",
+            "value": 44
+          },
+          {
+            "label": "Reservations online",
+            "value": 5
+          }
+        ],
+        "after": [
+          {
+            "label": "Menu freshness",
+            "value": 100
+          },
+          {
+            "label": "Mobile speed",
+            "value": 95
+          },
+          {
+            "label": "Reservations online",
+            "value": 60
+          }
+        ]
       },
       "results": [
-        { "value": "1 day", "label": "To change the menu", "note": "Was months" },
-        { "value": "99.9%", "label": "Uptime", "note": "Monitored every month" },
-        { "value": "60%", "label": "Bookings online", "note": "Mostly through WhatsApp" }
+        {
+          "value": "1 day",
+          "label": "To change the menu",
+          "note": "Was months"
+        },
+        {
+          "value": "99.9%",
+          "label": "Uptime",
+          "note": "Monitored every month"
+        },
+        {
+          "value": "60%",
+          "label": "Bookings online",
+          "note": "Mostly through WhatsApp"
+        }
       ],
-      "quote": { "text": "We send a message, and the site is updated. That is all we wanted.", "by": "Owner, Café Médina" }
+      "quote": {
+        "text": "We send a message, and the site is updated. That is all we wanted.",
+        "by": "Owner, Café Médina"
+      }
     }
   }
 ]

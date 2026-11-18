@@ -6,25 +6,25 @@
   "previewLabel": "معاينة المشروع",
   "items": [
     {
-      "id": "real-estate",
-      "tag": "عقارات",
-      "title": "موقع وكالة عقارية",
-      "meta": "Next.js · 2026 · ×3 طلبات",
-      "href": "/work/atlas-immo/"
+      "id": "halfway-cafe",
+      "tag": "طلب القهوة",
+      "title": "هالفواي كوفي",
+      "meta": "Next.js · 2026 · اطلب مسبقاً بلا طابور",
+      "href": "/work/halfway-cafe/"
     },
     {
-      "id": "clothing-shop",
-      "tag": "تجارة إلكترونية",
-      "title": "متجر ملابس",
-      "meta": "Next.js · 2026 · طلبات منذ اليوم الأول",
-      "href": "/work/nour-boutique/"
+      "id": "bus-tours-morocco",
+      "tag": "رحلات ومتجر",
+      "title": "ثيو هارتلي، رحلات المغرب",
+      "meta": "Next.js · 2026 · حجز ومتجر صور",
+      "href": "/work/bus-tours-morocco/"
     },
     {
-      "id": "clinic",
-      "tag": "الصحة",
-      "title": "موقع حجز لعيادة",
-      "meta": "React · 2026 · −60% من مكالمات الحجز",
-      "href": "/work/clinique-tanger/"
+      "id": "ibn-battouta-school",
+      "tag": "موقع مدرسة",
+      "title": "مجموعة مدارس ابن بطوطة",
+      "meta": "Next.js · 2026 · التسجيل برسالة واحدة",
+      "href": "/work/ibn-battouta-school/"
     },
     {
       "id": "your-project",

@@ -81,8 +81,8 @@ describe("dev API: posts", () => {
 describe("dev API: projects", () => {
   it("lists projects and refuses to delete one linked from the home page", async () => {
     const list = await call("GET", "/api/projects");
-    expect((list.body as { items: unknown[] }).items).toHaveLength(4);
-    const refused = await call("DELETE", "/api/projects/atlas-immo");
+    expect((list.body as { items: unknown[] }).items).toHaveLength(7);
+    const refused = await call("DELETE", "/api/projects/halfway-cafe");
     expect(refused.status).toBe(409);
     expect(errorOf(refused).code).toBe("IN_USE");
   });

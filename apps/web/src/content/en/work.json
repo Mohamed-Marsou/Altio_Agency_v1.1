@@ -6,25 +6,25 @@
   "previewLabel": "Project preview",
   "items": [
     {
-      "id": "real-estate",
-      "tag": "Real estate",
-      "title": "Real estate agency website",
-      "meta": "Next.js · 2026 · ×3 enquiries",
-      "href": "/work/atlas-immo/"
+      "id": "halfway-cafe",
+      "tag": "Cafe ordering",
+      "title": "Halfway coffee",
+      "meta": "Next.js · 2026 · Order ahead, no queue",
+      "href": "/work/halfway-cafe/"
     },
     {
-      "id": "clothing-shop",
-      "tag": "E-commerce",
-      "title": "Clothing shop",
-      "meta": "Next.js · 2026 · Orders from day one",
-      "href": "/work/nour-boutique/"
+      "id": "bus-tours-morocco",
+      "tag": "Tours and shop",
+      "title": "Theo Hartley, Morocco journeys",
+      "meta": "Next.js · 2026 · Booking and photo shop",
+      "href": "/work/bus-tours-morocco/"
     },
     {
-      "id": "clinic",
-      "tag": "Healthcare",
-      "title": "Clinic booking website",
-      "meta": "React · 2026 · −60% booking calls",
-      "href": "/work/clinique-tanger/"
+      "id": "ibn-battouta-school",
+      "tag": "School website",
+      "title": "Groupe Scolaire Ibn Battouta",
+      "meta": "Next.js · 2026 · Admissions in one tap",
+      "href": "/work/ibn-battouta-school/"
     },
     {
       "id": "your-project",

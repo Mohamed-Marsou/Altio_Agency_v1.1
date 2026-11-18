@@ -154,17 +154,17 @@ describe("projects: create, update, delete", () => {
 
   it("creates, updates and deletes a project", () => {
     store.projects.create(sample());
-    expect(store.projects.list()).toHaveLength(5);
+    expect(store.projects.list()).toHaveLength(8);
     const created = store.projects.get("new-project")!;
     store.projects.update("new-project", { ...created, i18n: { ...created.i18n, ar: { ...created.i18n.ar, title: "مشروع جديد" } } });
     expect(readList("ar", "projects").find((p) => p.slug === "new-project")?.title).toBe("مشروع جديد");
     store.projects.remove("new-project");
-    expect(store.projects.list()).toHaveLength(4);
+    expect(store.projects.list()).toHaveLength(7);
   });
 
   it("refuses to delete a project that the home page links to", () => {
-    expect(() => store.projects.remove("atlas-immo")).toThrowError(/Selected work/);
-    expect(store.projects.get("atlas-immo")).toBeDefined();
+    expect(() => store.projects.remove("halfway-cafe")).toThrowError(/Selected work/);
+    expect(store.projects.get("halfway-cafe")).toBeDefined();
   });
 
   it("checks the case study fields", () => {
