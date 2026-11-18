@@ -59,12 +59,15 @@ export default function CaseHero({ project, content }: CaseHeroProps) {
           <ProjectArt
             kind={project.art}
             image={project.coverImage}
+            shots={project.shots}
             url={project.url}
             isLive={isLive}
             liveLabel={labels.live}
             privateLabel={labels.privateBuild}
             privatePreviewLabel={labels.privatePreview}
             isLarge
+            href={isLive && project.url ? `https://${project.url}` : undefined}
+            linkLabel={`${labels.visit} ${project.url}`}
           />
         </div>
       </header>

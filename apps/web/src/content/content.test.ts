@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
+import shotsJson from "./shared/project-shots.json";
 import { describe, expect, it } from "vitest";
 import { dictionaries } from "@/content";
 import status from "./review-status.json";
@@ -137,5 +140,21 @@ describe("links inside content", () => {
     }
     for (const locale of ["en", "fr", "ar"] as const) for (const name of names) scan(dictionaries[locale][name] as Json, `${locale}.${name}`);
     expect(bad).toEqual([]);
+  });
+});
+
+describe("project screenshots", () => {
+  it("has both WebP sizes on disk and a caption in every language for each screen", () => {
+    const missing: string[] = [];
+    for (const [slug, shots] of Object.entries(shotsJson as Record<string, { file: string; caption: Record<string, string> }[]>)) {
+      expect(dictionaries.en.projects.some((p) => p.slug === slug), `${slug} is a project`).toBe(true);
+      for (const shot of shots) {
+        for (const size of [720, 1440]) {
+          if (!existsSync(path.join(process.cwd(), "public", "work", slug, `${shot.file}-${size}.webp`))) missing.push(`${slug}/${shot.file}-${size}.webp`);
+        }
+        for (const locale of ["en", "fr", "ar"]) if (!shot.caption[locale]?.trim()) missing.push(`${slug}/${shot.file} caption ${locale}`);
+      }
+    }
+    expect(missing).toEqual([]);
   });
 });

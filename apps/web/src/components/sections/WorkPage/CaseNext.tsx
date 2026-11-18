@@ -29,6 +29,7 @@ export default function CaseNext({ project, content }: CaseNextProps) {
           <ProjectArt
             kind={project.art}
             image={project.coverImage}
+            shots={project.shots}
             url={project.url}
             isLive={project.status === "live"}
             liveLabel={labels.live}

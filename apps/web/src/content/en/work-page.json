@@ -36,7 +36,12 @@
   },
   "sampleNote": "Sample projects and figures shown for now. Real ones replace them.",
   "case": {
-    "factLabels": { "client": "Client", "service": "Service", "timeline": "Timeline", "stack": "Built with" },
+    "factLabels": {
+      "client": "Client",
+      "service": "Service",
+      "timeline": "Timeline",
+      "stack": "Built with"
+    },
     "problemKicker": "The problem",
     "journeyKicker": "Our journey together",
     "journeyTitle": "Four steps from first message to launch",
@@ -49,6 +54,25 @@
     "resultsKicker": "The result",
     "resultsTitle": "What changed after launch",
     "nextKicker": "Next project",
-    "breadcrumbRoot": "Work"
+    "breadcrumbRoot": "Work",
+    "gallery": {
+      "kicker": "The screens",
+      "title": "See it the way visitors do",
+      "lead": "Real screens from the live site. Open any of them to zoom in and scroll through the page.",
+      "visit": "Visit the live site",
+      "showMore": "Show all {{count}} screens",
+      "showLess": "Show fewer screens",
+      "openShot": "Open screen {{n}}: {{caption}}",
+      "close": "Close",
+      "prev": "Previous screen",
+      "next": "Next screen",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "fit": "Fit to width",
+      "counter": "{{n}} of {{total}}",
+      "hint": "Click the screen to zoom. Scroll to explore.",
+      "liveSite": "Live site",
+      "privateNote": "This project is private, so only these screens are public."
+    }
   }
 }

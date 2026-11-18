@@ -23,6 +23,7 @@ export default function ProjectCard({ project, labels }: ProjectCardProps) {
           <ProjectArt
             kind={project.art}
             image={project.coverImage}
+            shots={project.shots}
             url={project.url}
             isLive={isLive}
             liveLabel={labels.live}

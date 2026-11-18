@@ -114,6 +114,7 @@ export default function ProjectsBrowser({ projects, content, nextHref }: Project
           <ProjectArt
             kind={featured.art}
             image={featured.coverImage}
+            shots={featured.shots}
             url={featured.url}
             isLive={featured.status === "live"}
             liveLabel={labels.live}

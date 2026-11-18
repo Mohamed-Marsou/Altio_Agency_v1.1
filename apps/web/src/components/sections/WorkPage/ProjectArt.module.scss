@@ -59,6 +59,47 @@
   transition: transform 0.6s var(--ease-out);
 }
 
+// The art as a link (project page): the whole picture opens the live site.
+.projectArtIsLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  @include focus-ring;
+}
+
+.projectArtInner {
+  display: block;
+}
+
+// "Visit ... ↗" chip that slides up over the picture when it is hovered.
+.projectArtVisit {
+  position: absolute;
+  left: 50%;
+  bottom: rem(14);
+  z-index: 3;
+  width: max-content;
+  max-width: calc(100% - #{rem(28)});
+  padding: rem(7) space(4);
+  border-radius: radius(pill);
+  background: var(--pv);
+  color: #fff;
+  font-size: rem(12);
+  font-weight: 600;
+  transform: translate(-50%, #{rem(14)});
+  opacity: 0;
+  transition:
+    transform 0.45s var(--ease-out),
+    opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.projectArtIsLink:hover .projectArtVisit,
+.projectArtIsLink:focus-visible .projectArtVisit {
+  transform: translate(-50%, 0);
+  opacity: 1;
+}
+
 .projectArtBar {
   @include flex(row, flex-start, center, rem(6));
   padding: rem(10) rem(14);
@@ -72,8 +113,10 @@
   }
 
   span {
+    min-width: 0;
     margin-inline-start: space(2);
     padding: rem(2) space(3);
+    overflow: hidden;
     border-radius: radius(pill);
     background: color(surface-2);
     color: color(muted);
@@ -142,6 +185,113 @@
   }
 }
 
+// The address in the bar: a fixed-width (monospace) line, so "N letters = N ch"
+// and steps(N) shows exactly one letter per step. On hover it is erased from the
+// end (0.55 s), rests a moment, then typed again (1.15 s). Total 1.8 s.
+.projectArtTyped {
+  display: inline-block;
+  box-sizing: content-box;
+  width: calc(var(--len) * 1ch);
+  max-width: 100%;
+  overflow: hidden;
+  vertical-align: bottom;
+  white-space: nowrap;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-weight: 500;
+  direction: ltr;
+  border-inline-end: 1px solid transparent;
+}
+
+.projectArt:hover .projectArtTyped,
+.projectArtIsLink:focus-visible .projectArtTyped {
+  animation:
+    projectArtRetype 1.8s steps(var(--len), end) both,
+    projectArtCaret 1.8s steps(1, end) both;
+}
+
+@keyframes projectArtRetype {
+  0% {
+    width: calc(var(--len) * 1ch);
+  }
+  30% {
+    width: 0;
+  }
+  36% {
+    width: 0;
+  }
+  100% {
+    width: calc(var(--len) * 1ch);
+  }
+}
+
+@keyframes projectArtCaret {
+  0%,
+  98% {
+    border-inline-end-color: var(--pv);
+  }
+  100% {
+    border-inline-end-color: transparent;
+  }
+}
+
+// Real screenshots inside the window: they stack, one is visible at a time.
+.projectArtScreen {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: color(surface-2);
+}
+
+.projectArtShot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+  opacity: 0;
+  transform: scale(1.045);
+  // Leaving: fade out, and jump back to the top of the page for next time.
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s var(--ease-out),
+    object-position 0s linear 0.9s;
+}
+
+.projectArtShotIsActive {
+  opacity: 1;
+  transform: scale(1);
+  object-position: 50% 42%;
+  // Arriving: fade in while the page slowly scrolls down inside the window.
+  transition:
+    opacity 0.9s ease,
+    transform 1.2s var(--ease-out),
+    object-position 4.2s cubic-bezier(0.45, 0, 0.35, 1);
+}
+
+.projectArtPips {
+  @include flex-center(rem(5));
+  position: absolute;
+  inset-inline: 0;
+  bottom: rem(8);
+  z-index: 1;
+
+  i {
+    width: rem(5);
+    height: rem(5);
+    border-radius: radius(pill);
+    background: color-mix(in srgb, #{color(text)} 28%, transparent);
+    transition:
+      width 0.4s var(--ease-out),
+      background-color 0.3s ease;
+  }
+}
+
+.projectArtPipIsActive {
+  width: rem(16) !important;
+  background: var(--pv) !important;
+}
+
 @keyframes projectArtBob {
   50% {
     transform: translateY(#{rem(-6)});
@@ -149,6 +299,21 @@
 }
 
 @include reduced-motion {
+  .projectArt:hover .projectArtTyped,
+  .projectArtIsLink:focus-visible .projectArtTyped {
+    animation: none;
+  }
+
+  .projectArtShot,
+  .projectArtShotIsActive,
+  .projectArtVisit {
+    transition: none;
+  }
+
+  .projectArtShotIsActive {
+    object-position: 50% 0;
+  }
+
   .projectArtIsLarge .projectArtWindow {
     animation: none;
   }

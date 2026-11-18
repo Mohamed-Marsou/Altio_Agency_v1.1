@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Navbar from "@/components/layout/Navbar/Navbar";
 import CtaBand from "@/components/sections/CtaBand/CtaBand";
+import CaseGallery from "@/components/sections/WorkPage/CaseGallery";
 import CaseChapters from "@/components/sections/WorkPage/CaseChapters";
 import CaseHero from "@/components/sections/WorkPage/CaseHero";
 import CaseNext from "@/components/sections/WorkPage/CaseNext";
@@ -62,6 +63,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       <Navbar currentPath="/work/" />
       <main>
         <CaseHero project={project} content={content} />
+        <Reveal>
+          <CaseGallery project={project} text={content.case.gallery} />
+        </Reveal>
         <CaseChapters project={project} content={content} />
         <Reveal>
           <CaseNext project={next} content={content} />

@@ -1,7 +1,8 @@
 import clsx from "clsx";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import CoverImage from "@/components/ui/CoverImage/CoverImage";
-import type { CoverImage as CoverImageData } from "@/lib/content";
+import type { CoverImage as CoverImageData, ProjectShot } from "@/lib/content";
+import ShotSlides from "./ShotSlides";
 import styles from "./ProjectArt.module.scss";
 
 type ProjectArtProps = {
@@ -17,6 +18,12 @@ type ProjectArtProps = {
   isLarge?: boolean;
   /** A real picture from the media library: replaces the drawn window. */
   image?: CoverImageData;
+  /** Real screenshots: they replace the drawn page and take turns inside the window. */
+  shots?: ProjectShot[];
+  /** Makes the whole picture a link to the live site (not used inside a card, which is already a link). */
+  href?: string;
+  /** Accessible name of that link, for example "Visit halfway-caffe.vercel.app/en/". */
+  linkLabel?: string;
 };
 
 // The picture of a project: a browser window drawn with CSS, tinted by the
@@ -94,6 +101,9 @@ export default function ProjectArt({
   privatePreviewLabel,
   isLarge = false,
   image,
+  shots = [],
+  href,
+  linkLabel,
 }: ProjectArtProps) {
   if (image) {
     return (
@@ -107,8 +117,10 @@ export default function ProjectArt({
     );
   }
 
-  return (
-    <div className={clsx(styles.projectArt, isLarge && styles.projectArtIsLarge)} aria-hidden="true">
+  const address = url || privatePreviewLabel;
+  const hasShots = shots.length > 0;
+  const content = (
+    <>
       <span className={clsx(styles.projectArtStatus, !isLive && styles.projectArtStatusIsPrivate)}>
         <i />
         {isLive ? liveLabel : privateLabel}
@@ -119,10 +131,39 @@ export default function ProjectArt({
           <i />
           <i />
           <i />
-          <span>{url || privatePreviewLabel}</span>
+          {/* On hover the address is erased and typed again, letter by letter (under 2 s).
+              --len is the number of letters, so the steps match the text exactly. */}
+          <span>
+            <b className={styles.projectArtTyped} style={{ "--len": address.length } as CSSProperties}>
+              {address}
+            </b>
+          </span>
         </div>
-        <div className={styles.projectArtBody}>{BODIES[kind] ?? BODIES.managed}</div>
+        {hasShots ? <ShotSlides shots={shots} isLarge={isLarge} /> : <div className={styles.projectArtBody}>{BODIES[kind] ?? BODIES.managed}</div>}
       </div>
+      {href && <span className={styles.projectArtVisit}>{linkLabel} ↗</span>}
+    </>
+  );
+
+  if (href) {
+    return (
+      <a
+        className={clsx(styles.projectArt, styles.projectArtIsLink, isLarge && styles.projectArtIsLarge)}
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={linkLabel}
+      >
+        <span aria-hidden="true" className={styles.projectArtInner}>
+          {content}
+        </span>
+      </a>
+    );
+  }
+
+  return (
+    <div className={clsx(styles.projectArt, isLarge && styles.projectArtIsLarge)} aria-hidden="true">
+      {content}
     </div>
   );
 }

@@ -36,7 +36,12 @@
   },
   "sampleNote": "Projets et chiffres d’exemple pour l’instant. Les vrais les remplaceront.",
   "case": {
-    "factLabels": { "client": "Client", "service": "Service", "timeline": "Délai", "stack": "Réalisé avec" },
+    "factLabels": {
+      "client": "Client",
+      "service": "Service",
+      "timeline": "Délai",
+      "stack": "Réalisé avec"
+    },
     "problemKicker": "Le problème",
     "journeyKicker": "Notre parcours ensemble",
     "journeyTitle": "Quatre étapes du premier message à la mise en ligne",
@@ -49,6 +54,25 @@
     "resultsKicker": "Le résultat",
     "resultsTitle": "Ce qui a changé après la mise en ligne",
     "nextKicker": "Projet suivant",
-    "breadcrumbRoot": "Réalisations"
+    "breadcrumbRoot": "Réalisations",
+    "gallery": {
+      "kicker": "Les écrans",
+      "title": "Voyez-le comme les visiteurs",
+      "lead": "De vrais écrans du site en ligne. Ouvrez-en un pour zoomer et parcourir la page.",
+      "visit": "Visiter le site en ligne",
+      "showMore": "Voir les {{count}} écrans",
+      "showLess": "Voir moins d'écrans",
+      "openShot": "Ouvrir l'écran {{n}} : {{caption}}",
+      "close": "Fermer",
+      "prev": "Écran précédent",
+      "next": "Écran suivant",
+      "zoomIn": "Zoom avant",
+      "zoomOut": "Zoom arrière",
+      "fit": "Ajuster à la largeur",
+      "counter": "{{n}} sur {{total}}",
+      "hint": "Cliquez sur l'écran pour zoomer. Faites défiler pour explorer.",
+      "liveSite": "Site en ligne",
+      "privateNote": "Ce projet est privé, seuls ces écrans sont publics."
+    }
   }
 }

@@ -1,0 +1,168 @@
+{
+  "halfway-cafe": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home: order ahead, pick up in 8 minutes",
+        "fr": "Accueil : commandez à l'avance, récupérez en 8 minutes",
+        "ar": "الرئيسية: اطلب مسبقاً واستلم خلال 8 دقائق"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Today's menu, with filters and allergens",
+        "fr": "Le menu du jour, avec filtres et allergènes",
+        "ar": "قائمة اليوم مع التصفية والمواد المسببة للحساسية"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Lunch sandwiches and the three ways to order",
+        "fr": "Sandwichs du midi et les trois façons de commander",
+        "ar": "ساندويتشات الغداء وطرق الطلب الثلاث"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The loyalty club: every 8th cup is free",
+        "fr": "Le club fidélité : la 8e tasse est offerte",
+        "ar": "نادي الولاء: الكوب الثامن مجاني"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The roastery, opening hours and the map",
+        "fr": "La torréfaction, les horaires et le plan",
+        "ar": "المحمصة وساعات العمل والخريطة"
+      }
+    }
+  ],
+  "bus-tours-morocco": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home: the long way round Morocco",
+        "fr": "Accueil : le chemin le plus long à travers le Maroc",
+        "ar": "الرئيسية: الطريق الأطول عبر المغرب"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Departures with live seats and prices",
+        "fr": "Départs avec places en direct et prix",
+        "ar": "الرحلات مع المقاعد الحية والأسعار"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The bus, built by hand, and the monthly route",
+        "fr": "Le bus, construit à la main, et l'itinéraire du mois",
+        "ar": "الحافلة المبنية يدوياً ومسار الشهر"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The gallery and the driver's story",
+        "fr": "La galerie et l'histoire du conducteur",
+        "ar": "المعرض وقصة السائق"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The photo shop and how booking works",
+        "fr": "La boutique photo et le fonctionnement de la réservation",
+        "ar": "متجر الصور وطريقة الحجز"
+      }
+    }
+  ],
+  "ibn-battouta-school": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home: rooted in Tangier, open to the world",
+        "fr": "Accueil : enraciné à Tanger, ouvert sur le monde",
+        "ar": "الرئيسية: متجذرون في طنجة، منفتحون على العالم"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Programmes from nursery to baccalaureate",
+        "fr": "Programmes de la maternelle au baccalauréat",
+        "ar": "البرامج من الروض إلى البكالوريا"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The campus: small classes, library, safe site",
+        "fr": "Le campus : petites classes, bibliothèque, site sûr",
+        "ar": "الحرم المدرسي: أقسام صغيرة ومكتبة وأمان"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Robotics for children and inclusion support",
+        "fr": "Robotique pour enfants et accompagnement inclusif",
+        "ar": "الروبوتيك للأطفال ودعم الدمج"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "International partnerships and activities",
+        "fr": "Partenariats internationaux et activités",
+        "ar": "الشراكات الدولية والأنشطة"
+      }
+    },
+    {
+      "file": "06",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Admissions steps and how to visit",
+        "fr": "Étapes d'admission et comment visiter",
+        "ar": "خطوات التسجيل وطريقة الزيارة"
+      }
+    }
+  ]
+}

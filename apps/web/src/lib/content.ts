@@ -15,6 +15,7 @@ import path from "node:path";
 import { dictionaries, type Dictionary } from "@/content";
 import sharedSite from "@/content/shared/site.json";
 import mediaJson from "@/content/shared/media.json";
+import shotsJson from "@/content/shared/project-shots.json";
 import { type Locale } from "./i18n";
 import { getRequestLocale } from "./locale-server";
 
@@ -69,6 +70,25 @@ function coverFor(id: string | undefined, locale: Locale): CoverImage | undefine
     alt: item.alt[locale] || item.alt.en,
   };
 }
+// ---- project screenshots -------------------------------------------------------
+// public/work/<slug>/01-720.webp (cards, tiles) and 01-1440.webp (the zoom view). The
+// captions per language live in content/shared/project-shots.json, keyed by project slug.
+type ShotRecord = { file: string; width: number; height: number; caption: Record<Locale, string> };
+
+function shotsFor(slug: string, locale: Locale): ProjectShot[] {
+  const records = (shotsJson as unknown as Record<string, ShotRecord[]>)[slug] ?? [];
+  return records.map((shot) => {
+    const base = `/work/${slug}/${shot.file}`;
+    return {
+      src: `${base}-720.webp`,
+      srcSet: `${base}-720.webp 720w, ${base}-1440.webp 1440w`,
+      full: `${base}-1440.webp`,
+      width: shot.width,
+      height: shot.height,
+      alt: shot.caption[locale] || shot.caption.en,
+    };
+  });
+}
 export type SharedSite = typeof sharedSite;
 
 // The TypeScript types come from the English files, so a typo in a component
@@ -112,7 +132,9 @@ export type NotFoundContent = D["notFound"];
 export type Post = D["posts"][number] & { cover?: string; coverImage?: CoverImage };
 export type PostBlock = Post["body"][number];
 export type BlogPageContent = D["blogPage"];
-export type Project = D["projects"][number] & { cover?: string; coverImage?: CoverImage };
+// A screenshot of a finished project (files in public/work/<slug>/, two sizes each).
+export type ProjectShot = { src: string; srcSet: string; full: string; width: number; height: number; alt: string };
+export type Project = D["projects"][number] & { cover?: string; coverImage?: CoverImage; shots: ProjectShot[] };
 export type WorkPageContent = D["workPage"];
 export type PacksContent = D["packs"];
 export type WhyContent = D["why"];
@@ -185,7 +207,11 @@ export function getWork(locale?: Locale): WorkContent {
 }
 export function getProjects(locale?: Locale): Project[] {
   const language = locale ?? getRequestLocale();
-  return (read("projects", language) as Project[]).map((project) => ({ ...project, coverImage: coverFor(project.cover, language) }));
+  return (read("projects", language) as Project[]).map((project) => ({
+    ...project,
+    coverImage: coverFor(project.cover, language),
+    shots: shotsFor(project.slug, language),
+  }));
 }
 export function getProject(slug: string, locale?: Locale): Project | undefined {
   return getProjects(locale).find((project) => project.slug === slug);
