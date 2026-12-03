@@ -3,42 +3,66 @@
 import clsx from "clsx";
 import { useEffect, useRef, useState } from "react";
 import type { ProjectShot } from "@/lib/content";
+import CoverScene from "./CoverScenes";
 import styles from "./WorkCover.module.scss";
 
-type WorkCoverProps = { url: string; shot: ProjectShot };
+type WorkCoverProps = { id: string; url: string; shots: ProjectShot[] };
 
-const COVER_MS = 3000;
+const COVER_ANIMATION_MS = 2000;
+const HOLD_MS = 3000; // after the cover animation, and on the first screenshot
+const SLIDE_MS = 2000; // every screenshot after the first
 
-// The picture of a project on the Home page: first the animated drawn cover
-// (a browser window whose page builds itself, tinted by data-vibe), then, 3 s
-// after the card scrolls into view, the main screenshot of the live site.
-// With "reduce motion" the screenshot is shown straight away.
-export default function WorkCover({ url, shot }: WorkCoverProps) {
+// The picture of a project on the Home page. At rest: the project's own drawing.
+// While the card is hovered or focused: the drawing animates, 3 s later the first
+// screenshot appears (3 s), then the others (2 s each), looping from the second.
+// Leaving the card goes back to the drawing. Touch screens have no hover, so
+// there the card plays while it is on screen.
+export default function WorkCover({ id, url, shots }: WorkCoverProps) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [isShot, setIsShot] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [wasPlayed, setWasPlayed] = useState(false);
+  const [active, setActive] = useState(-1); // -1 = the drawing
 
   useEffect(() => {
-    const node = ref.current;
-    if (!node) return;
-    const delay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : COVER_MS;
-    let timer: number | undefined;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        observer.disconnect();
-        timer = window.setTimeout(() => setIsShot(true), delay);
-      },
-      { threshold: 0.4 },
-    );
-    observer.observe(node);
+    const card = ref.current?.closest("li");
+    if (!card) return;
+    const start = () => {
+      setWasPlayed(true);
+      setIsPlaying(true);
+    };
+    const stop = () => {
+      setIsPlaying(false);
+      setActive(-1);
+    };
+
+    if (window.matchMedia("(hover: none)").matches) {
+      const observer = new IntersectionObserver(([entry]) => (entry?.isIntersecting ? start() : stop()), { threshold: 0.6 });
+      observer.observe(card);
+      return () => observer.disconnect();
+    }
+
+    card.addEventListener("pointerenter", start);
+    card.addEventListener("pointerleave", stop);
+    card.addEventListener("focusin", start);
+    card.addEventListener("focusout", stop);
     return () => {
-      observer.disconnect();
-      window.clearTimeout(timer);
+      card.removeEventListener("pointerenter", start);
+      card.removeEventListener("pointerleave", stop);
+      card.removeEventListener("focusin", start);
+      card.removeEventListener("focusout", stop);
     };
   }, []);
 
+  useEffect(() => {
+    if (!isPlaying) return;
+    const delay = active === -1 ? COVER_ANIMATION_MS + HOLD_MS : active === 0 ? HOLD_MS : SLIDE_MS;
+    const next = active + 1 < shots.length ? active + 1 : Math.min(1, shots.length - 1);
+    const timer = window.setTimeout(() => setActive(next), delay);
+    return () => window.clearTimeout(timer);
+  }, [isPlaying, active, shots.length]);
+
   return (
-    <span ref={ref} className={clsx(styles.workCover, isShot && styles.workCoverIsShot)}>
+    <span ref={ref} className={clsx(styles.workCover, isPlaying && "is-playing")}>
       <span className={styles.workCoverWindow}>
         <span className={styles.workCoverBar}>
           <i />
@@ -47,28 +71,26 @@ export default function WorkCover({ url, shot }: WorkCoverProps) {
           <b dir="ltr">{url}</b>
         </span>
         <span className={styles.workCoverScreen}>
-          <span className={styles.workCoverDraw} aria-hidden="true">
-            <i />
-            <i />
-            <span>
-              <b />
-              <b />
-              <b />
-            </span>
-            <em />
+          <span className={styles.workCoverScene} aria-hidden="true">
+            {/* The key restarts the drawing's animations on every new hover. */}
+            <CoverScene key={String(isPlaying)} id={id} />
           </span>
-          {/* eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files */}
-          <img
-            src={shot.src}
-            srcSet={shot.srcSet}
-            sizes="(min-width: 640px) 45vw, 90vw"
-            width={shot.width}
-            height={shot.height}
-            alt={shot.alt}
-            loading="lazy"
-            decoding="async"
-            className={styles.workCoverShot}
-          />
+          {/* Screenshots are only downloaded once a visitor shows interest. */}
+          {wasPlayed &&
+            shots.map((shot, index) => (
+              // eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files
+              <img
+                key={shot.src}
+                src={shot.src}
+                srcSet={shot.srcSet}
+                sizes="(min-width: 640px) 45vw, 90vw"
+                width={shot.width}
+                height={shot.height}
+                alt={index === active ? shot.alt : ""}
+                decoding="async"
+                className={clsx(styles.workCoverShot, index === active && styles.workCoverShotIsActive)}
+              />
+            ))}
         </span>
       </span>
     </span>

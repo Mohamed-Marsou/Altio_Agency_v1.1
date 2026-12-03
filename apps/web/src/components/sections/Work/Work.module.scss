@@ -64,6 +64,19 @@
   }
 }
 
+// Main colour of each live site, used by the hover outline and shadow.
+.workItem[data-project="halfway-cafe"] {
+  --card-color: #f2b134;
+}
+
+.workItem[data-project="bus-tours-morocco"] {
+  --card-color: #4356e8;
+}
+
+.workItem[data-project="ibn-battouta-school"] {
+  --card-color: #2f9a70;
+}
+
 .workCard {
   @include flex-col(space(2));
   @include focus-ring;
@@ -77,7 +90,7 @@
   // Pop-up: lift + a soft shadow that follows the card's shape.
   @include on-hover {
     transform: translateY(#{rem(-8)});
-    filter: drop-shadow(0 #{rem(18)} #{rem(24)} color-mix(in srgb, #{color(accent)} 14%, transparent));
+    filter: drop-shadow(0 #{rem(18)} #{rem(24)} color-mix(in srgb, var(--card-color, #{color(accent)}) 22%, transparent));
 
     .workCardOutlinePath {
       stroke-dashoffset: 0;
@@ -129,8 +142,8 @@
   height: calc(100% - 3px);
   rx: calc(#{radius(card)} - 1.5px);
   fill: none;
-  // Blue, a little faded, as asked.
-  stroke: color-mix(in srgb, #{color(accent)} 65%, transparent);
+  // The project's own colour; blue on the card without a project.
+  stroke: var(--card-color, #{color(accent)});
   stroke-width: 3px;
   stroke-linecap: round;
   stroke-dasharray: 1;

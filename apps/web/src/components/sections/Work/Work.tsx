@@ -26,14 +26,14 @@ export default function Work() {
         <ul className={styles.workList}>
           {work.items.map((item) => {
             const project = getProject(item.id);
-            const shot = project?.shots[0];
+            const shots = project?.shots ?? [];
 
             return (
-              <li key={item.id} className={styles.workItem} data-vibe={project?.vibe}>
+              <li key={item.id} className={styles.workItem} data-vibe={project?.vibe} data-project={project?.slug}>
                 <Link href={item.href} className={styles.workCard}>
                   <span className={styles.workCardPreview}>
-                    {project && shot ? (
-                      <WorkCover url={project.url} shot={shot} />
+                    {project && shots.length > 0 ? (
+                      <WorkCover id={project.slug} url={project.url} shots={shots} />
                     ) : (
                       <span className={styles.workCardPlaceholder}>
                         <ArrowRight size={28} aria-hidden="true" />
