@@ -36,6 +36,9 @@ export default function ProjectsBrowser({ projects, content, nextHref }: Project
     { key: "apps", label: filters.apps },
     { key: "managed", label: filters.managed },
   ];
+  // Only offer filters that lead somewhere.
+  const shownTypes = typeChips.filter((chip) => chip.key === "all" || projects.some((p) => p.category === chip.key));
+  const hasPrivate = projects.some((p) => p.status === "private");
 
   const visible = useMemo(
     () =>
@@ -52,7 +55,7 @@ export default function ProjectsBrowser({ projects, content, nextHref }: Project
   return (
     <>
       <div className={styles.projectsBrowserFilters} role="group" aria-label={filters.typeLabel}>
-        {typeChips.map((chip) => (
+        {shownTypes.map((chip) => (
           <button
             key={chip.key}
             type="button"
@@ -64,20 +67,24 @@ export default function ProjectsBrowser({ projects, content, nextHref }: Project
           </button>
         ))}
 
-        <span className={styles.projectsBrowserDivider} aria-hidden="true" />
+        {hasPrivate && (
+          <>
+            <span className={styles.projectsBrowserDivider} aria-hidden="true" />
 
-        {(["live", "private"] as const).map((key) => (
-          <button
-            key={key}
-            type="button"
-            className={clsx(styles.projectsBrowserChip, status === key && styles.projectsBrowserChipIsOn)}
-            aria-pressed={status === key}
-            aria-label={`${filters.statusLabel}: ${key === "live" ? filters.live : filters.private}`}
-            onClick={() => setStatus(status === key ? "any" : key)}
-          >
-            {key === "live" ? `● ${filters.live}` : filters.private}
-          </button>
-        ))}
+            {(["live", "private"] as const).map((key) => (
+              <button
+                key={key}
+                type="button"
+                className={clsx(styles.projectsBrowserChip, status === key && styles.projectsBrowserChipIsOn)}
+                aria-pressed={status === key}
+                aria-label={`${filters.statusLabel}: ${key === "live" ? filters.live : filters.private}`}
+                onClick={() => setStatus(status === key ? "any" : key)}
+              >
+                {key === "live" ? `● ${filters.live}` : filters.private}
+              </button>
+            ))}
+          </>
+        )}
       </div>
 
       {featured && (

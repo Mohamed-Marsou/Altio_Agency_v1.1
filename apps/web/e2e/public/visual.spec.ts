@@ -9,7 +9,7 @@ const PAGES: [string, string][] = [
   ["services", "/services/"],
   ["contact", "/contact/"],
   ["blog-post", "/blog/local-business-website-checklist/"],
-  ["case-study", "/work/atlas-immo/"],
+  ["case-study", "/work/halfway-cafe/"],
 ];
 
 for (const locale of LOCALES) {

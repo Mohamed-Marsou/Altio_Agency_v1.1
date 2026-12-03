@@ -46,7 +46,22 @@
 }
 
 .workItem {
-  display: flex;
+  @include flex-col(space(2));
+}
+
+// The live address, under the card (a link cannot sit inside the card link).
+.workCardVisit {
+  @include focus-ring;
+  @include flex(row, flex-start, center, rem(6));
+  align-self: flex-start;
+  color: color(accent);
+  font-size: rem(13);
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
 }
 
 .workCard {

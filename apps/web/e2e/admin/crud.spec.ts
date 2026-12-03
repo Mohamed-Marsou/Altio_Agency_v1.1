@@ -209,7 +209,7 @@ test("the alt text can be written in the three languages", async ({ page }) => {
 
 test("create, edit and delete a project", async ({ page }) => {
   await page.goto("/admindash/projects/");
-  await waitForList(page, /4 of 4 projects/);
+  await waitForList(page, /3 of 3 projects/);
   await page.getByRole("link", { name: "New project" }).click();
 
   await page.getByLabel("Project name").fill("Test Bakery");
@@ -238,16 +238,16 @@ test("create, edit and delete a project", async ({ page }) => {
 
   // delete
   await page.goto("/admindash/projects/");
-  await waitForList(page, /5 of 5 projects/);
+  await waitForList(page, /4 of 4 projects/);
   await page.locator("li", { hasText: "Test Bakery" }).getByRole("button", { name: "Delete" }).click();
   await page.getByRole("button", { name: "Delete project" }).click();
-  await waitForList(page, /4 of 4 projects/);
+  await waitForList(page, /3 of 3 projects/);
 });
 
 test("a project that the home page links to cannot be deleted", async ({ page }) => {
   await page.goto("/admindash/projects/");
-  await waitForList(page, /4 of 4 projects/);
-  await page.locator("li", { hasText: "Atlas Immo" }).getByRole("button", { name: "Delete" }).click();
+  await waitForList(page, /3 of 3 projects/);
+  await page.locator("li", { hasText: "halfway coffee" }).getByRole("button", { name: "Delete" }).click();
   await page.getByRole("button", { name: "Delete project" }).click();
   await expect(page.getByText(/linked from the home page/)).toBeVisible();
 });

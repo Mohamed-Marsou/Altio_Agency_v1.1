@@ -3,7 +3,7 @@ import type { Page } from "@playwright/test";
 export const LOCALES = ["en", "fr", "ar"] as const;
 
 // One page of each kind, used by the accessibility, visual and smoke tests.
-export const PAGES = ["/", "/services/", "/work/", "/work/atlas-immo/", "/blog/", "/blog/local-business-website-checklist/", "/about/", "/contact/", "/free-design/", "/referrals/", "/privacy/", "/terms/"];
+export const PAGES = ["/", "/services/", "/work/", "/work/halfway-cafe/", "/blog/", "/blog/local-business-website-checklist/", "/about/", "/contact/", "/free-design/", "/referrals/", "/privacy/", "/terms/"];
 
 /** Opens a page and waits until the loading screen is gone and fonts are ready. */
 export async function open(page: Page, path: string) {

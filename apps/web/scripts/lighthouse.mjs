@@ -17,7 +17,7 @@ const BUDGET = { performance: 80, accessibility: 95, "best-practices": 90, seo: 
 // Core Web Vitals limits (milliseconds, and CLS without unit).
 const VITALS = { "largest-contentful-paint": 4200, "cumulative-layout-shift": 0.1, "total-blocking-time": 300 };
 
-const PAGES = (process.env.LH_PAGES ?? "/en/,/fr/,/ar/,/en/services/,/en/contact/,/en/blog/local-business-website-checklist/,/en/work/atlas-immo/").split(",");
+const PAGES = (process.env.LH_PAGES ?? "/en/,/fr/,/ar/,/en/services/,/en/contact/,/en/blog/local-business-website-checklist/,/en/work/halfway-cafe/").split(",");
 
 function chromePath() {
   return process.env.CHROME_PATH ?? undefined; // chrome-launcher finds the installed Chrome by itself
