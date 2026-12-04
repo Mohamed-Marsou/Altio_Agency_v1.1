@@ -2,7 +2,8 @@
 
 // =============================================================================
 // MOBILE MENU  (phones and tablets; hidden from xl, where the link row shows)
-// The panel is fixed under the navbar and covers the rest of the screen.
+// The panel is fixed and covers the whole screen, with its own top row (logo and
+// close button) in the same place as the navbar.
 // Closed: invisible, slightly raised, not focusable (visibility: hidden).
 // Open: fades in and drops into place; the links then slide in one after the
 // other (--index sets each delay).
@@ -18,9 +19,11 @@
 
 .mobileMenuPanel {
   position: fixed;
-  inset: var(--navbar-height) 0 0;
-  z-index: z(sticky);
+  inset: 0;
+  z-index: z(modal);
+  @include flex-col(0);
   overflow-y: auto;
+  overscroll-behavior: contain;
   background: color(page);
   visibility: hidden;
   opacity: 0;
@@ -42,10 +45,26 @@
   transition-delay: 0s;
 }
 
+// Stays at the top when a short screen makes the menu scroll.
+.mobileMenuBar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  flex-shrink: 0;
+  background: color(page);
+  border-bottom: 1px solid color(border);
+}
+
+.mobileMenuBarContent {
+  @include container;
+  @include flex-between;
+  height: var(--navbar-height);
+}
+
 .mobileMenuContent {
   @include container;
   @include flex-col(space(8));
-  min-height: 100%;
+  flex: 1 0 auto;
   padding-block: space(6) space(12);
 }
 

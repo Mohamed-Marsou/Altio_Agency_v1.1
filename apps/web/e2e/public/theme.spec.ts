@@ -26,6 +26,22 @@ test("the mobile menu opens, closes with Escape and shows the language list", as
   await expect(page.getByRole("dialog", { name: "Menu" })).toBeHidden();
 });
 
+test("the mobile menu covers the whole screen and has a close button, even after scrolling", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "phone only");
+  await open(page, "/en/");
+  await page.evaluate(() => window.scrollTo({ top: 900, behavior: "instant" }));
+  await page.getByRole("button", { name: "Open menu" }).click();
+
+  const menu = page.getByRole("dialog", { name: "Menu" });
+  const viewport = page.viewportSize()!;
+  await expect.poll(() => menu.boundingBox()).toEqual({ x: 0, y: 0, ...viewport });
+
+  const close = page.getByRole("button", { name: "Close menu" });
+  await expect(close).toBeInViewport();
+  await close.click();
+  await expect(menu).toBeHidden();
+});
+
 test("the blog filter and a post page work", async ({ page }) => {
   await open(page, "/en/blog/");
   await page.getByRole("button", { name: "SEO" }).first().click();

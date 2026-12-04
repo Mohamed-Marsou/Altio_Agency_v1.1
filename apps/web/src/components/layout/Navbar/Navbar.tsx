@@ -59,6 +59,7 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
             openLabel={labels.openMenu}
             closeLabel={labels.closeMenu}
             title={labels.menuTitle}
+            logo={<Logo label={labels.homeLink} />}
           />
         </div>
       </div>
