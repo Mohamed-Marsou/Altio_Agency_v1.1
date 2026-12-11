@@ -10,7 +10,7 @@ describe("content loaders", () => {
 
   it("fill {{email}} and {{phone}} from the one shared file", () => {
     const site = getSite();
-    for (const locale of ["en", "fr", "ar"] as const) {
+    for (const locale of ["en", "fr", "ar", "es"] as const) {
       const footer = getFooter(locale);
       expect(footer.contact.email).toBe(site.email);
       expect(footer.contact.whatsapp).toContain(site.phoneDisplay);
@@ -37,7 +37,7 @@ describe("content loaders", () => {
   });
 
   it("has search texts for every page in every language", () => {
-    for (const locale of ["en", "fr", "ar"] as const) {
+    for (const locale of ["en", "fr", "ar", "es"] as const) {
       const pages = getSeo(locale).pages;
       for (const key of Object.keys(pages) as (keyof typeof pages)[]) {
         expect(pages[key].title.length, `${locale}.${key}.title`).toBeGreaterThan(8);

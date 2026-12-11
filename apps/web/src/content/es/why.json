@@ -1,0 +1,97 @@
+{
+  "eyebrow": "Por qué Altio",
+  "title": "Un equipo de agencia, no una tienda de plantillas.",
+  "text": "Somos un equipo de ingenieros full-stack y diseñadores que tratan cada web como un producto, desde el primer diseño hasta el soporte que sigue.",
+  "stats": [
+    {
+      "value": "Equipo",
+      "label": "de ingenieros"
+    },
+    {
+      "value": "48h",
+      "label": "para un diseño gratuito"
+    },
+    {
+      "value": "24/7",
+      "label": "respuestas"
+    }
+  ],
+  "cards": [
+    {
+      "icon": "code",
+      "title": "Ingeniería full-stack",
+      "text": "Web, móvil y automatización bajo un mismo techo, con herramientas modernas y código limpio."
+    },
+    {
+      "icon": "layers",
+      "title": "Primero el diseño",
+      "text": "Un diseño a medida en Figma antes de cualquier código, para que apruebes exactamente lo que vas a recibir."
+    },
+    {
+      "icon": "workflow",
+      "title": "Un proceso claro",
+      "text": "Fases definidas, un tablero de proyecto con seguimiento y un presupuesto por escrito. Sin sorpresas."
+    },
+    {
+      "icon": "message",
+      "title": "Siempre localizables",
+      "text": "Respuestas por WhatsApp a cualquier hora y soporte real tras el lanzamiento."
+    }
+  ],
+  "stackLabel": "Nuestras tecnologías",
+  "stack": [
+    {
+      "name": "Node.js",
+      "mostUsed": true
+    },
+    {
+      "name": "Kotlin",
+      "mostUsed": false
+    },
+    {
+      "name": "React",
+      "mostUsed": true
+    },
+    {
+      "name": "WordPress",
+      "mostUsed": true
+    },
+    {
+      "name": "SQL",
+      "mostUsed": false
+    },
+    {
+      "name": "Spring Boot",
+      "mostUsed": false
+    },
+    {
+      "name": "Next.js",
+      "mostUsed": false
+    },
+    {
+      "name": "C#",
+      "mostUsed": false
+    },
+    {
+      "name": "Figma",
+      "mostUsed": false
+    },
+    {
+      "name": "Java",
+      "mostUsed": false
+    },
+    {
+      "name": ".NET",
+      "mostUsed": true
+    },
+    {
+      "name": "NoSQL",
+      "mostUsed": false
+    },
+    {
+      "name": "TypeScript",
+      "mostUsed": false
+    }
+  ],
+  "mostUsedTip": "Tecnología más usada"
+}

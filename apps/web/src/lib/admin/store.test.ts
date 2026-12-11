@@ -35,7 +35,7 @@ function newPost(slug = "my-new-post"): PostRecord {
       { type: "p" as const, text: "More text." },
     ],
   });
-  return { slug, category: "tips", featured: false, date: "2026-04-01", readTime: 3, cover: null, i18n: { en: text("My new post"), fr: text("Mon nouvel article"), ar: text("مقالي الجديد") } };
+  return { slug, category: "tips", featured: false, date: "2026-04-01", readTime: 3, cover: null, i18n: { en: text("My new post"), fr: text("Mon nouvel article"), ar: text("مقالي الجديد"), es: text("Mi nuevo artículo") } };
 }
 
 async function jpeg(width: number, height: number, options: { exif?: boolean; orientation?: number } = {}) {
@@ -59,9 +59,9 @@ describe("the real content passes the rules", () => {
 });
 
 describe("posts: create, read, update, delete", () => {
-  it("creates a post in the three language files", () => {
+  it("creates a post in the four language files", () => {
     store.posts.create(newPost());
-    for (const [locale, title] of [["en", "My new post"], ["fr", "Mon nouvel article"], ["ar", "مقالي الجديد"]] as const) {
+    for (const [locale, title] of [["en", "My new post"], ["fr", "Mon nouvel article"], ["ar", "مقالي الجديد"], ["es", "Mi nuevo artículo"]] as const) {
       expect(readList(locale, "posts").find((p) => p.slug === "my-new-post")?.title).toBe(title);
     }
     expect(store.posts.get("my-new-post")?.i18n.fr.title).toBe("Mon nouvel article");
@@ -130,7 +130,7 @@ describe("posts: create, read, update, delete", () => {
   it("deletes a post from the three files", () => {
     store.posts.create(newPost());
     store.posts.remove("my-new-post");
-    for (const locale of ["en", "fr", "ar"]) expect(readList(locale, "posts").some((p) => p.slug === "my-new-post")).toBe(false);
+    for (const locale of ["en", "fr", "ar", "es"]) expect(readList(locale, "posts").some((p) => p.slug === "my-new-post")).toBe(false);
     expect(() => store.posts.remove("my-new-post")).toThrowError(/not found/i);
   });
 
@@ -142,7 +142,7 @@ describe("posts: create, read, update, delete", () => {
 
   it("keeps the files valid JSON after many saves (written all or nothing)", () => {
     for (let i = 0; i < 5; i++) store.posts.create(newPost(`post-number-${i}`));
-    for (const locale of ["en", "fr", "ar"]) expect(readList(locale, "posts")).toHaveLength(12);
+    for (const locale of ["en", "fr", "ar", "es"]) expect(readList(locale, "posts")).toHaveLength(12);
   });
 });
 
@@ -261,9 +261,9 @@ describe("media library", () => {
 
   it("keeps alt texts per language", async () => {
     const { entry } = await store.media.add(await jpeg(900, 600), "a.jpg");
-    store.media.setAlt(entry.id, { en: "A team", fr: "Une équipe", ar: "فريق" });
+    store.media.setAlt(entry.id, { en: "A team", fr: "Une équipe", ar: "فريق", es: "Un equipo" });
     expect(store.media.list()[0]!.alt.fr).toBe("Une équipe");
-    expect(() => store.media.setAlt("aaaaaaaaaaaa", { en: "", fr: "", ar: "" })).toThrowError(/not found/i);
+    expect(() => store.media.setAlt("aaaaaaaaaaaa", { en: "", fr: "", ar: "", es: "" })).toThrowError(/not found/i);
   });
 
   it("uses a picture as a cover, and refuses to delete it while it is used", async () => {

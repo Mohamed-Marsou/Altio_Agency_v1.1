@@ -16,7 +16,7 @@ import "../../globals.scss";
 // (better Google speed scores) build with NEXT_PUBLIC_SITE_LOADER=off.
 const useLoader = process.env.NEXT_PUBLIC_SITE_LOADER !== "off";
 
-// One static page set per language: /en/..., /fr/..., /ar/...
+// One static page set per language: /en/..., /fr/..., /ar/..., /es/...
 export const dynamicParams = false;
 
 export function generateStaticParams() {

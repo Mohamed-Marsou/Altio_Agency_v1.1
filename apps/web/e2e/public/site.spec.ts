@@ -20,14 +20,15 @@ test.describe("every page opens without errors", () => {
   }
 });
 
-// Without JavaScript (like a search engine) the page stays and shows the three links.
+// Without JavaScript (like a search engine) the page stays and shows the four links.
 test.describe("language chooser", () => {
   test.use({ javaScriptEnabled: false });
-  test("/ shows the three languages", async ({ page }) => {
+  test("/ shows the four languages", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("link", { name: "English" })).toHaveAttribute("href", "/en/");
   await expect(page.getByRole("link", { name: "Français" })).toHaveAttribute("href", "/fr/");
   await expect(page.getByRole("link", { name: "العربية" })).toHaveAttribute("href", "/ar/");
+  await expect(page.getByRole("link", { name: "Español" })).toHaveAttribute("href", "/es/");
   });
 });
 

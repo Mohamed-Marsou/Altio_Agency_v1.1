@@ -1,0 +1,105 @@
+{
+  "hero": {
+    "eyebrow": "Diseño gratuito",
+    "title": "Mira tu web",
+    "accent": "antes de pagar.",
+    "lead": "Cuéntanos sobre tu negocio. En 48 a 72 horas recibes un diseño de página de inicio a medida, gratis y sin compromiso. ¿Te encanta? Lo construimos. ¿No es lo tuyo? No debes nada.",
+    "clockValue": "48 a 72 h",
+    "clockText": ["según la complejidad", "sin pago, sin compromiso"]
+  },
+  "form": {
+    "title": "Consigue tu diseño gratuito",
+    "subtitle": "Cuatro preguntas rápidas.",
+    "fields": {
+      "name": {
+        "label": "Tu nombre",
+        "placeholder": "Sara Benali"
+      },
+      "phone": {
+        "label": "Número de WhatsApp",
+        "placeholder": "+212 6XX XX XX XX"
+      },
+      "business": {
+        "label": "Nombre del negocio y ciudad",
+        "placeholder": "Atlas Inmobiliaria, Tánger"
+      },
+      "need": {
+        "label": "¿Qué necesitas?"
+      },
+      "message": {
+        "label": "Cuéntanos un poco",
+        "placeholder": ""
+      }
+    },
+    "needs": ["Web de empresa", "Tienda online", "App web", "Aún no lo sé"],
+    "submit": "Enviar y recibir mi diseño gratuito",
+    "errors": {
+      "name": "Escribe tu nombre.",
+      "phone": "Escribe un número en el que podamos contactarte por WhatsApp.",
+      "need": "Elige lo que necesitas.",
+      "tooLong": "Es demasiado largo. Acórtalo, por favor.",
+      "tooFast": "Revisa tus respuestas una vez más y vuelve a enviar.",
+      "rateLimit": "Ya has enviado varios mensajes. Espera unos minutos o escríbenos por WhatsApp."
+    },
+    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar.",
+    "promises": [
+      "Sin pago antes de que lo veas",
+      "Nunca compartimos tus datos"
+    ],
+    "messageTemplate": {
+      "intro": "Hola Altio, me gustaría un diseño gratuito.",
+      "name": "Nombre",
+      "business": "Negocio",
+      "need": "Necesito",
+      "details": "Sobre ello"
+    },
+    "emailFallback": "¿Prefieres el correo? Envíalo por correo",
+    "openWhatsapp": "¿No se abrió WhatsApp? Toca aquí",
+    "sent": "WhatsApp está abierto con tu mensaje. Pulsa enviar allí para terminar.",
+    "emailSubject": "Solicitud de diseño gratuito"
+  },
+  "get": {
+    "eyebrow": "Lo que recibes",
+    "title": "Un diseño de verdad, no una vista previa de plantilla",
+    "items": [
+      {
+        "title": "Tu página de inicio en Figma",
+        "text": "Diseño a medida, tu texto, los colores de tu marca."
+      },
+      {
+        "title": "Escritorio y móvil",
+        "text": "Mira cómo queda en un ordenador y en un móvil."
+      },
+      {
+        "title": "Cambios gratis antes de aprobar",
+        "text": "Lo ajustamos contigo hasta que estés contento."
+      }
+    ]
+  },
+  "next": {
+    "eyebrow": "Qué pasa después",
+    "title": "De tu mensaje a tu diseño",
+    "steps": [
+      {
+        "when": "Hoy",
+        "title": "Nos cuentas",
+        "text": "Envía el formulario corto o escríbenos por WhatsApp."
+      },
+      {
+        "when": "En pocas horas",
+        "title": "Respondemos",
+        "text": "Confirmamos lo que necesitas y preguntamos lo que falte."
+      },
+      {
+        "when": "48 a 72 horas",
+        "title": "Recibes tu diseño",
+        "text": "Tu página de inicio a medida, gratis, lista para revisar."
+      },
+      {
+        "when": "Tú decides",
+        "title": "Decides tú",
+        "text": "Apruébala y construimos, o vete sin coste."
+      }
+    ]
+  }
+}

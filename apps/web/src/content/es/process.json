@@ -1,0 +1,27 @@
+{
+  "eyebrow": "Cómo funciona",
+  "title": "Del primer mensaje al lanzamiento en cuatro pasos.",
+  "subtitle": "Ves tu diseño antes de gastar nada.",
+  "steps": [
+    {
+      "number": "01",
+      "title": "Cuéntanos sobre tu negocio",
+      "text": "Escríbenos por WhatsApp o rellena un formulario de un minuto: a qué te dedicas, tu web actual y tus objetivos."
+    },
+    {
+      "number": "02",
+      "title": "Consigue tu diseño gratuito",
+      "text": "En 48 a 72 horas, según la complejidad, recibes un diseño de página de inicio a medida en Figma. Sin pago, sin compromiso."
+    },
+    {
+      "number": "03",
+      "title": "Apruebas y construimos",
+      "text": "Pagas el 30 % cuando apruebas el diseño. Construimos entre una semana y un mes, con cambios gratis por el camino."
+    },
+    {
+      "number": "04",
+      "title": "Lanzamiento y crecimiento",
+      "text": "Ves el MVP y pagas el 30 %. El resto vence a los 14 días con tu web en línea."
+    }
+  ]
+}

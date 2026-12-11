@@ -2,7 +2,7 @@
 // CONTENT LOADER
 // -----------------------------------------------------------------------------
 // Components never import JSON files directly. They call these functions.
-// The text comes from src/content/{en,fr,ar}/*.json. Every getter reads the
+// The text comes from src/content/{en,fr,ar,es}/*.json. Every getter reads the
 // language of the page being rendered (see lib/locale-server.ts) unless you pass
 // one explicitly. Later the backend API can replace the JSON; only THIS file
 // changes and every component keeps working.
@@ -27,7 +27,7 @@ type D = Dictionary;
 // the alt text in the page language.
 type MediaItem = {
   id: string;
-  alt: { en: string; fr: string; ar: string };
+  alt: { en: string; fr: string; ar: string; es?: string };
   width: number;
   height: number;
   variants: { width: number; path: string }[];

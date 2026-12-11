@@ -1,10 +1,10 @@
 import styles from "./Flag.module.scss";
 
-export type FlagCode = "en" | "fr" | "ar";
+export type FlagCode = "en" | "fr" | "ar" | "es";
 
 // Round country flags drawn as tiny inline SVGs. (We do not use emoji flags:
 // Windows shows them as plain letters like "GB".)
-//   en = United Kingdom, fr = France, ar = Morocco (for when Arabic is added)
+//   en = United Kingdom, fr = France, ar = Morocco, es = Spain
 export default function Flag({ code }: { code: FlagCode }) {
   return (
     <span className={styles.flagCircle} aria-hidden="true">
@@ -22,6 +22,12 @@ export default function Flag({ code }: { code: FlagCode }) {
           <rect width="10" height="20" fill="#0055A4" />
           <rect x="10" width="10" height="20" fill="#fff" />
           <rect x="20" width="10" height="20" fill="#EF4135" />
+        </svg>
+      )}
+      {code === "es" && (
+        <svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice">
+          <rect width="30" height="20" fill="#AA151B" />
+          <rect y="5" width="30" height="10" fill="#F1BF00" />
         </svg>
       )}
       {code === "ar" && (

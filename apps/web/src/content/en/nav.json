@@ -42,7 +42,8 @@
     {
       "code": "ar",
       "label": "العربية"
-    }
+    },
+    { "code": "es", "label": "Español" }
   ],
   "labels": {
     "mainNavigation": "Main navigation",

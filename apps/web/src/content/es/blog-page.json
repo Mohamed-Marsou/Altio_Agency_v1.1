@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "eyebrow": "Blog",
+    "title": "Notas prácticas para",
+    "accent": "crecer en internet.",
+    "lead": "Artículos breves y honestos sobre webs, búsquedas y venta online, escritos para dueños de negocio en Marruecos."
+  },
+  "categories": {
+    "web": "Webs",
+    "seo": "SEO",
+    "shop": "Tiendas online",
+    "apps": "Apps web",
+    "tips": "Consejos de negocio"
+  },
+  "all": "Todos",
+  "filterLabel": "Filtrar por tema",
+  "featuredTag": "Destacado",
+  "latest": "Últimos artículos",
+  "readMore": "Leer el artículo →",
+  "minRead": "min de lectura",
+  "noResults": "Aún no hay artículos sobre este tema.",
+  "help": {
+    "title": "¿Tienes una pregunta que no hemos respondido?",
+    "cta": "Pregúntanos por WhatsApp",
+    "message": "Hola Altio, tengo una pregunta tras leer vuestro blog."
+  },
+  "post": {
+    "breadcrumbRoot": "Blog",
+    "author": "Equipo Altio",
+    "toc": "En este artículo",
+    "share": "Compartir",
+    "copyLink": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "shareWhatsapp": "Compartir por WhatsApp",
+    "progressLabel": "Progreso de lectura",
+    "endCta": {
+      "title": "¿Quieres que echemos un vistazo a tu web?",
+      "text": "Envíanos tu dirección y te respondemos con tres arreglos rápidos.",
+      "cta": "Chatea por WhatsApp",
+      "message": "Hola Altio, he leído vuestro artículo y me gustaría que revisarais mi web."
+    },
+    "related": "Sigue leyendo"
+  }
+}

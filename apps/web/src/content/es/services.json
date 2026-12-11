@@ -1,0 +1,36 @@
+{
+  "eyebrow": "Lo que construimos",
+  "title": "Todo lo que necesitas para conseguir clientes en internet.",
+  "subtitle": "Cuatro servicios, uno para cada etapa: lanzar, vender, construir y cuidar.",
+  "linkLabel": "Saber más",
+  "items": [
+    {
+      "id": "websites",
+      "icon": "monitor",
+      "title": "Webs de empresa",
+      "text": "Webs rápidas y a medida con SEO y WhatsApp integrados.",
+      "href": "/services/#launch"
+    },
+    {
+      "id": "stores",
+      "icon": "cart",
+      "title": "Tiendas online",
+      "text": "Un catálogo, carrito y pago que convierten a quien navega en comprador.",
+      "href": "/services/#commerce"
+    },
+    {
+      "id": "apps",
+      "icon": "layout",
+      "title": "Apps y plataformas web",
+      "text": "Paneles de administración, reservas y herramientas a medida para gestionar tu negocio.",
+      "href": "/services/#custom"
+    },
+    {
+      "id": "managed",
+      "icon": "shield",
+      "title": "Gestión integral",
+      "text": "Alojamiento, actualizaciones y mejoras mensuales, de las que nos ocupamos nosotros.",
+      "href": "/services/#managed"
+    }
+  ]
+}

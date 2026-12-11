@@ -65,8 +65,8 @@ test("create a post with a cover picture, in three languages", async ({ page }) 
   await page.locator("dialog input[type=file]").setInputFiles({ name: "cover.jpg", mimeType: "image/jpeg", buffer: await picture() });
   await expect(page.getByRole("button", { name: "Change picture" })).toBeVisible({ timeout: 15_000 });
 
-  // French and Arabic: copy the English text, then change the titles
-  for (const [tab, title] of [["Français", "Mon article de test sur WhatsApp"], ["العربية", "مقالي التجريبي عن واتساب"]] as const) {
+  // French, Arabic and Spanish: copy the English text, then change the titles
+  for (const [tab, title] of [["Français", "Mon article de test sur WhatsApp"], ["العربية", "مقالي التجريبي عن واتساب"], ["Español", "Mi artículo de prueba sobre WhatsApp"]] as const) {
     await page.getByRole("tab", { name: tab }).click();
     await page.getByRole("button", { name: /Copy the English text/ }).click();
     await page.getByLabel("Title", { exact: true }).fill(title);
@@ -77,7 +77,7 @@ test("create a post with a cover picture, in three languages", async ({ page }) 
   await expect(page).toHaveURL(/slug=my-test-article-about-whatsapp/);
 
   // It is written in the three files
-  for (const [locale, title] of [["en", "My test article about WhatsApp"], ["fr", "Mon article de test sur WhatsApp"], ["ar", "مقالي التجريبي عن واتساب"]]) {
+  for (const [locale, title] of [["en", "My test article about WhatsApp"], ["fr", "Mon article de test sur WhatsApp"], ["ar", "مقالي التجريبي عن واتساب"], ["es", "Mi artículo de prueba sobre WhatsApp"]]) {
     const file = JSON.parse(readFileSync(path.join(contentDir, locale, "posts.json"), "utf8")) as { slug: string; title: string; cover?: string }[];
     const entry = file.find((p) => p.slug === "my-test-article-about-whatsapp");
     expect(entry?.title).toBe(title);
@@ -144,7 +144,7 @@ test("delete the post from the list (with a confirmation)", async ({ page }) => 
   await row.getByRole("button", { name: "Delete" }).click();
   await page.getByRole("button", { name: "Delete post" }).click();
   await waitForList(page, /7 of 7 posts/);
-  for (const locale of ["en", "fr", "ar"]) {
+  for (const locale of ["en", "fr", "ar", "es"]) {
     const file = JSON.parse(readFileSync(path.join(contentDir, locale, "posts.json"), "utf8")) as { slug: string }[];
     expect(file.some((p) => p.slug === "my-test-article-about-whatsapp")).toBe(false);
   }
@@ -217,7 +217,7 @@ test("create, edit and delete a project", async ({ page }) => {
   await page.getByLabel("Label (e.g. Real estate)").fill("Food");
   await page.getByLabel("Short description").fill("A test project created by the end to end test.");
   await page.getByLabel(/Main result/).fill("×2 orders");
-  for (const tab of ["Français", "العربية"]) {
+  for (const tab of ["Français", "العربية", "Español"]) {
     await page.getByRole("tab", { name: tab }).click();
     await page.getByRole("button", { name: /Copy the English text/ }).click();
   }

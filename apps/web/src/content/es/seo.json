@@ -1,0 +1,51 @@
+{
+  "siteName": "Altio",
+  "locale": "es_ES",
+  "ogAlt": "Altio, webs y apps web para clientes en Marruecos",
+  "pages": {
+    "home": {
+      "title": "Agencia de diseño web en Tánger, Marruecos",
+      "description": "Webs a medida, tiendas online y apps web para clientes en Marruecos y en todo el mundo. Consigue un diseño gratuito de tu página de inicio en 48 horas y paga solo si te encanta."
+    },
+    "services": {
+      "title": "Servicios de diseño y desarrollo web",
+      "description": "Webs de empresa, tiendas online, apps web y gestión integral para clientes en Marruecos. Todos los servicios empiezan con un diseño gratuito que apruebas antes de pagar."
+    },
+    "work": {
+      "title": "Nuestros trabajos: proyectos reales y casos de estudio",
+      "description": "Proyectos reales de Altio: webs, tiendas online, apps web y gestión integral para clientes en Marruecos, cada uno con su historia y resultados medidos."
+    },
+    "blog": {
+      "title": "Blog: webs, búsquedas y venta online",
+      "description": "Artículos prácticos sobre webs, búsquedas en Google y venta online, escritos para dueños de negocio en Marruecos. Breves, claros y fáciles de aplicar esta semana."
+    },
+    "about": {
+      "title": "Sobre la agencia",
+      "description": "Altio es una agencia de ingenieros full-stack y diseñadores en Tánger. Primero diseñamos, después construimos bien y seguimos a tu lado cuando tu web está en línea."
+    },
+    "contact": {
+      "title": "Contáctanos por WhatsApp o formulario",
+      "description": "Cuéntanos sobre tu negocio por WhatsApp o con un formulario corto. Respondemos con un diseño de página de inicio a medida en 48 a 72 horas, gratis y sin compromiso."
+    },
+    "freeDesign": {
+      "title": "Consigue el diseño gratuito de tu web en 48 a 72 horas",
+      "description": "Recibe un diseño de página de inicio a medida en 48 a 72 horas, gratis y sin compromiso. Mira tu web antes de pagar nada y decide después si quieres construirla."
+    },
+    "referrals": {
+      "title": "Recomienda a un cliente y recibe tu recompensa",
+      "description": "Trae a un cliente, recibe tu recompensa. Presenta un negocio a Altio y elige tu recompensa cuando se haga cliente. Reglas simples, recompensas claras, sin límites."
+    },
+    "privacy": {
+      "title": "Privacidad y cookies",
+      "description": "Qué datos recoge Altio (casi ninguno hoy), cómo los usamos, cuánto tiempo los conservamos y cuáles son tus derechos, explicado en palabras sencillas y sin jerga legal."
+    },
+    "terms": {
+      "title": "Términos del servicio",
+      "description": "El diseño gratuito, el calendario de pagos, los cambios gratis, la propiedad de tu web y el paquete Managed, explicados con claridad antes de empezar a trabajar con nosotros."
+    },
+    "notFound": {
+      "title": "Página no encontrada",
+      "description": "Esta página no existe o se ha movido. Vuelve al inicio de Altio o escríbenos por WhatsApp y te llevamos enseguida al sitio correcto."
+    }
+  }
+}

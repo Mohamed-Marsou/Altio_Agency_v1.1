@@ -1,0 +1,29 @@
+{
+  "eyebrow": "FAQ",
+  "title": "Las preguntas que más nos hacen.",
+  "subtitle": "¿Aún tienes dudas?",
+  "linkLabel": "Escríbenos por WhatsApp.",
+  "linkMessage": "Hola Altio, tengo una pregunta antes de empezar.",
+  "items": [
+    {
+      "question": "¿Cuánto cuesta una web?",
+      "answer": "Cada paquete está descrito arriba y damos precios cuando entendemos tu negocio. Siempre recibes un presupuesto por escrito antes de empezar nada."
+    },
+    {
+      "question": "¿Cuánto tarda?",
+      "answer": "Recibes tu diseño gratuito en 48 a 72 horas, según la complejidad. Cuando lo apruebas, construimos entre una semana y un mes, con cambios gratis por el camino."
+    },
+    {
+      "question": "¿De verdad no pago nada por el diseño?",
+      "answer": "Sí. El diseño de la página de inicio es gratis, sin pago y sin compromiso. Solo pagas cuando lo apruebas y empezamos a construir."
+    },
+    {
+      "question": "¿De quién es la web?",
+      "answer": "Con Launch, Commerce y Custom, la web es tuya. Con el paquete Managed, nos ocupamos de todo y tú tienes acceso, pero no el código fuente."
+    },
+    {
+      "question": "¿Qué pasa después del lanzamiento?",
+      "answer": "Tienes 3 cambios gratis tras el lanzamiento. Después te ayudamos por tareas, o puedes pasar al paquete Managed para alojamiento, actualizaciones y soporte prioritario."
+    }
+  ]
+}

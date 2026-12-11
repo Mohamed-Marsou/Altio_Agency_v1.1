@@ -1,0 +1,136 @@
+{
+  "hero": {
+    "eyebrow": "Recomendaciones",
+    "title": "Trae a un cliente,",
+    "accent": "recibe tu recompensa.",
+    "lead": "¿Conoces un negocio que necesita una web? Preséntanoslo. Cuando se haga cliente, te lo agradecemos como se debe. Abierto a todos: antiguos clientes y visitantes.",
+    "primary": {
+      "label": "Recomienda a alguien por WhatsApp",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, me gustaría recomendaros un negocio."
+    },
+    "secondary": "Rellena el formulario",
+    "cards": [
+      {
+        "number": "1",
+        "title": "Tú",
+        "text": "Presentas un negocio"
+      },
+      {
+        "number": "2",
+        "title": "Ellos",
+        "text": "Reciben un diseño gratis"
+      },
+      {
+        "number": "3",
+        "title": "Recompensa",
+        "text": "Tú eliges cómo"
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Cómo funciona",
+    "title": "Tres pasos sencillos",
+    "items": [
+      {
+        "title": "Preséntanoslos",
+        "text": "Envíanos su nombre y su WhatsApp, o comparte nuestra web. Pregúntales siempre antes."
+      },
+      {
+        "title": "Se hacen clientes",
+        "text": "Diseñamos su página de inicio gratis. Si les encanta, el proyecto empieza."
+      },
+      {
+        "title": "Recibes tu recompensa",
+        "text": "Cuando han pagado por completo, acordamos juntos tu recompensa."
+      }
+    ]
+  },
+  "rewards": {
+    "eyebrow": "Recompensas",
+    "title": "Eliges lo que te conviene",
+    "lead": "Los importes se acuerdan caso por caso, según el proyecto.",
+    "items": [
+      {
+        "icon": "C",
+        "title": "Crédito",
+        "text": "Descuento en tu próximo proyecto."
+      },
+      {
+        "icon": "M",
+        "title": "Cuidado gratis",
+        "text": "Meses de gestión Managed gratis."
+      },
+      {
+        "icon": "€",
+        "title": "Efectivo",
+        "text": "Un pago directo, acordado contigo."
+      },
+      {
+        "icon": "U",
+        "title": "Mejoras",
+        "text": "Servicios gratis o funciones extra."
+      }
+    ],
+    "rules": [
+      "La recompensa se entrega cuando el cliente recomendado ha pagado por completo",
+      "No se admiten autorrecomendaciones",
+      "Nunca contactamos con nadie sin su consentimiento",
+      "Altio puede retener recompensas en caso de abuso"
+    ]
+  },
+  "form": {
+    "title": "Recomendar a alguien",
+    "subtitle": "Lleva un minuto. Solo los contactamos si están de acuerdo.",
+    "fields": {
+      "yourName": {
+        "label": "Tu nombre",
+        "placeholder": "Sara Benali"
+      },
+      "yourPhone": {
+        "label": "Tu WhatsApp",
+        "placeholder": "+212 6XX XX XX XX"
+      },
+      "theirName": {
+        "label": "¿A quién recomiendas?",
+        "placeholder": "Karim, dueño del Café Médina"
+      },
+      "theirPhone": {
+        "label": "Su WhatsApp (si están de acuerdo)",
+        "placeholder": "+212 6XX XX XX XX"
+      },
+      "reward": {
+        "label": "Recompensa preferida"
+      }
+    },
+    "rewardOptions": [
+      "Crédito",
+      "Cuidado gratis",
+      "Efectivo",
+      "Mejoras",
+      "Aún no lo sé"
+    ],
+    "submit": "Enviar por WhatsApp",
+    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar.",
+    "promises": ["Han aceptado que los contactemos", "Nunca compartimos datos"],
+    "errors": {
+      "yourName": "Escribe tu nombre.",
+      "yourPhone": "Escribe un número en el que podamos contactarte por WhatsApp.",
+      "theirName": "Cuéntanos a quién recomiendas.",
+      "tooLong": "Es demasiado largo. Acórtalo, por favor.",
+      "tooFast": "Revisa tus respuestas una vez más y vuelve a enviar.",
+      "rateLimit": "Ya has enviado varios mensajes. Espera unos minutos o escríbenos por WhatsApp."
+    },
+    "messageTemplate": {
+      "intro": "Hola Altio, me gustaría recomendar a alguien.",
+      "yourName": "Mi nombre",
+      "theirName": "Recomiendo a",
+      "theirPhone": "Su WhatsApp",
+      "reward": "Recompensa preferida"
+    },
+    "emailFallback": "¿Prefieres el correo? Envíalo por correo",
+    "openWhatsapp": "¿No se abrió WhatsApp? Toca aquí",
+    "sent": "WhatsApp está abierto con tu mensaje. Pulsa enviar allí para terminar.",
+    "emailSubject": "Recomendación"
+  }
+}

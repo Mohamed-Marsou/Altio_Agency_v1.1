@@ -1,21 +1,49 @@
 {
   "links": [
-    { "label": "الرئيسية", "href": "/" },
-    { "label": "الخدمات", "href": "/services/" },
-    { "label": "أعمالنا", "href": "/work/" },
-    { "label": "من نحن", "href": "/about/" },
-    { "label": "المدونة", "href": "/blog/" },
-    { "label": "اتصل بنا", "href": "/contact/" }
+    {
+      "label": "الرئيسية",
+      "href": "/"
+    },
+    {
+      "label": "الخدمات",
+      "href": "/services/"
+    },
+    {
+      "label": "أعمالنا",
+      "href": "/work/"
+    },
+    {
+      "label": "من نحن",
+      "href": "/about/"
+    },
+    {
+      "label": "المدونة",
+      "href": "/blog/"
+    },
+    {
+      "label": "اتصل بنا",
+      "href": "/contact/"
+    }
   ],
   "cta": {
     "label": "احصل على تصميمك المجاني",
     "hoverLabel": "راسلنا الآن",
-    "message": "مرحباً ألتيو، أرغب في الحصول على تصميم مجاني لمشروعي."
+    "message": "مرحباً Altio، أرغب في الحصول على تصميم مجاني لمشروعي."
   },
   "languages": [
-    { "code": "en", "label": "English" },
-    { "code": "fr", "label": "Français" },
-    { "code": "ar", "label": "العربية" }
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "fr",
+      "label": "Français"
+    },
+    {
+      "code": "ar",
+      "label": "العربية"
+    },
+    { "code": "es", "label": "Español" }
   ],
   "labels": {
     "mainNavigation": "التنقل الرئيسي",

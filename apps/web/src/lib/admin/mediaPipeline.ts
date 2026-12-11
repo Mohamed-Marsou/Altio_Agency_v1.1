@@ -107,7 +107,7 @@ export function toMediaEntry(processed: ProcessedImage, originalName: string): M
     id: processed.id,
     hash: processed.hash,
     originalName: originalName.replace(/[^\p{L}\p{N}._ -]/gu, "").slice(0, 100) || "image",
-    alt: { en: "", fr: "", ar: "" },
+    alt: { en: "", fr: "", ar: "", es: "" },
     width: processed.width,
     height: processed.height,
     variants: processed.files.map((file) => ({ width: file.width, path: variantPath(processed.id, file.width), bytes: file.bytes })),

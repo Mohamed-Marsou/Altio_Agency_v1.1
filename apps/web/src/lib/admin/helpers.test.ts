@@ -48,9 +48,9 @@ describe("pickVariant", () => {
 });
 
 describe("starting points for new items", () => {
-  it("a new post has three languages and one empty paragraph", () => {
+  it("a new post has four languages and one empty paragraph", () => {
     const post = emptyPost();
-    expect(Object.keys(post.i18n)).toEqual(["en", "fr", "ar"]);
+    expect(Object.keys(post.i18n)).toEqual(["en", "fr", "ar", "es"]);
     expect(post.i18n.en.body).toHaveLength(1);
     expect(postRecordSchema.safeParse(post).success).toBe(false); // empty fields are refused until filled
   });

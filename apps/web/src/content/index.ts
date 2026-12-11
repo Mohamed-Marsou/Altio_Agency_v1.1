@@ -1,5 +1,5 @@
 // The list of every content file per language (generated once, edit by hand when adding a file).
-// To add a new JSON file: create it in content/en, content/fr and content/ar, then add its three import lines here.
+// To add a new JSON file: create it in content/en, content/fr, content/ar and content/es, then add its four import lines here.
 
 import enAbout from "./en/about.json";
 import enAudiences from "./en/audiences.json";
@@ -76,6 +76,32 @@ import arWhy from "./ar/why.json";
 import arWork from "./ar/work.json";
 import arWorkPage from "./ar/work-page.json";
 import arSeo from "./ar/seo.json";
+
+import esAbout from "./es/about.json";
+import esAudiences from "./es/audiences.json";
+import esBlogPage from "./es/blog-page.json";
+import esContact from "./es/contact.json";
+import esCta from "./es/cta.json";
+import esFaq from "./es/faq.json";
+import esFooter from "./es/footer.json";
+import esFreeDesign from "./es/free-design.json";
+import esHero from "./es/hero.json";
+import esLegal from "./es/legal.json";
+import esNav from "./es/nav.json";
+import esNotFound from "./es/not-found.json";
+import esPacks from "./es/packs.json";
+import esPosts from "./es/posts.json";
+import esProblem from "./es/problem.json";
+import esProcess from "./es/process.json";
+import esProjects from "./es/projects.json";
+import esProof from "./es/proof.json";
+import esReferrals from "./es/referrals.json";
+import esServices from "./es/services.json";
+import esServicesPage from "./es/services-page.json";
+import esWhy from "./es/why.json";
+import esWork from "./es/work.json";
+import esWorkPage from "./es/work-page.json";
+import esSeo from "./es/seo.json";
 
 const en = {
   about: enAbout,
@@ -158,7 +184,34 @@ const ar = {
   workPage: arWorkPage,
   seo: arSeo,
 };
+const es = {
+  about: esAbout,
+  audiences: esAudiences,
+  blogPage: esBlogPage,
+  contact: esContact,
+  cta: esCta,
+  faq: esFaq,
+  footer: esFooter,
+  freeDesign: esFreeDesign,
+  hero: esHero,
+  legal: esLegal,
+  nav: esNav,
+  notFound: esNotFound,
+  packs: esPacks,
+  posts: esPosts,
+  problem: esProblem,
+  process: esProcess,
+  projects: esProjects,
+  proof: esProof,
+  referrals: esReferrals,
+  services: esServices,
+  servicesPage: esServicesPage,
+  why: esWhy,
+  work: esWork,
+  workPage: esWorkPage,
+  seo: esSeo,
+};
 
-export type Locale = "en" | "fr" | "ar";
+export type Locale = "en" | "fr" | "ar" | "es";
 export type Dictionary = typeof en;
-export const dictionaries: Record<Locale, Dictionary> = { en, fr, ar };
+export const dictionaries: Record<Locale, Dictionary> = { en, fr, ar, es };

@@ -6,7 +6,7 @@
 // and checks the answers. Exit code 1 = something is wrong (the deploy job fails).
 // =============================================================================
 const base = (process.argv[2] ?? "http://127.0.0.1:4173").replace(/\/$/, "");
-const LOCALES = ["en", "fr", "ar"];
+const LOCALES = ["en", "fr", "ar", "es"];
 let failures = 0;
 
 async function check(name, run) {

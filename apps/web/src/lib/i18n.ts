@@ -1,11 +1,11 @@
 // =============================================================================
-// i18n HELPERS (languages: English, French, Arabic)
+// i18n HELPERS (languages: English, French, Arabic, Spanish)
 // -----------------------------------------------------------------------------
 // Pure functions, no React: safe to use on the server, in the browser and in tests.
-// URLs always start with the language:  /en/services/  /fr/services/  /ar/services/
+// URLs always start with the language:  /en/services/  /fr/services/  /ar/services/  /es/services/
 // =============================================================================
 
-export const LOCALES = ["en", "fr", "ar"] as const;
+export const LOCALES = ["en", "fr", "ar", "es"] as const;
 export type Locale = (typeof LOCALES)[number];
 
 // The language used when a visitor has no saved choice (see the "/" page).
@@ -15,10 +15,11 @@ export const LOCALE_NAMES: Record<Locale, string> = {
   en: "English",
   fr: "Français",
   ar: "العربية",
+  es: "Español",
 };
 
 /** Open Graph locale codes. */
-export const OG_LOCALES: Record<Locale, string> = { en: "en_US", fr: "fr_FR", ar: "ar_MA" };
+export const OG_LOCALES: Record<Locale, string> = { en: "en_US", fr: "fr_FR", ar: "ar_MA", es: "es_ES" };
 
 export function isLocale(value: string | undefined | null): value is Locale {
   return !!value && (LOCALES as readonly string[]).includes(value);

@@ -1,0 +1,60 @@
+{
+  "links": [
+    {
+      "label": "Inicio",
+      "href": "/"
+    },
+    {
+      "label": "Servicios",
+      "href": "/services/"
+    },
+    {
+      "label": "Trabajos",
+      "href": "/work/"
+    },
+    {
+      "label": "Sobre nosotros",
+      "href": "/about/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contact/"
+    }
+  ],
+  "cta": {
+    "label": "Consigue tu diseño gratuito",
+    "hoverLabel": "Escríbenos un mensaje",
+    "message": "Hola Altio, me gustaría un diseño gratuito para mi negocio."
+  },
+  "languages": [
+    {
+      "code": "en",
+      "label": "English"
+    },
+    {
+      "code": "fr",
+      "label": "Français"
+    },
+    {
+      "code": "ar",
+      "label": "العربية"
+    },
+    {
+      "code": "es",
+      "label": "Español"
+    }
+  ],
+  "labels": {
+    "mainNavigation": "Navegación principal",
+    "homeLink": "Inicio de ALTIO",
+    "toggleTheme": "Cambiar modo oscuro",
+    "openMenu": "Abrir menú",
+    "chooseLanguage": "Elegir idioma",
+    "closeMenu": "Cerrar menú",
+    "menuTitle": "Menú"
+  }
+}

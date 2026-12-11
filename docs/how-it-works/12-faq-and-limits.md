@@ -21,7 +21,7 @@
 
 **Why does `build:release` fail?** On purpose: fake phone or email left, `verified` is false, or texts still `draft`. It prints the list.
 
-**Why are French and Arabic marked draft?** They were written by Claude and nobody who reads those languages has checked them yet.
+**Why are French, Arabic and Spanish marked draft?** They are drafts that nobody who reads those languages has checked yet.
 
 **A new post gives 404 in dev.** The dashboard touches the page files so Next refreshes; if it ever happens, restart `npm run dev`.
 
@@ -29,7 +29,7 @@
 
 **Do uploaded pictures go to git?** Yes: `public/uploads` and `content/shared/media.json` are part of the site and are committed.
 
-**Why do some drawings show English words in French and Arabic?** They are decorative mock-ups with fixed English text (see `docs/content-audit.md`, section 3).
+**Why do some drawings show English words in French, Arabic and Spanish?** They are decorative mock-ups with fixed English text (see `docs/content-audit.md`, section 3).
 
 **Is the dashboard private?** It is not uploaded to Hostinger (`deploy.yml` excludes it), is `noindex` in four ways, and can be locked with a password (`npm run admin:password`, see 13). Do not add real data there before the backend login exists.
 

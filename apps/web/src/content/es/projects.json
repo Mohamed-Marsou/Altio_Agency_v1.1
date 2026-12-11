@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "halfway-cafe",
+    "vibe": "store",
+    "art": "store",
+    "featured": true,
+    "status": "live",
+    "url": "halfway.altioagency.com",
+    "category": "stores",
+    "tag": "Pedidos para cafetería",
+    "title": "halfway coffee",
+    "featuredTitle": "halfway: pide antes y recoge en 8 minutos",
+    "teaser": "Una web de café de especialidad donde los clientes piden desde el móvil, pagan al recoger y llegan con todo listo.",
+    "result": "Pide antes, sin cola",
+    "stats": [
+      {
+        "value": "20",
+        "label": "platos de la carta, filtrables"
+      },
+      {
+        "value": "3",
+        "label": "formas de pedir"
+      },
+      {
+        "value": "3",
+        "label": "idiomas"
+      }
+    ],
+    "case": {
+      "heroTitle": "halfway,",
+      "heroAccent": "pide antes y recoge en 8 minutos.",
+      "heroLead": "Un bar de café de especialidad y bocadillos en Tánger que quería que la cola desapareciera. Construimos una web de pedidos que funciona en el navegador, sin app que instalar.",
+      "liveSince": "En línea ahora",
+      "facts": {
+        "client": "Bar de café de especialidad",
+        "service": "Web de pedidos online",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Un buen bar con cola en la puerta",
+        "lead": "Los clientes querían su café rápido y el equipo quería seguir en la máquina.",
+        "pains": [
+          "Pedidos tomados uno a uno en la barra",
+          "Sin forma de pedir antes en un descanso",
+          "Sin una forma sencilla de hacer volver a los habituales"
+        ],
+        "notes": ["Cola", "Solo en barra", "Sin fidelización"]
+      },
+      "journey": [
+        {
+          "when": "Paso 1",
+          "title": "Descubrir",
+          "text": "Conocimos la carta, las horas punta y cómo trabaja el equipo en la barra."
+        },
+        {
+          "when": "Paso 2",
+          "title": "Diseño",
+          "text": "Un diseño cálido y apetecible con la carta en primer plano."
+        },
+        {
+          "when": "Paso 3",
+          "title": "Construcción",
+          "text": "Una carta en vivo con filtros, carrito, franjas de recogida y pedidos desde la mesa."
+        },
+        {
+          "when": "Paso 4",
+          "title": "Lanzamiento",
+          "text": "En línea en su propio enlace, en inglés, francés y árabe."
+        }
+      ],
+      "built": [
+        {
+          "title": "Pedido para recoger",
+          "text": "Elige una franja horaria, paga al recoger y recibe un mensaje cuando el pedido esté listo.",
+          "visual": "cart"
+        },
+        {
+          "title": "Pide desde la mesa",
+          "text": "Escanea un código QR, pide, y el equipo te lo lleva.",
+          "visual": "admin"
+        },
+        {
+          "title": "WhatsApp y club de fidelidad",
+          "text": "Pide por mensaje, y cada 8.ª taza es gratis solo con un número de teléfono.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Pedidos online",
+            "value": 0
+          },
+          {
+            "label": "Pide desde la mesa",
+            "value": 0
+          },
+          {
+            "label": "Fidelidad para los habituales",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Pedidos online",
+            "value": 100
+          },
+          {
+            "label": "Pide desde la mesa",
+            "value": 100
+          },
+          {
+            "label": "Fidelidad para los habituales",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "~8 min",
+          "label": "Hora de recogida visible",
+          "note": "Los clientes la ven antes de pedir"
+        },
+        {
+          "value": "3",
+          "label": "Formas de pedir",
+          "note": "Recoger, mesa, WhatsApp"
+        },
+        {
+          "value": "0",
+          "label": "Apps que instalar",
+          "note": "Funciona en el navegador"
+        }
+      ],
+      "quote": {
+        "text": "Pide antes. Recoge en 8 minutos.",
+        "by": "La promesa en la web publicada"
+      }
+    }
+  },
+  {
+    "slug": "bus-tours-morocco",
+    "vibe": "app",
+    "art": "app",
+    "featured": false,
+    "status": "live",
+    "url": "theohartley.altioagency.com",
+    "category": "apps",
+    "tag": "Rutas y tienda de fotos",
+    "title": "Theo Hartley, viajes por Marruecos",
+    "featuredTitle": "",
+    "teaser": "Viajes en autobús en grupos pequeños con reserva de asientos, y una tienda de fotos que vende copias y archivos a tamaño completo.",
+    "result": "Reservas y tienda en una sola web",
+    "stats": [
+      {
+        "value": "12",
+        "label": "asientos por viaje"
+      },
+      {
+        "value": "4",
+        "label": "salidas abiertas"
+      },
+      {
+        "value": "2",
+        "label": "idiomas"
+      }
+    ],
+    "case": {
+      "heroTitle": "Theo Hartley,",
+      "heroAccent": "el camino largo por Marruecos.",
+      "heroLead": "Un conductor, constructor y fotógrafo que organiza viajes en grupos pequeños en un autobús escolar reconstruido. Necesitaba una sola web para reservar asientos y vender sus fotos.",
+      "liveSince": "En línea ahora",
+      "facts": {
+        "client": "Organizador de rutas y fotógrafo",
+        "service": "Web de reservas y tienda de fotos",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Dos negocios y ningún sitio para ninguno",
+        "lead": "Los asientos y las fotos se vendían por mensaje, y la historia del autobús se perdía.",
+        "pains": [
+          "Disponibilidad de asientos llevada a mano",
+          "Ningún lugar seguro para vender fotos",
+          "La historia y la ruta, difíciles de compartir"
+        ],
+        "notes": ["Asientos manuales", "Sin tienda", "Historia perdida"]
+      },
+      "journey": [
+        {
+          "when": "Paso 1",
+          "title": "Descubrir",
+          "text": "Conocimos las rutas, el autobús y cómo se reservan y se pagan los viajes."
+        },
+        {
+          "when": "Paso 2",
+          "title": "Diseño",
+          "text": "Un aspecto de atlas de campo: mapas, láminas y el propio camino."
+        },
+        {
+          "when": "Paso 3",
+          "title": "Construcción",
+          "text": "Salidas con asientos en vivo, bloqueo de 48 horas, cuentas y una tienda de fotos."
+        },
+        {
+          "when": "Paso 4",
+          "title": "Lanzamiento",
+          "text": "En línea en su propio enlace, en inglés y francés."
+        }
+      ],
+      "built": [
+        {
+          "title": "Salidas con asientos en vivo",
+          "text": "Cada viaje muestra los asientos libres y el precio, y un asiento se puede reservar durante 48 horas.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Una tienda de fotos",
+          "text": "Mira una foto con su marca de agua, cómprala y recibe por correo el archivo limpio a tamaño completo.",
+          "visual": "cart"
+        },
+        {
+          "title": "Una cuenta para todo",
+          "text": "Las reservas y los pedidos de fotos viven en una sola cuenta verificada.",
+          "visual": "admin"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Reserva de asientos online",
+            "value": 0
+          },
+          {
+            "label": "Venta de fotos",
+            "value": 0
+          },
+          {
+            "label": "Historia de la ruta y del autobús",
+            "value": 20
+          }
+        ],
+        "after": [
+          {
+            "label": "Reserva de asientos online",
+            "value": 100
+          },
+          {
+            "label": "Venta de fotos",
+            "value": 100
+          },
+          {
+            "label": "Historia de la ruta y del autobús",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "12",
+          "label": "Asientos en cada viaje",
+          "note": "Mostrados en vivo en la web"
+        },
+        {
+          "value": "48 h",
+          "label": "Reserva de asiento",
+          "note": "Mientras se organiza el depósito"
+        },
+        {
+          "value": "2",
+          "label": "Negocios, una sola web",
+          "note": "Rutas y tienda de fotos"
+        }
+      ],
+      "quote": {
+        "text": "Aquí nunca tengo prisa. La carretera muestra su mejor cara a quien sabe esperar.",
+        "by": "Theo Hartley, desde la web publicada"
+      }
+    }
+  },
+  {
+    "slug": "ibn-battouta-school",
+    "vibe": "managed",
+    "art": "managed",
+    "featured": false,
+    "status": "live",
+    "url": "ibnbattouta.altioagency.com",
+    "category": "websites",
+    "tag": "Web de colegio",
+    "title": "Groupe Scolaire Ibn Battouta",
+    "featuredTitle": "",
+    "teaser": "La web trilingüe de un colegio privado con programas, reserva de visitas y admisiones por WhatsApp.",
+    "result": "Admisiones en un toque",
+    "stats": [
+      {
+        "value": "4",
+        "label": "niveles escolares"
+      },
+      {
+        "value": "5",
+        "label": "idiomas enseñados"
+      },
+      {
+        "value": "3",
+        "label": "idiomas de la web"
+      }
+    ],
+    "case": {
+      "heroTitle": "Ibn Battouta,",
+      "heroAccent": "con raíces en Tánger, abierto al mundo.",
+      "heroLead": "Un colegio privado desde infantil hasta bachillerato que quería que las familias lo entendieran en minutos y pidieran una visita sin fricción.",
+      "liveSince": "En línea ahora",
+      "facts": {
+        "client": "Colegio privado, Tánger",
+        "service": "Web de colegio",
+        "timeline": "2026",
+        "stack": "Next.js · Vercel"
+      },
+      "problem": {
+        "title": "Las familias deciden rápido",
+        "lead": "Las familias comparan colegios en el móvil y necesitan respuestas antes de llamar.",
+        "pains": [
+          "Programas difíciles de encontrar por edad",
+          "Ninguna forma sencilla de reservar una visita",
+          "Las familias leen en distintos idiomas, la web hablaba uno"
+        ],
+        "notes": ["Difícil de explorar", "Sin visitas", "Un solo idioma"]
+      },
+      "journey": [
+        {
+          "when": "Paso 1",
+          "title": "Descubrir",
+          "text": "Conocimos los niveles, los idiomas y lo que preguntan primero las familias."
+        },
+        {
+          "when": "Paso 2",
+          "title": "Diseño",
+          "text": "Un diseño sereno y luminoso que se siente como el campus."
+        },
+        {
+          "when": "Paso 3",
+          "title": "Construcción",
+          "text": "Programas por edad, páginas de robótica e inclusión, admisiones y solicitudes de visita."
+        },
+        {
+          "when": "Paso 4",
+          "title": "Lanzamiento",
+          "text": "En línea en su propio enlace, en francés, inglés y español."
+        }
+      ],
+      "built": [
+        {
+          "title": "Programas por edad",
+          "text": "Infantil, primaria, secundaria y bachillerato, cada uno con su página.",
+          "visual": "listing"
+        },
+        {
+          "title": "Visitas y admisiones",
+          "text": "Las familias piden una visita o una admisión en un mensaje, por WhatsApp.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Robótica e inclusión",
+          "text": "Los horarios de los talleres y el apoyo a necesidades especiales se encuentran fácilmente.",
+          "visual": "calendar"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Programas por edad",
+            "value": 20
+          },
+          {
+            "label": "Solicitudes de visita online",
+            "value": 0
+          },
+          {
+            "label": "Web en 3 idiomas",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Programas por edad",
+            "value": 100
+          },
+          {
+            "label": "Solicitudes de visita online",
+            "value": 100
+          },
+          {
+            "label": "Web en 3 idiomas",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "4",
+          "label": "Niveles, de 3 a 17 años",
+          "note": "Cada uno con su página"
+        },
+        {
+          "value": "3",
+          "label": "Idiomas de la web",
+          "note": "Francés, inglés, español"
+        },
+        {
+          "value": "1 toque",
+          "label": "Para pedir una visita",
+          "note": "Por WhatsApp"
+        }
+      ],
+      "quote": {
+        "text": "Con raíces en Tánger, abierto al mundo.",
+        "by": "El lema del colegio, desde la web publicada"
+      }
+    }
+  }
+]

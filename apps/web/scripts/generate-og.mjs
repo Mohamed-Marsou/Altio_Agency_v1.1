@@ -36,7 +36,7 @@ function wrap(text, max) {
   return lines;
 }
 
-for (const locale of ["en", "fr", "ar"]) {
+for (const locale of ["en", "fr", "ar", "es"]) {
   const hero = JSON.parse(readFileSync(path.join(root, `src/content/${locale}/hero.json`), "utf8"));
   const rtl = locale === "ar";
   const x = rtl ? 1080 : 120;

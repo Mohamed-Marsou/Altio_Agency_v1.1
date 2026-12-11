@@ -6,6 +6,7 @@ describe("i18n helpers", () => {
     expect(isLocale("en")).toBe(true);
     expect(isLocale("fr")).toBe(true);
     expect(isLocale("ar")).toBe(true);
+    expect(isLocale("es")).toBe(true);
     expect(isLocale("de")).toBe(false);
     expect(isLocale(undefined)).toBe(false);
   });
@@ -13,6 +14,7 @@ describe("i18n helpers", () => {
   it("writes Arabic right to left and the others left to right", () => {
     expect(dirOf("ar")).toBe("rtl");
     expect(dirOf("fr")).toBe("ltr");
+    expect(dirOf("es")).toBe("ltr");
     expect(dirOf("en")).toBe("ltr");
   });
 

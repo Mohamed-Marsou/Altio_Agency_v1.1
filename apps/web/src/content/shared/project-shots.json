@@ -7,7 +7,8 @@
       "caption": {
         "en": "Home: order ahead, pick up in 8 minutes",
         "fr": "Accueil : commandez à l'avance, récupérez en 8 minutes",
-        "ar": "الرئيسية: اطلب مسبقاً واستلم خلال 8 دقائق"
+        "ar": "الرئيسية: اطلب مسبقاً واستلم خلال 8 دقائق",
+        "es": "Inicio: pide antes y recoge en 8 minutos"
       }
     },
     {
@@ -17,7 +18,8 @@
       "caption": {
         "en": "Today's menu, with filters and allergens",
         "fr": "Le menu du jour, avec filtres et allergènes",
-        "ar": "قائمة اليوم مع التصفية والمواد المسببة للحساسية"
+        "ar": "قائمة اليوم مع التصفية والمواد المسببة للحساسية",
+        "es": "La carta del día, con filtros y alérgenos"
       }
     },
     {
@@ -27,7 +29,8 @@
       "caption": {
         "en": "Lunch sandwiches and the three ways to order",
         "fr": "Sandwichs du midi et les trois façons de commander",
-        "ar": "ساندويتشات الغداء وطرق الطلب الثلاث"
+        "ar": "ساندويتشات الغداء وطرق الطلب الثلاث",
+        "es": "Bocadillos del mediodía y las tres formas de pedir"
       }
     },
     {
@@ -37,7 +40,8 @@
       "caption": {
         "en": "The loyalty club: every 8th cup is free",
         "fr": "Le club fidélité : la 8e tasse est offerte",
-        "ar": "نادي الولاء: الكوب الثامن مجاني"
+        "ar": "نادي الولاء: الكوب الثامن مجاني",
+        "es": "El club de fidelidad: la 8.ª taza es gratis"
       }
     },
     {
@@ -47,7 +51,8 @@
       "caption": {
         "en": "The roastery, opening hours and the map",
         "fr": "La torréfaction, les horaires et le plan",
-        "ar": "المحمصة وساعات العمل والخريطة"
+        "ar": "المحمصة وساعات العمل والخريطة",
+        "es": "El tostado, el horario y el mapa"
       }
     }
   ],
@@ -59,7 +64,8 @@
       "caption": {
         "en": "Home: the long way round Morocco",
         "fr": "Accueil : le chemin le plus long à travers le Maroc",
-        "ar": "الرئيسية: الطريق الأطول عبر المغرب"
+        "ar": "الرئيسية: الطريق الأطول عبر المغرب",
+        "es": "Inicio: el camino más largo por Marruecos"
       }
     },
     {
@@ -69,7 +75,8 @@
       "caption": {
         "en": "Departures with live seats and prices",
         "fr": "Départs avec places en direct et prix",
-        "ar": "الرحلات مع المقاعد الحية والأسعار"
+        "ar": "الرحلات مع المقاعد الحية والأسعار",
+        "es": "Salidas con asientos en vivo y precios"
       }
     },
     {
@@ -79,7 +86,8 @@
       "caption": {
         "en": "The bus, built by hand, and the monthly route",
         "fr": "Le bus, construit à la main, et l'itinéraire du mois",
-        "ar": "الحافلة المبنية يدوياً ومسار الشهر"
+        "ar": "الحافلة المبنية يدوياً ومسار الشهر",
+        "es": "El autobús, construido a mano, y la ruta del mes"
       }
     },
     {
@@ -89,7 +97,8 @@
       "caption": {
         "en": "The gallery and the driver's story",
         "fr": "La galerie et l'histoire du conducteur",
-        "ar": "المعرض وقصة السائق"
+        "ar": "المعرض وقصة السائق",
+        "es": "La galería y la historia del conductor"
       }
     },
     {
@@ -99,7 +108,8 @@
       "caption": {
         "en": "The photo shop and how booking works",
         "fr": "La boutique photo et le fonctionnement de la réservation",
-        "ar": "متجر الصور وطريقة الحجز"
+        "ar": "متجر الصور وطريقة الحجز",
+        "es": "La tienda de fotos y cómo funciona la reserva"
       }
     }
   ],
@@ -111,7 +121,8 @@
       "caption": {
         "en": "Home: rooted in Tangier, open to the world",
         "fr": "Accueil : enraciné à Tanger, ouvert sur le monde",
-        "ar": "الرئيسية: متجذرون في طنجة، منفتحون على العالم"
+        "ar": "الرئيسية: متجذرون في طنجة، منفتحون على العالم",
+        "es": "Inicio: con raíces en Tánger, abierto al mundo"
       }
     },
     {
@@ -121,7 +132,8 @@
       "caption": {
         "en": "Programmes from nursery to baccalaureate",
         "fr": "Programmes de la maternelle au baccalauréat",
-        "ar": "البرامج من الروض إلى البكالوريا"
+        "ar": "البرامج من الروض إلى البكالوريا",
+        "es": "Programas desde infantil hasta bachillerato"
       }
     },
     {
@@ -131,7 +143,8 @@
       "caption": {
         "en": "The campus: small classes, library, safe site",
         "fr": "Le campus : petites classes, bibliothèque, site sûr",
-        "ar": "الحرم المدرسي: أقسام صغيرة ومكتبة وأمان"
+        "ar": "الحرم المدرسي: أقسام صغيرة ومكتبة وأمان",
+        "es": "El campus: clases reducidas, biblioteca y recinto seguro"
       }
     },
     {
@@ -141,7 +154,8 @@
       "caption": {
         "en": "Robotics for children and inclusion support",
         "fr": "Robotique pour enfants et accompagnement inclusif",
-        "ar": "الروبوتيك للأطفال ودعم الدمج"
+        "ar": "الروبوتيك للأطفال ودعم الدمج",
+        "es": "Robótica para niños y apoyo inclusivo"
       }
     },
     {
@@ -151,7 +165,8 @@
       "caption": {
         "en": "International partnerships and activities",
         "fr": "Partenariats internationaux et activités",
-        "ar": "الشراكات الدولية والأنشطة"
+        "ar": "الشراكات الدولية والأنشطة",
+        "es": "Alianzas internacionales y actividades"
       }
     },
     {
@@ -161,7 +176,8 @@
       "caption": {
         "en": "Admissions steps and how to visit",
         "fr": "Étapes d'admission et comment visiter",
-        "ar": "خطوات التسجيل وطريقة الزيارة"
+        "ar": "خطوات التسجيل وطريقة الزيارة",
+        "es": "Pasos de admisión y cómo visitarnos"
       }
     }
   ]

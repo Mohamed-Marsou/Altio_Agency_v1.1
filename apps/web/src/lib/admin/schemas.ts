@@ -8,7 +8,7 @@
 // =============================================================================
 import { z } from "zod";
 
-export const LOCALES = ["en", "fr", "ar"] as const;
+export const LOCALES = ["en", "fr", "ar", "es"] as const;
 export type LocaleKey = (typeof LOCALES)[number];
 
 // ---- shared pieces ----------------------------------------------------------
@@ -60,7 +60,7 @@ export const postRecordSchema = z
     date: isoDate,
     readTime: z.number().int().min(1).max(60),
     cover: mediaIdSchema.nullable().optional(),
-    i18n: z.object({ en: postTextSchema, fr: postTextSchema, ar: postTextSchema }),
+    i18n: z.object({ en: postTextSchema, fr: postTextSchema, ar: postTextSchema, es: postTextSchema }),
   })
   .superRefine((post, ctx) => {
     // Section ids must be unique inside one article (the table of contents links to them).
@@ -117,7 +117,7 @@ export const projectRecordSchema = z.object({
   url: optionalText(120),
   category: z.enum(PROJECT_CATEGORIES),
   cover: mediaIdSchema.nullable().optional(),
-  i18n: z.object({ en: projectTextSchema, fr: projectTextSchema, ar: projectTextSchema }),
+  i18n: z.object({ en: projectTextSchema, fr: projectTextSchema, ar: projectTextSchema, es: projectTextSchema }),
 });
 export type ProjectRecord = z.infer<typeof projectRecordSchema>;
 export type ProjectText = z.infer<typeof projectTextSchema>;
@@ -127,7 +127,7 @@ export type ProjectText = z.infer<typeof projectTextSchema>;
 export const MAX_UPLOAD_BYTES = 8 * 1024 * 1024;
 export const ALLOWED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp", "image/avif"] as const;
 
-export const mediaAltSchema = z.object({ en: optionalText(200), fr: optionalText(200), ar: optionalText(200) });
+export const mediaAltSchema = z.object({ en: optionalText(200), fr: optionalText(200), ar: optionalText(200), es: optionalText(200).default("") });
 
 export type MediaVariant = { width: number; path: string; bytes: number };
 export type MediaEntry = {
@@ -135,7 +135,7 @@ export type MediaEntry = {
   /** SHA-256 of the uploaded file: the same picture is never stored twice. */
   hash: string;
   originalName: string;
-  alt: { en: string; fr: string; ar: string };
+  alt: { en: string; fr: string; ar: string; es: string };
   width: number;
   height: number;
   /** The picture in the sizes the site uses (WebP). */

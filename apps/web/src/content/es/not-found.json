@@ -1,0 +1,37 @@
+{
+  "url": "{{domain}}/esta-pagina",
+  "title": "Esta página no existe",
+  "lead": "Puede que se haya movido, o que el enlace tenga una errata. Aquí tienes una forma rápida de volver.",
+  "home": "Volver al inicio",
+  "whatsapp": {
+    "label": "Cuéntanos qué buscabas",
+    "message": "Hola Altio, no encontré una página de vuestra web."
+  },
+  "popularTitle": "Páginas populares",
+  "popular": [
+    {
+      "label": "Servicios",
+      "href": "/services/"
+    },
+    {
+      "label": "Trabajos",
+      "href": "/work/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Sobre nosotros",
+      "href": "/about/"
+    },
+    {
+      "label": "Contacto",
+      "href": "/contact/"
+    },
+    {
+      "label": "Diseño gratuito",
+      "href": "/free-design/"
+    }
+  ]
+}

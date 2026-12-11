@@ -1,0 +1,71 @@
+{
+  "eyebrow": "Paquetes",
+  "title": "Cuatro formas de trabajar con nosotros.",
+  "subtitle": "Todos los paquetes empiezan con un diseño gratuito. Damos precios cuando entendemos tu negocio.",
+  "ctaLabel": "Hablemos",
+  "note": "Tras la entrega, lo dejamos simple: cerramos el proyecto y te ayudamos por tareas, o te pasamos al paquete Managed.",
+  "items": [
+    {
+      "id": "launch",
+      "number": "Paquete 01",
+      "name": "Launch",
+      "tagline": "Tu negocio en internet, como debe ser.",
+      "featured": false,
+      "message": "Hola Altio, me gustaría hablar del paquete Launch.",
+      "features": [
+        "5 páginas a medida",
+        "Bases de SEO",
+        "Integración con WhatsApp",
+        "3 cambios gratis tras el lanzamiento",
+        "Configuración del dominio incluida"
+      ]
+    },
+    {
+      "id": "commerce",
+      "number": "Paquete 02",
+      "name": "Commerce",
+      "tagline": "Vende online con confianza.",
+      "featured": false,
+      "message": "Hola Altio, me gustaría hablar del paquete Commerce.",
+      "features": [
+        "Tienda online y catálogo",
+        "Carrito y pago",
+        "Gestión de pedidos y productos",
+        "Bases de SEO",
+        "Diseño pensado primero para móvil"
+      ]
+    },
+    {
+      "id": "custom",
+      "number": "Paquete 03",
+      "name": "Custom",
+      "tagline": "Hecho en torno a tu forma de trabajar.",
+      "featured": true,
+      "message": "Hola Altio, me gustaría hablar del paquete Custom.",
+      "features": [
+        "App o plataforma web",
+        "Panel de administración y de control",
+        "Integraciones a medida",
+        "Alcance definido contigo",
+        "Plan de proyecto propio"
+      ]
+    },
+    {
+      "id": "managed",
+      "number": "Paquete 04",
+      "name": "Managed",
+      "tagline": "Nosotros lo gestionamos, tú creces.",
+      "featured": false,
+      "message": "Hola Altio, me gustaría hablar del paquete Managed.",
+      "features": [
+        "Alojamiento, actualizaciones y arreglos incluidos",
+        "Mejoras mensuales",
+        "Respuestas prioritarias, 24/7",
+        "Tú tienes acceso, nosotros nos ocupamos del resto",
+        "Sin trabajo técnico por tu parte"
+      ]
+    }
+  ],
+  "badge": "Paquete más usado",
+  "hoverLabel": "Escríbenos un mensaje"
+}

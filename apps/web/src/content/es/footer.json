@@ -1,0 +1,71 @@
+{
+  "logoLabel": "Inicio de ALTIO",
+  "description": "Webs y apps web a medida para clientes en Marruecos. Primero diseñamos, después construimos bien y damos soporte tras el lanzamiento.",
+  "ctaLabel": "Hablemos",
+  "ctaMessage": "Hola Altio, me gustaría hablar de mi proyecto.",
+  "columns": [
+    {
+      "title": "Servicios",
+      "links": [
+        {
+          "label": "Webs de empresa",
+          "href": "/services/#launch"
+        },
+        {
+          "label": "Tiendas online",
+          "href": "/services/#commerce"
+        },
+        {
+          "label": "Apps y plataformas web",
+          "href": "/services/#custom"
+        },
+        {
+          "label": "Gestión integral",
+          "href": "/services/#managed"
+        }
+      ]
+    },
+    {
+      "title": "Empresa",
+      "links": [
+        {
+          "label": "Sobre nosotros",
+          "href": "/about/"
+        },
+        {
+          "label": "Trabajos",
+          "href": "/work/"
+        },
+        {
+          "label": "Blog",
+          "href": "/blog/"
+        },
+        {
+          "label": "Recomendaciones",
+          "href": "/referrals/"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Contacto",
+    "location": "Tánger, Marruecos",
+    "whatsapp": "WhatsApp: {{phone}}",
+    "email": "{{email}}"
+  },
+  "copyright": "© 2026 Altio Agency. Todos los derechos reservados.",
+  "legal": [
+    {
+      "label": "Privacidad",
+      "href": "/privacy/"
+    },
+    {
+      "label": "Términos",
+      "href": "/terms/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/cookies/"
+    }
+  ]
+}

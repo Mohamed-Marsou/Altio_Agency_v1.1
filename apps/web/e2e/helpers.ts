@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 
-export const LOCALES = ["en", "fr", "ar"] as const;
+export const LOCALES = ["en", "fr", "ar", "es"] as const;
 
 // One page of each kind, used by the accessibility, visual and smoke tests.
 export const PAGES = ["/", "/services/", "/work/", "/work/halfway-cafe/", "/blog/", "/blog/local-business-website-checklist/", "/about/", "/contact/", "/free-design/", "/referrals/", "/privacy/", "/terms/"];

@@ -1,0 +1,78 @@
+{
+  "hero": {
+    "eyebrow": "Trabajos",
+    "title": "Proyectos reales,",
+    "accent": "hechos para usarse.",
+    "lead": "Cada proyecto tiene su historia, desde el problema que encontramos hasta lo que cambió tras el lanzamiento. Abre uno para leerla."
+  },
+  "filters": {
+    "typeLabel": "Filtrar por tipo",
+    "statusLabel": "Filtrar por estado",
+    "all": "Todos",
+    "websites": "Webs",
+    "stores": "Tiendas online",
+    "apps": "Apps web",
+    "managed": "Gestionado",
+    "live": "En línea",
+    "private": "Proyectos privados"
+  },
+  "featuredTag": "Destacado",
+  "allProjects": "Todos los proyectos",
+  "noResults": "Ningún proyecto coincide aún con este filtro.",
+  "labels": {
+    "live": "En línea",
+    "privateBuild": "Proyecto privado",
+    "privatePreview": "vista previa solo para el cliente",
+    "privateNoLink": "Proyecto privado, sin enlace público",
+    "viewCase": "Ver caso de estudio →",
+    "readCase": "Leer el caso de estudio →",
+    "visit": "Visitar"
+  },
+  "next": {
+    "title": "Tu proyecto podría ser el siguiente",
+    "text": "Empieza con un diseño gratuito en 48 a 72 horas. Sin pago antes de que lo veas.",
+    "cta": "Empieza con un diseño gratuito",
+    "message": "Hola Altio, me gustaría un diseño gratuito para mi negocio."
+  },
+  "sampleNote": "Proyectos de Altio mostrados como demostraciones. Las barras de antes y después son ilustrativas, no resultados medidos.",
+  "case": {
+    "factLabels": {
+      "client": "Cliente",
+      "service": "Servicio",
+      "timeline": "Cronología",
+      "stack": "Hecho con"
+    },
+    "problemKicker": "El problema",
+    "journeyKicker": "Nuestro camino juntos",
+    "journeyTitle": "Cuatro pasos del primer mensaje al lanzamiento",
+    "builtKicker": "Lo que construimos",
+    "builtTitle": "Tres cosas que cambiaron su día",
+    "compareKicker": "Antes y después",
+    "compareTitle": "El mismo negocio, otra primera impresión",
+    "before": "Antes",
+    "after": "Después",
+    "resultsKicker": "El resultado",
+    "resultsTitle": "Lo que cambió tras el lanzamiento",
+    "nextKicker": "Siguiente proyecto",
+    "breadcrumbRoot": "Trabajos",
+    "gallery": {
+      "kicker": "Las pantallas",
+      "title": "Míralo como lo ven los visitantes",
+      "lead": "Pantallas reales de la web publicada. Abre cualquiera para ampliarla y recorrer la página.",
+      "visit": "Visitar la web publicada",
+      "showMore": "Mostrar las {{count}} pantallas",
+      "showLess": "Mostrar menos pantallas",
+      "openShot": "Abrir la pantalla {{n}}: {{caption}}",
+      "close": "Cerrar",
+      "prev": "Pantalla anterior",
+      "next": "Pantalla siguiente",
+      "zoomIn": "Acercar",
+      "zoomOut": "Alejar",
+      "fit": "Ajustar al ancho",
+      "counter": "{{n}} de {{total}}",
+      "hint": "Haz clic en la pantalla para ampliar. Desplázate para explorar.",
+      "liveSite": "Web publicada",
+      "privateNote": "Este proyecto es privado, así que solo estas pantallas son públicas."
+    }
+  }
+}

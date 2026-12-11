@@ -1,0 +1,224 @@
+{
+  "eyebrow": "Con quién trabajamos",
+  "title": "Empresas y particulares. El mismo nivel de primera.",
+  "subtitle": "Una plantilla te pone en internet. Una estrategia hace que te encuentren, confíen en ti y te reserven. Elige quién eres y mira la diferencia.",
+  "optionsLabel": "Con quién trabajamos",
+  "options": [
+    {
+      "key": "business",
+      "title": "Para empresas",
+      "audience": "Restaurantes · Clínicas · Tiendas · Inmobiliarias · Pymes",
+      "value": "Convierte visitantes en clientes: una web y un plan de crecimiento hechos en torno a tu oferta, tu ciudad y tu competencia.",
+      "outcomes": [
+        "SEO local y visibilidad en Google Maps",
+        "Captación de clientes y reservas con WhatsApp integrado",
+        "Paneles, herramientas de administración y tiendas online cuando crezcas"
+      ],
+      "chips": [
+        {
+          "label": "Web o tienda",
+          "tip": "Una web rápida a medida, o una tienda online si vendes productos."
+        },
+        {
+          "label": "SEO local",
+          "tip": "Aparece en Google y en Google Maps cuando la gente busca cerca de ti."
+        },
+        {
+          "label": "Seguimiento de contactos",
+          "tip": "Ve cada llamada, clic de WhatsApp y formulario que llega desde la web."
+        }
+      ],
+      "chart": {
+        "metric": "Contactos cualificados al mes",
+        "series": {
+          "template": [8, 10, 12, 14, 15, 16, 17, 17, 18, 18, 19, 19, 19],
+          "bad": [8, 13, 18, 22, 22, 20, 18, 16, 15, 14, 14, 13, 12],
+          "altio": [8, 12, 18, 27, 36, 45, 54, 62, 70, 77, 84, 90, 96]
+        },
+        "milestones": [
+          {
+            "month": 1,
+            "label": "Lanzamiento",
+            "tip": "Tu web sale en línea: rápida, con seguimiento y lista para ser encontrada."
+          },
+          {
+            "month": 3,
+            "label": "Indexada en Google",
+            "tip": "Google ha encontrado y listado tus páginas, normalmente en las primeras semanas."
+          },
+          {
+            "month": 6,
+            "label": "Primera página",
+            "tip": "Tus páginas clave empiezan a aparecer en la primera página de resultados para tus búsquedas principales (depende de la competencia)."
+          },
+          {
+            "month": 11,
+            "label": "Crecimiento acumulado",
+            "tip": "Las visitas y las consultas se suman unas a otras a medida que crecen el contenido y las posiciones."
+          }
+        ],
+        "kpis": [
+          {
+            "label": "Velocidad de página",
+            "context": "Móvil",
+            "tip": "Lo rápido que carga la web en un móvil. Las webs lentas pierden visitantes y posicionan peor.",
+            "values": [30, 45, 96]
+          },
+          {
+            "label": "Visibilidad en búsquedas",
+            "context": "Google",
+            "tip": "Con qué frecuencia aparece la web en Google para lo que ofreces.",
+            "values": [20, 24, 90]
+          },
+          {
+            "label": "Flujo de contactos",
+            "context": "Al mes",
+            "tip": "Consultas que te llegan cada mes a través de la web.",
+            "values": [25, 32, 92]
+          }
+        ]
+      }
+    },
+    {
+      "key": "individuals",
+      "title": "Para particulares",
+      "audience": "Autónomos · Consultores · Médicos · Creadores · Coaches",
+      "value": "Que te encuentren, parecer fiable y recibir reservas: una web de marca personal que trabaja por ti mientras duermes.",
+      "outcomes": [
+        "Portafolio o perfil que genera confianza al instante",
+        "Visibilidad en búsquedas por tu nombre y tu especialidad",
+        "Reserva y contacto sencillos que convierten"
+      ],
+      "chips": [
+        {
+          "label": "Web de marca personal",
+          "tip": "Una página de perfil que presenta con claridad quién eres, tu trabajo y tus servicios."
+        },
+        {
+          "label": "Proceso de reserva",
+          "tip": "Deja que tus clientes reserven o te contacten en un solo paso."
+        },
+        {
+          "label": "SEO de especialidad",
+          "tip": "Posiciónate por tu nombre y por el servicio por el que te conocen."
+        }
+      ],
+      "chart": {
+        "metric": "Consultas y reservas al mes",
+        "series": {
+          "template": [6, 8, 9, 10, 11, 11, 12, 12, 13, 13, 13, 14, 14],
+          "bad": [6, 10, 14, 16, 15, 14, 12, 11, 10, 10, 9, 9, 8],
+          "altio": [6, 14, 24, 35, 45, 54, 62, 69, 75, 81, 86, 90, 93]
+        },
+        "milestones": [
+          {
+            "month": 1,
+            "label": "Lanzamiento",
+            "tip": "Tu perfil sale en línea: rápido, claro y listo para ser encontrado."
+          },
+          {
+            "month": 3,
+            "label": "Te encuentran por tu nombre",
+            "tip": "Quien busca tu nombre ahora encuentra primero tu web."
+          },
+          {
+            "month": 6,
+            "label": "Reservas cada semana",
+            "tip": "Empieza a llegar un flujo constante de consultas y reservas (depende de tu sector)."
+          },
+          {
+            "month": 11,
+            "label": "Conocido en tu especialidad",
+            "tip": "Apareces en los servicios por los que te conocen, y las recomendaciones se suman."
+          }
+        ],
+        "kpis": [
+          {
+            "label": "Credibilidad",
+            "context": "Primera impresión",
+            "tip": "Lo profesional y fiable que te ven los visitantes en los primeros segundos.",
+            "values": [35, 40, 95]
+          },
+          {
+            "label": "Visibilidad en búsquedas",
+            "context": "Nombre + especialidad",
+            "tip": "Con qué frecuencia apareces en Google por tu nombre y tu especialidad.",
+            "values": [18, 22, 88]
+          },
+          {
+            "label": "Reservas",
+            "context": "Al mes",
+            "tip": "Reservas y consultas que te llegan cada mes a través de la web.",
+            "values": [22, 30, 90]
+          }
+        ]
+      }
+    }
+  ],
+  "note": {
+    "title": "La misma ingeniería, el mismo SEO, el mismo soporte.",
+    "text": "Solo cambia la estrategia. Todas las webs llevan código a medida, son rápidas en el móvil, están estructuradas para buscadores y medidas desde el primer día."
+  },
+  "chart": {
+    "title": "Camino de crecimiento a 12 meses",
+    "badge": "Modelo ilustrativo",
+    "badgeTip": "Un modelo de trayectorias típicas, no una promesa. Las cifras reales dependen de tu mercado y las medimos contigo tras el lanzamiento.",
+    "startLabel": "Lanzamiento",
+    "monthLabel": "Mes",
+    "endLabels": {
+      "template": "Se estanca",
+      "bad": "Decae",
+      "altio": "Se acumula"
+    },
+    "legend": [
+      {
+        "key": "template",
+        "title": "Plantilla genérica",
+        "text": "El mismo diseño que miles de webs. Lenta, difícil de posicionar, fácil de olvidar.",
+        "tip": "Hecha con los mismos bloques que miles de otras webs, con complementos y código extra que nunca usas."
+      },
+      {
+        "key": "bad",
+        "title": "Web mal programada",
+        "text": "Se ve bien, pero con código pesado y sin estructura. Los buscadores la ignoran.",
+        "tip": "A menudo hecha con prisa: rota en el móvil, sin títulos claros ni información de página, y lenta. A los buscadores les cuesta leerla."
+      },
+      {
+        "key": "altio",
+        "title": "Altio",
+        "text": "Código limpio con intención clara, estructura SEO, velocidad y seguimiento.",
+        "tip": "Código a medida y limpio, una estructura clara en cada página, objetivos de velocidad y seguimiento integrado desde el primer día."
+      }
+    ],
+    "stepsLabel": "Nuestra estrategia",
+    "stepsHint": "Desliza",
+    "statsVersus": "frente a",
+    "steps": [
+      {
+        "title": "Descubrir",
+        "tip": "Conocemos tu negocio, a tus clientes y a tu competencia."
+      },
+      {
+        "title": "Diseño",
+        "tip": "Un diseño a medida en Figma antes de cualquier código, gratis para que lo revises."
+      },
+      {
+        "title": "Código limpio",
+        "tip": "Código rápido y accesible con una estructura clara, construido página a página."
+      },
+      {
+        "title": "SEO",
+        "tip": "Títulos, descripciones, datos estructurados y fichas locales bien configurados."
+      },
+      {
+        "title": "Seguimiento",
+        "tip": "Analítica y seguimiento de contactos, para ver qué funciona."
+      },
+      {
+        "title": "Crecimiento",
+        "tip": "Mejoramos con datos reales tras el lanzamiento (soporte por tareas o el paquete Managed)."
+      }
+    ],
+    "disclaimer": "Modelo ilustrativo de trayectorias típicas, no una garantía. Medimos tus cifras reales contigo tras el lanzamiento."
+  }
+}

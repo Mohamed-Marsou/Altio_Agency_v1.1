@@ -1,0 +1,22 @@
+{
+  "eyebrow": "El problema",
+  "title": "Tu web es lo primero que juzgan los clientes.",
+  "subtitle": "La mayoría de las webs locales los pierde en segundos, y nadie lo nota hasta que el teléfono deja de sonar.",
+  "items": [
+    {
+      "number": "01",
+      "title": "Genérica por defecto",
+      "text": "Las webs de plantilla se parecen a todas y cargan despacio, así que los visitantes se van antes de leer una palabra."
+    },
+    {
+      "number": "02",
+      "title": "Difícil de contactar",
+      "text": "Sin botón de WhatsApp y sin un siguiente paso claro. Un visitante interesado no puede contactarte con un toque."
+    },
+    {
+      "number": "03",
+      "title": "Se construye y se olvida",
+      "text": "Muchas agencias alojan una plantilla un año y desaparecen. Mereces soporte real tras el lanzamiento."
+    }
+  ]
+}

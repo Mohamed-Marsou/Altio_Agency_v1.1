@@ -1,21 +1,21 @@
-# 02. Languages: English, French, Arabic (and right-to-left)
+# 02. Languages: English, French, Arabic and Spanish (and right-to-left)
 
 ## What the visitor gets
 
-- Three full sites: `/en/...`, `/fr/...`, `/ar/...`. Same pages, same links, same slugs.
-- `/` is a small chooser. A script sends the visitor to the saved language, else the browser language, else English. Without JavaScript (search engines) the page just lists three links.
+- Four full sites: `/en/...`, `/fr/...`, `/ar/...`, `/es/...`. Same pages, same links, same slugs.
+- `/` is a small chooser. A script sends the visitor to the saved language, else the browser language, else English. Without JavaScript (search engines) the page just lists four links.
 - The language button (desktop menu and phone menu) opens the **same page** in another language and remembers the choice.
 - Arabic pages are right to left: `<html lang="ar" dir="rtl">`, menu, cards and arrows mirrored, an Arabic font loaded only there.
 
 ## How it is built
 
 ### 1. Routes
-`app/(site)/[locale]/...`: the folder name `[locale]` is a parameter. `layout.tsx` there has `generateStaticParams()` returning `en`, `fr`, `ar`, so Next builds three copies of every page. It writes `<html lang dir>` and picks the fonts.
+`app/(site)/[locale]/...`: the folder name `[locale]` is a parameter. `layout.tsx` there has `generateStaticParams()` returning `en`, `fr`, `ar`, `es`, so Next builds four copies of every page. It writes `<html lang dir>` and picks the fonts.
 
 `lib/i18n.ts` has the pure helpers: `LOCALES`, `isLocale`, `dirOf` (rtl for `ar`), `localePath("fr","/services/") -> "/fr/services/"`, `stripLocale`.
 
 ### 2. The text: `content/<locale>/*.json`
-25 files per language (hero, nav, packs, posts, projects, legal, seo...). `content/index.ts` imports them all into one object `dictionaries.{en,fr,ar}`. French and Arabic **must have exactly the same keys** as English (a test checks it, see below).
+25 files per language (`en`, `fr`, `ar`, `es`) (hero, nav, packs, posts, projects, legal, seo...). `content/index.ts` imports them all into one object `dictionaries.{en,fr,ar,es}`. French, Arabic and Spanish **must have exactly the same keys** as English (a test checks it, see below).
 
 ### 3. How a component gets its text: `lib/content.ts`
 Every section calls a getter such as `getHero()`. The getter reads the language of the page being rendered:
@@ -41,10 +41,10 @@ A drop-in replacement for `next/link`. It adds `/fr` in front of internal addres
 - Dates: `lib/format.ts` uses `ar-MA-u-nu-latn` (Western digits).
 
 ### 7. Review state: `content/review-status.json`
-Each file is `draft` or `reviewed`. French and Arabic are Claude drafts. The strict release build refuses `draft` (see 03).
+Each file is `draft` or `reviewed`. French, Arabic and Spanish are drafts. The strict release build refuses `draft` (see 03).
 
 ## Tests that protect this
 `content/content.test.ts` (same keys, same list lengths, ids/links unchanged, `{{tokens}}` kept, no long English sentence left, Arabic letters present, every link goes to a real page), `lib/i18n.test.ts`, `e2e/public/i18n.spec.ts` (switch keeps page, Arabic font only on /ar, no sideways scroll, links keep the language).
 
 ## Adding or changing text
-Edit the same key in the three folders. Run `npm run test`: it tells you if one language is missing something.
+Edit the same key in the four folders. Run `npm run test`: it tells you if one language is missing something.

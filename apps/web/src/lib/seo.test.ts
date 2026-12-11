@@ -5,6 +5,7 @@ describe("page addresses", () => {
   it("puts the language in front", () => {
     expect(pagePath("fr", "/about/")).toBe("/fr/about/");
     expect(pagePath("ar", "/")).toBe("/ar/");
+    expect(pagePath("es", "/about/")).toBe("/es/about/");
   });
 });
 
@@ -18,6 +19,7 @@ describe("page metadata", () => {
       en: "/en/services/",
       fr: "/fr/services/",
       ar: "/ar/services/",
+      es: "/es/services/",
       "x-default": "/",
     });
   });

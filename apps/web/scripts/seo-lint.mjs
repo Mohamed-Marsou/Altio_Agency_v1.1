@@ -4,7 +4,7 @@
 //
 // It checks, for every page in every language:
 //   title and description present, right length and not repeated on another page;
-//   one canonical address and the hreflang pair (en, fr, ar, x-default);
+//   one canonical address and the hreflang pair (en, fr, ar, es, x-default);
 //   exactly one <h1>; every <img> has an alt attribute;
 //   <html lang dir> match the language; social card tags and the image file exist;
 //   every JSON-LD block is valid JSON; every internal link points to a real page.
@@ -17,7 +17,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(root, "out");
-const LOCALES = ["en", "fr", "ar"];
+const LOCALES = ["en", "fr", "ar", "es"];
 const TITLE = { min: 10, max: 70 };
 const DESCRIPTION = { min: 50, max: 200 };
 // Pages that are not meant to be indexed (redirects, error pages).

@@ -1,0 +1,151 @@
+{
+  "hero": {
+    "eyebrow": "Sobre nosotros",
+    "title": "Un equipo pequeño que",
+    "accent": "responde cuando lo llamas.",
+    "lead": "Somos una agencia de ingenieros full-stack y diseñadores en Tánger. Primero diseñamos, después construimos bien y seguimos a tu lado tras el lanzamiento.",
+    "cta": {
+      "label": "Chatea por WhatsApp",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, me gustaría saber más sobre vuestro equipo."
+    },
+    "nodes": [
+      {
+        "letter": "D",
+        "title": "Diseño",
+        "text": "Figma, antes de cualquier código"
+      },
+      {
+        "letter": "E",
+        "title": "Ingeniería",
+        "text": "Código limpio, rápido y a medida"
+      },
+      {
+        "letter": "S",
+        "title": "Soporte",
+        "text": "Personas reales tras el lanzamiento"
+      }
+    ],
+    "pins": ["Con base en Tánger", "Respuestas por WhatsApp, 24/7"],
+    "orbitLabel": "Diseño, ingeniería y soporte en torno a la marca Altio"
+  },
+  "numbers": [
+    {
+      "value": "48 a 72 h",
+      "label": "para un diseño gratuito"
+    },
+    {
+      "value": "3",
+      "label": "cambios gratis tras el lanzamiento"
+    },
+    {
+      "value": "14 días",
+      "label": "en línea antes del pago final"
+    },
+    {
+      "value": "24/7",
+      "label": "respuestas por WhatsApp"
+    }
+  ],
+  "story": {
+    "eyebrow": "Nuestra historia",
+    "title": "Por qué lo hacemos así",
+    "big": "La mayoría de las webs locales se parecen a todas las demás y se olvidan tras el lanzamiento.",
+    "bigAccent": "Quisimos construir lo contrario.",
+    "paragraphs": [
+      "Por eso empezamos por el diseño, gratis, para que veas el resultado antes de gastar nada. Después lo construimos con código limpio y a medida, configuramos búsqueda y seguimiento, y seguimos cerca cuando ya está en línea. Sin plantillas, sin constructores de páginas, sin desaparecer.",
+      "Somos un equipo, no una persona sola, así que siempre hay alguien que responde y el trabajo nunca depende de una única persona."
+    ]
+  },
+  "principles": {
+    "eyebrow": "En qué creemos",
+    "title": "Cuatro reglas que no rompemos",
+    "items": [
+      {
+        "title": "Primero el diseño",
+        "text": "Apruebas un diseño a medida antes de cualquier código o pago."
+      },
+      {
+        "title": "Claridad",
+        "text": "Un presupuesto por escrito, fases claras y ninguna sorpresa ni jerga."
+      },
+      {
+        "title": "Hecho para durar",
+        "text": "Código rápido, accesible y limpio, sin dejarte fuera."
+      },
+      {
+        "title": "Siempre localizables",
+        "text": "Respuestas por WhatsApp y soporte real tras el lanzamiento."
+      }
+    ]
+  },
+  "roles": {
+    "eyebrow": "Cómo trabaja el equipo",
+    "title": "Tres roles, un equipo detrás de cada proyecto",
+    "items": [
+      {
+        "tag": "Diseño",
+        "title": "Da forma a la experiencia",
+        "bars": [50, 80, 60, 95],
+        "points": [
+          "Tu diseño gratuito en Figma",
+          "Escritorio, móvil y modo oscuro",
+          "Colores de marca y tipografía"
+        ]
+      },
+      {
+        "tag": "Ingeniería",
+        "title": "Lo construye bien",
+        "bars": [90, 55, 75, 40],
+        "points": [
+          "Webs, tiendas y apps web a medida",
+          "SEO y seguimiento configurados",
+          "Paneles de administración e integraciones"
+        ]
+      },
+      {
+        "tag": "Soporte",
+        "title": "Se ocupa después",
+        "bars": [70, 70, 70, 70],
+        "points": [
+          "Respuestas por WhatsApp, 24/7",
+          "Cambios gratis tras el lanzamiento",
+          "Alojamiento y cuidado mensual"
+        ]
+      }
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Node.js",
+      "WordPress",
+      ".NET",
+      "Spring Boot",
+      "Kotlin",
+      "TypeScript",
+      "SQL",
+      "NoSQL",
+      "Figma"
+    ]
+  },
+  "place": {
+    "eyebrow": "Dónde estamos",
+    "title": "En Tánger, trabajando con clientes de todo Marruecos",
+    "text": "Pasa a vernos, llama o escribe. La mayoría de los clientes nunca necesita desplazarse: trabajamos por WhatsApp y videollamada.",
+    "hours": [
+      {
+        "day": "De lunes a viernes",
+        "time": "09:00 a 18:00"
+      },
+      {
+        "day": "Sábado",
+        "time": "10:00 a 14:00"
+      },
+      {
+        "day": "WhatsApp",
+        "time": "24/7"
+      }
+    ],
+    "mapLabel": "Altio, Tánger"
+  }
+}

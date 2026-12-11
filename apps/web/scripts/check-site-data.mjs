@@ -18,7 +18,8 @@ const contentDir = path.join(root, "src", "content");
 export const PLACEHOLDER_PATTERNS = [
   { name: "fake email domain", test: /yourdomain|example\.(com|ma|org)/i },
   { name: "fake phone number", test: /\b00 00 00\b|2126000000\d\d|0600000000/i },
-  { name: "TODO marker", test: /\b(TODO|TBD|FIXME|lorem ipsum)\b/i },
+  // TODO must be capital letters: "todo" is an everyday Spanish word.
+  { name: "TODO marker", test: /\b(TODO|TBD|FIXME)\b|\b[Ll]orem ipsum\b/ },
   { name: "unfinished sentence", test: /\bAdd (stack|year|result)\b/i },
 ];
 
@@ -49,7 +50,7 @@ export function checkSiteData() {
   if (site.verified !== true) problems.push('shared/site.json  "verified" is not true (the owner has not confirmed the business data yet)');
 
   // 2. Every text file in every language.
-  for (const locale of ["en", "fr", "ar"]) {
+  for (const locale of ["en", "fr", "ar", "es"]) {
     for (const file of readdirSync(path.join(contentDir, locale)).filter((f) => f.endsWith(".json"))) {
       const json = readJson(path.join(contentDir, locale, file));
       for (const [key, value] of walkStrings(json)) {

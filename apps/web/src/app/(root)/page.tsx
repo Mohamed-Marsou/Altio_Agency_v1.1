@@ -14,7 +14,7 @@ export default function RootPage() {
         <h1>Altio</h1>
         <p>
           <span lang="en">Choose your language</span> · <span lang="fr">Choisissez votre langue</span> ·{" "}
-          <span lang="ar" dir="rtl">اختر لغتك</span>
+          <span lang="ar" dir="rtl">اختر لغتك</span> · <span lang="es">Elige tu idioma</span>
         </p>
         <ul style={{ listStyle: "none", padding: 0, display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
           {LOCALES.map((locale) => (

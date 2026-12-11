@@ -69,7 +69,7 @@ function walk(en: Json, other: Json, trail: string, fails: string[], locale: str
 
 const names = Object.keys(dictionaries.en) as (keyof typeof dictionaries.en)[];
 
-describe.each(["fr", "ar"] as const)("translation parity: %s", (locale) => {
+describe.each(["fr", "ar", "es"] as const)("translation parity: %s", (locale) => {
   it.each(names)("%s has the same structure as English", (name) => {
     const fails: string[] = [];
     walk(dictionaries.en[name] as Json, dictionaries[locale][name] as Json, name, fails, locale);
@@ -111,7 +111,7 @@ describe("Arabic text", () => {
 
 describe("review status file", () => {
   it("lists every content file for every language", () => {
-    for (const locale of ["en", "fr", "ar"] as const) {
+    for (const locale of ["en", "fr", "ar", "es"] as const) {
       expect(Object.keys(status.files[locale]).length, locale).toBe(names.length);
     }
   });
@@ -138,7 +138,7 @@ describe("links inside content", () => {
         for (const [k, v] of Object.entries(value)) scan(v, `${trail}.${k}`);
       }
     }
-    for (const locale of ["en", "fr", "ar"] as const) for (const name of names) scan(dictionaries[locale][name] as Json, `${locale}.${name}`);
+    for (const locale of ["en", "fr", "ar", "es"] as const) for (const name of names) scan(dictionaries[locale][name] as Json, `${locale}.${name}`);
     expect(bad).toEqual([]);
   });
 });
@@ -152,7 +152,7 @@ describe("project screenshots", () => {
         for (const size of [720, 1440]) {
           if (!existsSync(path.join(process.cwd(), "public", "work", slug, `${shot.file}-${size}.webp`))) missing.push(`${slug}/${shot.file}-${size}.webp`);
         }
-        for (const locale of ["en", "fr", "ar"]) if (!shot.caption[locale]?.trim()) missing.push(`${slug}/${shot.file} caption ${locale}`);
+        for (const locale of ["en", "fr", "ar", "es"]) if (!shot.caption[locale]?.trim()) missing.push(`${slug}/${shot.file} caption ${locale}`);
       }
     }
     expect(missing).toEqual([]);

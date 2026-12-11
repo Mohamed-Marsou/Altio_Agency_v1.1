@@ -92,7 +92,7 @@ export function createStore({ contentDir, publicDir, onChange }: StoreOptions) {
       date: base.date,
       readTime: base.readTime,
       cover: (base.cover as string | undefined) ?? null,
-      i18n: { en: text("en"), fr: text("fr"), ar: text("ar") },
+      i18n: { en: text("en"), fr: text("fr"), ar: text("ar"), es: text("es") },
     } as PostRecord;
   }
 
@@ -132,7 +132,7 @@ export function createStore({ contentDir, publicDir, onChange }: StoreOptions) {
       url: base.url ?? "",
       category: base.category,
       cover: (base.cover as string | undefined) ?? null,
-      i18n: { en: text("en"), fr: text("fr"), ar: text("ar") },
+      i18n: { en: text("en"), fr: text("fr"), ar: text("ar"), es: text("es") },
     } as ProjectRecord;
   }
 

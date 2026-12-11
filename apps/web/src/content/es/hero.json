@@ -1,0 +1,28 @@
+{
+  "badge": "Diseño gratuito en 48 horas",
+  "title": "Una web que trabaja tanto como tú.",
+  "headlines": [
+    "Una web que trabaja tanto como tú.",
+    "Consigue ya tu diseño gratuito.",
+    "Paga solo si te encanta.",
+    "Convierte visitantes en clientes.",
+    "Deja de parecerte a todos.",
+    "Tu negocio, en internet e inolvidable."
+  ],
+  "lead": "Webs a medida para clientes en Marruecos y en todo el mundo. Diseñamos tu página de inicio gratis en 48 horas y solo pagas si te encanta.",
+  "primaryCta": {
+    "label": "Consigue tu diseño gratuito",
+    "hoverLabel": "Escríbenos un mensaje",
+    "message": "Hola Altio, me gustaría un diseño gratuito para mi negocio."
+  },
+  "secondaryCta": {
+    "label": "Chatea por WhatsApp",
+    "message": "Hola Altio, tengo una pregunta sobre vuestros servicios."
+  },
+  "microcopy": "Con base en Tánger · Respondemos por WhatsApp, 24/7",
+  "visual": {
+    "url": "tunegocio.ma",
+    "chipReady": "Tu diseño está listo",
+    "chipTime": "48h"
+  }
+}

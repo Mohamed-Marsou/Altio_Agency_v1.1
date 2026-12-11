@@ -1,0 +1,38 @@
+{
+  "eyebrow": "Trabajos seleccionados",
+  "title": "Proyectos reales, hechos para usarse.",
+  "linkLabel": "Ver todos los trabajos",
+  "linkHref": "/work/",
+  "previewLabel": "Vista previa del proyecto",
+  "items": [
+    {
+      "id": "halfway-cafe",
+      "tag": "Pedidos para cafetería",
+      "title": "Halfway coffee",
+      "meta": "Next.js · 2026 · Pide antes, sin cola",
+      "href": "/work/halfway-cafe/"
+    },
+    {
+      "id": "bus-tours-morocco",
+      "tag": "Rutas y tienda",
+      "title": "Theo Hartley, viajes por Marruecos",
+      "meta": "Next.js · 2026 · Reservas y tienda de fotos",
+      "href": "/work/bus-tours-morocco/"
+    },
+    {
+      "id": "ibn-battouta-school",
+      "tag": "Web de colegio",
+      "title": "Groupe Scolaire Ibn Battouta",
+      "meta": "Next.js · 2026 · Admisiones en un toque",
+      "href": "/work/ibn-battouta-school/"
+    },
+    {
+      "id": "your-project",
+      "tag": "Tu proyecto",
+      "title": "Tu negocio podría ser el siguiente",
+      "meta": "Empieza con un diseño gratuito",
+      "href": "/free-design/",
+      "isCta": true
+    }
+  ]
+}

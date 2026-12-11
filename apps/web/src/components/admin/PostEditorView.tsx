@@ -13,7 +13,7 @@ import MediaPicker from "./MediaPicker";
 import ServerNotice from "./ServerNotice";
 import ui from "./ui.module.scss";
 
-const LOCALE_LABEL: Record<LocaleKey, string> = { en: "English", fr: "Français", ar: "العربية" };
+const LOCALE_LABEL: Record<LocaleKey, string> = { en: "English", fr: "Français", ar: "العربية", es: "Español" };
 const CATEGORY_LABEL: Record<(typeof POST_CATEGORIES)[number], string> = { web: "Websites", seo: "SEO", shop: "Online stores", apps: "Web apps", tips: "Business tips" };
 
 /** Removes empty lines from tip boxes and trims texts, so small typing slips do not block saving. */
@@ -90,9 +90,9 @@ export default function PostEditorView() {
     });
 
   const localeErrors = useMemo(() => {
-    const result: Record<string, Record<string, string>> = { en: {}, fr: {}, ar: {} };
+    const result: Record<string, Record<string, string>> = { en: {}, fr: {}, ar: {}, es: {} };
     for (const [path, text] of Object.entries(errors)) {
-      const match = /^i18n\.(en|fr|ar)\.(.+)$/.exec(path);
+      const match = /^i18n\.(en|fr|ar|es)\.(.+)$/.exec(path);
       if (match) result[match[1]!]![match[2]!] = text;
     }
     return result;

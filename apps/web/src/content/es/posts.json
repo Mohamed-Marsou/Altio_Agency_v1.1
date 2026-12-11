@@ -1,0 +1,379 @@
+[
+  {
+    "slug": "local-business-website-checklist",
+    "category": "web",
+    "featured": true,
+    "date": "2026-03-12",
+    "readTime": 6,
+    "title": "7 cosas que tu web local necesita para recibir llamadas",
+    "excerpt": "Una lista breve que usamos en cada proyecto, del botón de WhatsApp al horario.",
+    "featuredExcerpt": "Una lista breve que usamos en cada proyecto, del botón de WhatsApp al horario, con ejemplos reales de negocios marroquíes.",
+    "body": [
+      {
+        "type": "p",
+        "text": "La mayoría de las webs locales pierde visitantes en los primeros segundos. La gente está en el móvil, con prisa, y quiere una sola cosa: llegar hasta ti. Esta es la lista que usamos antes de publicar cualquier web."
+      },
+      {
+        "type": "h2",
+        "id": "whatsapp",
+        "text": "1. Un botón de WhatsApp en cada página"
+      },
+      {
+        "type": "p",
+        "text": "En Marruecos, un mensaje gana a un formulario. Un botón de WhatsApp visible convierte a un visitante curioso en una conversación con un solo toque. Ponlo en la cabecera y otra vez al final de cada página, con un primer mensaje ya escrito para que nadie tenga que pensar."
+      },
+      {
+        "type": "quote",
+        "text": "Si un visitante no puede contactarte con un toque, contactará a otro."
+      },
+      {
+        "type": "h2",
+        "id": "fast",
+        "text": "2. Rápida en el móvil"
+      },
+      {
+        "type": "p",
+        "text": "La mayoría de los visitantes llega con datos móviles. Cada segundo extra de carga pierde gente. Comprime tus fotos, evita los carruseles pesados y prueba en un móvil real, no solo en un ordenador."
+      },
+      {
+        "type": "callout",
+        "title": "Prueba rápida",
+        "items": [
+          "Abre tu web con datos móviles, no con wifi",
+          "Cuenta los segundos hasta que puedas leer la primera línea",
+          "Si pasa de tres segundos, empieza por las fotos"
+        ]
+      },
+      {
+        "type": "figure",
+        "caption": "Un diseño sencillo con una acción clara gana a una portada saturada."
+      },
+      {
+        "type": "h2",
+        "id": "hours",
+        "text": "3. Horario claro y un mapa"
+      },
+      {
+        "type": "p",
+        "text": "Pon tu dirección, tu horario y un mapa arriba. Quien busca un sitio cercano decide rápido, y un dato que falta es un motivo para irse. Mantén la información idéntica en tu perfil de Google Business."
+      },
+      {
+        "type": "h2",
+        "id": "photos",
+        "text": "4. Fotos reales"
+      },
+      {
+        "type": "p",
+        "text": "Las fotos de tu local, tu equipo trabajando y tus resultados generan más confianza que las de archivo. Usa unas pocas buenas en lugar de muchas mediocres."
+      },
+      {
+        "type": "h2",
+        "id": "proof",
+        "text": "5. Opiniones y pruebas"
+      },
+      {
+        "type": "p",
+        "text": "Muestra lo que dicen tus clientes y lo que has hecho. Dos o tres opiniones sinceras y unos cuantos proyectos terminados bastan para que un desconocido se sienta seguro al contactarte."
+      },
+      {
+        "type": "h2",
+        "id": "next-step",
+        "text": "6. Un siguiente paso claro"
+      },
+      {
+        "type": "p",
+        "text": "Cada página debe llevar a una acción: llamar, escribir o reservar. Una página con cinco botones compitiendo no consigue que se pulse ninguno."
+      },
+      {
+        "type": "h2",
+        "id": "maps",
+        "text": "7. Lista para Google Maps"
+      },
+      {
+        "type": "p",
+        "text": "Asegúrate de que el nombre, la dirección y el teléfono de tu negocio coinciden exactamente en todas partes. La coherencia es una de las formas más simples de posicionarse en los resultados locales."
+      }
+    ]
+  },
+  {
+    "slug": "show-up-on-google-maps",
+    "category": "seo",
+    "featured": false,
+    "date": "2026-03-03",
+    "readTime": 5,
+    "title": "Cómo aparecer en Google Maps en tu ciudad",
+    "excerpt": "Configura tu perfil de Google Business en una tarde, paso a paso.",
+    "featuredExcerpt": "",
+    "body": [
+      {
+        "type": "p",
+        "text": "Cuando alguien busca lo que vendes y añade tu ciudad, Google Maps decide a quién ve primero. Un perfil completo es la forma más barata de ser uno de ellos."
+      },
+      {
+        "type": "h2",
+        "id": "claim",
+        "text": "1. Reclama tu perfil"
+      },
+      {
+        "type": "p",
+        "text": "Busca el nombre de tu negocio en Google. Si ya existe un perfil, reclámalo. Si no, créalo. Google te pedirá verificarlo, normalmente con un código enviado por correo postal o teléfono."
+      },
+      {
+        "type": "h2",
+        "id": "complete",
+        "text": "2. Rellénalo todo"
+      },
+      {
+        "type": "p",
+        "text": "Nombre, categoría, dirección, teléfono, horario, web y una descripción breve. Los perfiles incompletos posicionan peor y parecen menos fiables."
+      },
+      {
+        "type": "callout",
+        "title": "Hazlo hoy",
+        "items": [
+          "Elige la categoría principal más específica",
+          "Añade tu número de WhatsApp como teléfono",
+          "Sube al menos diez fotos reales"
+        ]
+      },
+      {
+        "type": "h2",
+        "id": "reviews",
+        "text": "3. Pide opiniones"
+      },
+      {
+        "type": "p",
+        "text": "Tras cada buen trabajo, envía a tus clientes un enlace para dejar una opinión. Responde a todas, también a las malas, con educación y rapidez."
+      },
+      {
+        "type": "quote",
+        "text": "Las opiniones son el nuevo boca a boca, y trabajan mientras duermes."
+      }
+    ]
+  },
+  {
+    "slug": "selling-clothes-online-morocco",
+    "category": "shop",
+    "featured": false,
+    "date": "2026-02-21",
+    "readTime": 7,
+    "title": "Vender ropa online en Marruecos: qué esperan los clientes",
+    "excerpt": "Tallas, entrega y contra reembolso: los detalles que deciden un pedido.",
+    "featuredExcerpt": "",
+    "body": [
+      {
+        "type": "p",
+        "text": "Quien mira una tienda de ropa desde el móvil decide rápido. Estos son los detalles que marcan la diferencia entre una cesta abandonada y un pedido."
+      },
+      {
+        "type": "h2",
+        "id": "sizes",
+        "text": "1. Tallas y existencias claras"
+      },
+      {
+        "type": "p",
+        "text": "Muestra las tallas disponibles en la ficha del producto y una guía de tallas sencilla. Nada pierde una venta más rápido que descubrir al pagar que tu talla se ha agotado."
+      },
+      {
+        "type": "h2",
+        "id": "delivery",
+        "text": "2. Una entrega que se explique en una línea"
+      },
+      {
+        "type": "p",
+        "text": "Indica el plazo y el coste de entrega antes del pago. Los clientes aceptan un coste, pero no una sorpresa."
+      },
+      {
+        "type": "h2",
+        "id": "payment",
+        "text": "3. Pago contra reembolso y con tarjeta"
+      },
+      {
+        "type": "p",
+        "text": "Muchos clientes marroquíes aún prefieren pagar al recibir. Ofrecerlo, junto al pago con tarjeta, elimina la mayor duda."
+      },
+      {
+        "type": "callout",
+        "title": "Lista para el pago",
+        "items": [
+          "Compra como invitado, sin crear cuenta",
+          "Coste de entrega visible desde el principio",
+          "Un enlace de WhatsApp para preguntas"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "when-a-spreadsheet-stops-being-enough",
+    "category": "apps",
+    "featured": false,
+    "date": "2026-02-09",
+    "readTime": 4,
+    "title": "Cuando una hoja de cálculo ya no basta",
+    "excerpt": "Cuatro señales de que es hora de pasar tus reservas y clientes a una herramienta de verdad.",
+    "featuredExcerpt": "",
+    "body": [
+      {
+        "type": "p",
+        "text": "Una hoja de cálculo es una gran primera herramienta. En algún momento empieza a costarte tiempo y errores. Estas son cuatro señales de que has llegado a ese punto."
+      },
+      {
+        "type": "h2",
+        "id": "double",
+        "text": "1. Reservas duplicadas"
+      },
+      {
+        "type": "p",
+        "text": "Si dos personas pueden reservar el mismo hueco, tu herramienta no te protege. Una herramienta de reservas evita el choque por ti."
+      },
+      {
+        "type": "h2",
+        "id": "people",
+        "text": "2. Más de una persona la edita"
+      },
+      {
+        "type": "p",
+        "text": "Cuando tu equipo comparte un archivo, las versiones se descuadran. Una herramienta de verdad da a cada persona el acceso correcto y una única fuente de verdad."
+      },
+      {
+        "type": "h2",
+        "id": "reports",
+        "text": "3. Haces los informes a mano"
+      },
+      {
+        "type": "p",
+        "text": "Si dedicas una tarde a la semana a contar, un panel puede hacerlo en segundos, cada día."
+      },
+      {
+        "type": "quote",
+        "text": "La mejor herramienta es la que tu equipo abre sin pensar."
+      }
+    ]
+  },
+  {
+    "slug": "design-before-build",
+    "category": "tips",
+    "featured": false,
+    "date": "2026-01-28",
+    "readTime": 5,
+    "title": "Por qué tu web debe diseñarse antes de construirse",
+    "excerpt": "Lo que te ahorra un paso de diseño gratuito y qué buscar en él.",
+    "featuredExcerpt": "",
+    "body": [
+      {
+        "type": "p",
+        "text": "Cambiar un diseño sobre el papel lleva minutos. Cambiar una web terminada lleva días. Ese es todo el argumento para diseñar primero."
+      },
+      {
+        "type": "h2",
+        "id": "see",
+        "text": "1. Lo ves antes de pagar"
+      },
+      {
+        "type": "p",
+        "text": "Un diseño en Figma muestra exactamente lo que recibirás, en escritorio y móvil, para que no haya sorpresas después."
+      },
+      {
+        "type": "h2",
+        "id": "changes",
+        "text": "2. Los cambios son baratos"
+      },
+      {
+        "type": "p",
+        "text": "Mover un botón o reescribir un título en un diseño es inmediato. Tras la construcción, el mismo cambio toca código, pruebas y contenido."
+      },
+      {
+        "type": "callout",
+        "title": "Qué incluye un buen paso de diseño",
+        "items": [
+          "Diseños para escritorio y móvil",
+          "Tu texto real, no textos de relleno",
+          "Un paso de aprobación claro antes de cualquier código"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "template-or-custom-website",
+    "category": "web",
+    "featured": false,
+    "date": "2026-01-15",
+    "readTime": 8,
+    "title": "¿Plantilla o web a medida? Una comparación honesta",
+    "excerpt": "Dónde las plantillas valen, y dónde te cuestan clientes sin que lo notes.",
+    "featuredExcerpt": "",
+    "body": [
+      {
+        "type": "p",
+        "text": "Las plantillas no son malas. Son la opción correcta en algunos casos y un atajo caro en otros. Así sabrás en cuál estás."
+      },
+      {
+        "type": "h2",
+        "id": "templates",
+        "text": "Dónde las plantillas valen"
+      },
+      {
+        "type": "p",
+        "text": "Una página temporal, un proyecto personal o un presupuesto muy pequeño pueden resolverse bien con una plantilla, siempre que aceptes que el aspecto se parecerá al de muchas otras webs."
+      },
+      {
+        "type": "h2",
+        "id": "cost",
+        "text": "Dónde te cuestan clientes"
+      },
+      {
+        "type": "p",
+        "text": "Las plantillas arrastran código que nunca usas, lo que ralentiza las páginas. También hacen que tu negocio se parezca a todos los demás, justo lo contrario de lo que quieres cuando la gente compara opciones."
+      },
+      {
+        "type": "quote",
+        "text": "Una web es lo primero que juzgan los clientes. Hazla tuya."
+      }
+    ]
+  },
+  {
+    "slug": "write-a-website-brief",
+    "category": "tips",
+    "featured": false,
+    "date": "2026-01-04",
+    "readTime": 4,
+    "title": "Cómo redactar un briefing breve para tu web",
+    "excerpt": "Cinco preguntas que responder antes de hablar con cualquier agencia, para conseguir un mejor diseño.",
+    "featuredExcerpt": "",
+    "body": [
+      {
+        "type": "p",
+        "text": "No necesitas un documento largo. Cinco respuestas claras dan a cualquier diseñador lo necesario para empezar bien."
+      },
+      {
+        "type": "h2",
+        "id": "who",
+        "text": "1. ¿Quiénes son tus clientes?"
+      },
+      {
+        "type": "p",
+        "text": "Describe a un cliente típico: edad, ciudad, qué quiere y qué le preocupa."
+      },
+      {
+        "type": "h2",
+        "id": "action",
+        "text": "2. ¿Qué acción quieres?"
+      },
+      {
+        "type": "p",
+        "text": "Llamadas, mensajes, reservas o pedidos. Elige una acción principal y el diseño llevará hacia ella."
+      },
+      {
+        "type": "callout",
+        "title": "Tus cinco respuestas",
+        "items": [
+          "Quiénes son tus clientes",
+          "La acción que quieres",
+          "Tres webs que te gustan, y por qué",
+          "Qué vendes y qué te hace diferente",
+          "Tu fecha límite"
+        ]
+      }
+    ]
+  }
+]

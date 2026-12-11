@@ -41,7 +41,7 @@ export function emptyPost(): PostRecord {
     date: new Date().toISOString().slice(0, 10),
     readTime: 4,
     cover: null,
-    i18n: { en: blankPostText(), fr: blankPostText(), ar: blankPostText() },
+    i18n: { en: blankPostText(), fr: blankPostText(), ar: blankPostText(), es: blankPostText() },
   };
 }
 
@@ -79,7 +79,7 @@ export function emptyProject(): ProjectRecord {
     url: "",
     category: "websites",
     cover: null,
-    i18n: { en: blankProjectText(), fr: blankProjectText(), ar: blankProjectText() },
+    i18n: { en: blankProjectText(), fr: blankProjectText(), ar: blankProjectText(), es: blankProjectText() },
   };
 }
 

@@ -1,0 +1,168 @@
+{
+  "hero": {
+    "eyebrow": "Servicios",
+    "title": "Cuatro servicios.",
+    "accent": "Un equipo detrás de cada uno.",
+    "lead": "De una primera web a una plataforma que gestiona tu negocio, y después alguien que la cuide. Todos los servicios empiezan con un diseño gratuito, para que veas el resultado antes de pagar.",
+    "cta": {
+      "label": "Chatea por WhatsApp",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, me gustaría saber qué servicio encaja con mi negocio."
+    },
+    "layers": [
+      {
+        "name": "Launch",
+        "text": "Tu negocio en internet, como debe ser"
+      },
+      {
+        "name": "Commerce",
+        "text": "Vende online con confianza"
+      },
+      {
+        "name": "Custom",
+        "text": "Hecho en torno a tu forma de trabajar"
+      },
+      {
+        "name": "Managed",
+        "text": "Nosotros lo gestionamos, tú creces"
+      }
+    ],
+    "pins": [
+      "Diseño gratuito en 48 a 72 h",
+      "Código a medida, sin plantillas",
+      "Respuestas por WhatsApp, 24/7"
+    ]
+  },
+  "stackLabel": "Los cuatro servicios, apilados: Launch, Commerce, Custom, Managed",
+  "packLabel": "Paquete",
+  "serviceLabel": "Servicio",
+  "fitLabel": "Ideal para:",
+  "mostUsed": "Más usado",
+  "items": [
+    {
+      "id": "launch",
+      "art": "site",
+      "pack": "Launch",
+      "title": "Webs de empresa",
+      "lead": "Tu negocio en internet, como debe ser. Una web rápida y a medida para tu restaurante, clínica, tienda o agencia, hecha para que un visitante te contacte con un toque.",
+      "features": [
+        "5 páginas a medida",
+        "Bases de SEO",
+        "Integración con WhatsApp",
+        "3 cambios gratis tras el lanzamiento",
+        "Configuración del dominio incluida",
+        "Diseño pensado primero para móvil"
+      ],
+      "fit": "restaurantes, clínicas, tiendas locales, inmobiliarias, pymes.",
+      "mostUsed": false,
+      "cta": {
+        "label": "Empieza con Launch",
+        "hoverLabel": "Escríbenos un mensaje",
+        "message": "Hola Altio, me gustaría hablar del paquete Launch."
+      }
+    },
+    {
+      "id": "commerce",
+      "art": "store",
+      "pack": "Commerce",
+      "title": "Tiendas online",
+      "lead": "Vende online con confianza. Un catálogo, un pago claro y una forma sencilla de gestionar pedidos, pensado para convertir a quien navega en comprador desde el móvil.",
+      "features": [
+        "Tienda online y catálogo",
+        "Carrito y pago",
+        "Gestión de pedidos y productos",
+        "Bases de SEO",
+        "Diseño pensado primero para móvil",
+        "3 cambios gratis tras el lanzamiento"
+      ],
+      "fit": "ropa, cosmética, alimentación, artesanía y cualquier tienda lista para vender online.",
+      "mostUsed": false,
+      "cta": {
+        "label": "Abrir mi tienda",
+        "hoverLabel": "Escríbenos un mensaje",
+        "message": "Hola Altio, me gustaría hablar del paquete Commerce."
+      }
+    },
+    {
+      "id": "custom",
+      "art": "app",
+      "pack": "Custom",
+      "title": "Apps y plataformas web",
+      "lead": "Hecho en torno a tu forma de trabajar. Cuando una hoja de cálculo y un grupo de WhatsApp ya no bastan, construimos la herramienta: reservas, clientes, informes y un panel de administración.",
+      "features": [
+        "App o plataforma web",
+        "Panel de administración y de control",
+        "Integraciones a medida",
+        "Alcance definido contigo",
+        "Plan de proyecto propio",
+        "Roles y acceso seguro"
+      ],
+      "fit": "equipos que han superado el trabajo manual, negocios de reservas, plataformas.",
+      "mostUsed": true,
+      "cta": {
+        "label": "Construir mi herramienta",
+        "hoverLabel": "Escríbenos un mensaje",
+        "message": "Hola Altio, me gustaría hablar del paquete Custom."
+      }
+    },
+    {
+      "id": "managed",
+      "art": "managed",
+      "pack": "Managed",
+      "title": "Gestión integral",
+      "lead": "Nosotros lo gestionamos, tú creces. Nos ocupamos del alojamiento, las actualizaciones y las mejoras cada mes, para que nunca tengas que lidiar con la parte técnica.",
+      "features": [
+        "Alojamiento, actualizaciones y arreglos incluidos",
+        "Mejoras mensuales",
+        "Respuestas prioritarias, 24/7",
+        "Tú tienes acceso, nosotros nos ocupamos del resto",
+        "Sin trabajo técnico por tu parte",
+        "Informe mensual en palabras claras"
+      ],
+      "fit": "dueños que quieren una web que siga rápida, segura y al día sin mover un dedo.",
+      "mostUsed": false,
+      "cta": {
+        "label": "Entrégalo",
+        "hoverLabel": "Escríbenos un mensaje",
+        "message": "Hola Altio, me gustaría hablar del paquete Managed."
+      }
+    }
+  ],
+  "included": {
+    "eyebrow": "Incluido en cada paquete",
+    "title": "Diseño, búsqueda y seguimiento vienen con los cuatro.",
+    "lead": "Nunca pagas extra por las partes que hacen funcionar una web.",
+    "items": [
+      {
+        "icon": "design",
+        "title": "Primero, diseño gratuito",
+        "text": "Tu página de inicio en Figma en 48 a 72 horas, según la complejidad. Sin compromiso."
+      },
+      {
+        "icon": "search",
+        "title": "Bases de SEO",
+        "text": "Estructura limpia y configuración de Google Business, para que te encuentren."
+      },
+      {
+        "icon": "message",
+        "title": "WhatsApp integrado",
+        "text": "Un toque desde cualquier página para hablar contigo."
+      },
+      {
+        "icon": "chart",
+        "title": "Seguimiento desde el primer día",
+        "text": "Ves llamadas, clics y formularios, no suposiciones."
+      },
+      {
+        "icon": "phone",
+        "title": "Pensado primero para el móvil",
+        "text": "Diseñado para el móvil que tus clientes usan de verdad."
+      },
+      {
+        "icon": "refresh",
+        "title": "3 cambios gratis",
+        "text": "Tras el lanzamiento, para que la web se adapte a la vida real."
+      }
+    ]
+  }
+}

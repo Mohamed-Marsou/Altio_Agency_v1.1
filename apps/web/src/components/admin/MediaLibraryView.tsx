@@ -108,7 +108,7 @@ export default function MediaLibraryView() {
                     <span className={ui.muted}>
                       {media.width} × {media.height} · {media.variants.length} sizes · {formatBytes(total)}
                     </span>
-                    {(["en", "fr", "ar"] as const).map((l) => (
+                    {(["en", "fr", "ar", "es"] as const).map((l) => (
                       <label key={l} className={ui.field}>
                         <span>Alt text ({l.toUpperCase()})</span>
                         <input

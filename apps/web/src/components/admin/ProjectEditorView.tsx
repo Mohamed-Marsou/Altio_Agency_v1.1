@@ -13,7 +13,7 @@ import MediaPicker from "./MediaPicker";
 import ServerNotice from "./ServerNotice";
 import ui from "./ui.module.scss";
 
-const LOCALE_LABEL: Record<LocaleKey, string> = { en: "English", fr: "Français", ar: "العربية" };
+const LOCALE_LABEL: Record<LocaleKey, string> = { en: "English", fr: "Français", ar: "العربية", es: "Español" };
 const CATEGORY_LABEL: Record<(typeof PROJECT_CATEGORIES)[number], string> = { websites: "Websites", stores: "Online stores", apps: "Web apps", managed: "Managed care" };
 const LOOK_LABEL: Record<(typeof PROJECT_VIBES)[number], string> = { estate: "Real estate (blue)", store: "Store (pink)", app: "App (green)", managed: "Managed (orange)" };
 
@@ -33,6 +33,7 @@ export default function ProjectEditorView() {
     en: JSON.stringify(caseTemplate(), null, 2),
     fr: JSON.stringify(caseTemplate(), null, 2),
     ar: JSON.stringify(caseTemplate(), null, 2),
+    es: JSON.stringify(caseTemplate(), null, 2),
   }));
   const [loaded, setLoaded] = useState(false);
   const [offline, setOffline] = useState(false);
@@ -57,6 +58,7 @@ export default function ProjectEditorView() {
           en: JSON.stringify(project.i18n.en.case, null, 2),
           fr: JSON.stringify(project.i18n.fr.case, null, 2),
           ar: JSON.stringify(project.i18n.ar.case, null, 2),
+          es: JSON.stringify(project.i18n.es.case, null, 2),
         });
         setLoaded(true);
       })
@@ -92,9 +94,9 @@ export default function ProjectEditorView() {
     });
 
   const localeErrors = useMemo(() => {
-    const result: Record<string, Record<string, string>> = { en: {}, fr: {}, ar: {} };
+    const result: Record<string, Record<string, string>> = { en: {}, fr: {}, ar: {}, es: {} };
     for (const [path, text] of Object.entries(errors)) {
-      const match = /^i18n\.(en|fr|ar)\.(.+)$/.exec(path);
+      const match = /^i18n\.(en|fr|ar|es)\.(.+)$/.exec(path);
       if (match) result[match[1]!]![match[2]!] = text;
     }
     return result;

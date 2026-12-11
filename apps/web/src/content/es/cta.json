@@ -1,0 +1,13 @@
+{
+  "title": "Mira tu web antes de pagar.",
+  "text": "Cuéntanos sobre tu negocio y recibe un diseño a medida en 48 horas.",
+  "primary": {
+    "label": "Consigue tu diseño gratuito",
+    "message": "Hola Altio, me gustaría un diseño gratuito para mi negocio.",
+    "hoverLabel": "Escríbenos un mensaje"
+  },
+  "secondary": {
+    "label": "Chatea por WhatsApp",
+    "message": "Hola Altio, tengo una pregunta sobre vuestros servicios."
+  }
+}

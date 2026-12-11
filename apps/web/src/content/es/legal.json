@@ -1,0 +1,249 @@
+{
+  "labels": {
+    "shortTitle": "En resumen",
+    "tocTitle": "En esta página",
+    "updated": "Última actualización",
+    "draft": "Borrador · pendiente de revisión por un abogado antes de publicar"
+  },
+  "privacy": {
+    "title": "Privacidad y cookies",
+    "updated": "Octubre de 2026",
+    "short": [
+      "Esta web no usa cookies de seguimiento ni tiene analítica hoy.",
+      "Si nos escribes, solo usamos tus datos para responderte y preparar tu diseño.",
+      "Nunca vendemos tus datos. Puedes pedirnos que los borremos en cualquier momento."
+    ],
+    "sections": [
+      {
+        "id": "who",
+        "title": "Quiénes somos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Altio es una agencia web con sede en Tánger, Marruecos. Somos responsables de los datos personales descritos en esta página. Puedes escribirnos a {{email}}."
+          }
+        ]
+      },
+      {
+        "id": "today",
+        "title": "Qué recogemos hoy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Navegar por esta web no nos envía ningún dato personal. No usamos herramientas de analítica, publicidad ni seguimiento. Tu dispositivo solo guarda un ajuste para nosotros, descrito en la sección de cookies."
+          }
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Cuando nos contactas",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los formularios de contacto y de diseño gratuito abren WhatsApp con tus respuestas ya escritas. No se guarda nada por nuestra parte hasta que pulsas enviar en WhatsApp. Cuando lo haces, recibimos tu nombre, tu número y los datos que escribiste, y los usamos solo para:"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "responder a tu mensaje y preparar tu diseño gratuito;",
+              "enviarte un presupuesto, si lo pides;",
+              "gestionar tu proyecto, si te haces cliente."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies y almacenamiento del navegador",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "No usamos cookies de seguimiento. Guardamos dos pequeñas preferencias en tu navegador para que la web las recuerde en tu próxima visita:"
+          },
+          {
+            "type": "table",
+            "head": ["Nombre", "Finalidad", "Duración"],
+            "rows": [
+              [
+                "altio-theme",
+                "Recuerda el modo claro u oscuro",
+                "Hasta que lo borres"
+              ],
+              ["altio-locale", "Recuerda tu idioma", "Hasta que lo borres"]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Son preferencias funcionales, no datos personales, así que no necesitan un aviso de consentimiento. Si añadimos analítica más adelante, actualizaremos esta página antes y pediremos tu consentimiento cuando haga falta."
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "title": "Otros servicios que usamos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "WhatsApp (Meta) gestiona los mensajes que nos envías. Al pulsar un botón de WhatsApp sales de esta web y se aplican sus condiciones. Nuestras tipografías se sirven desde nuestra propia web, así que tu navegador no contacta con Google."
+          }
+        ]
+      },
+      {
+        "id": "keep",
+        "title": "Cuánto tiempo conservamos los datos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los mensajes de quienes no se hacen clientes se borran a los 12 meses. Los registros de proyectos de clientes se conservan mientras lo exijan el proyecto y las obligaciones legales."
+          }
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Tus derechos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Según la ley marroquí 09-08 de protección de datos personales, puedes pedir ver, corregir o borrar tus datos y oponerte a su uso. Escríbenos y respondemos en 30 días. También puedes dirigirte a la CNDP, la autoridad nacional de protección de datos."
+          }
+        ]
+      },
+      {
+        "id": "reach",
+        "title": "Contacto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Preguntas sobre esta página: {{email}} o WhatsApp {{phone}}."
+          }
+        ]
+      }
+    ],
+    "ask": {
+      "title": "¿Una pregunta sobre tus datos?",
+      "cta": "Pregúntanos por WhatsApp",
+      "message": "Hola Altio, tengo una pregunta sobre vuestra política de privacidad."
+    }
+  },
+  "terms": {
+    "title": "Términos del servicio",
+    "updated": "Octubre de 2026",
+    "short": [
+      "El primer diseño es gratis y sin compromiso.",
+      "Pagas en tres pasos: cuando apruebas el diseño, cuando ves el MVP y 14 días después del lanzamiento.",
+      "Tienes 3 cambios gratis tras el lanzamiento. La web es tuya."
+    ],
+    "sections": [
+      {
+        "id": "design",
+        "title": "El diseño gratuito",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Entregamos un diseño de página de inicio a medida en 48 a 72 horas, según la complejidad. No cuesta nada y no genera compromiso. Conservamos los archivos de diseño salvo que lo apruebes y el proyecto empiece."
+          }
+        ]
+      },
+      {
+        "id": "quotes",
+        "title": "Presupuestos y precios",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los precios no se publican. Cuando entendemos tu negocio, recibes un presupuesto por escrito con el alcance, el plazo y el precio. El trabajo empieza solo cuando lo aceptas."
+          }
+        ]
+      },
+      {
+        "id": "payment",
+        "title": "Calendario de pagos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los proyectos se pagan en tres partes:"
+          },
+          {
+            "type": "pay",
+            "parts": [
+              {
+                "value": "30%",
+                "label": "Cuando apruebas el diseño"
+              },
+              {
+                "value": "30%",
+                "label": "Cuando te mostramos el MVP"
+              },
+              {
+                "value": "40%",
+                "label": "14 días después de que tu web esté en línea"
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "text": "El pago final vence cuando tu web lleva 14 días en línea, para que puedas comprobar antes que todo funciona."
+          }
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Cambios",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los cambios durante la construcción están incluidos. Tras el lanzamiento, cada paquete incluye 3 solicitudes de cambio gratuitas. Los cambios adicionales se presupuestan aparte o los cubre el paquete Managed."
+          }
+        ]
+      },
+      {
+        "id": "ownership",
+        "title": "Propiedad",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Cuando el proyecto está pagado por completo, la web y su contenido son tuyos. Podemos mostrar el trabajo terminado en nuestro portafolio salvo que nos pidas lo contrario."
+          }
+        ]
+      },
+      {
+        "id": "managed",
+        "title": "Paquete Managed",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Con el paquete Managed alojamos y cuidamos tu web por una cuota mensual. Tienes acceso e informes, y nosotros nos ocupamos del trabajo técnico. El código fuente permanece en Altio mientras el paquete esté activo."
+          },
+          {
+            "type": "callout",
+            "text": "Puedes dejar el paquete Managed cuando quieras con un mes de preaviso. Te explicaremos tus opciones para llevarte la web a otro sitio."
+          }
+        ]
+      },
+      {
+        "id": "delays",
+        "title": "Retrasos",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Los plazos dependen de que nos envíes el contenido y tus comentarios a tiempo. Si los comentarios llegan tarde, la fecha de entrega se desplaza lo mismo."
+          }
+        ]
+      },
+      {
+        "id": "reach",
+        "title": "Contacto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Preguntas sobre estos términos: {{email}} o WhatsApp {{phone}}."
+          }
+        ]
+      }
+    ],
+    "ask": {
+      "title": "¿Quieres hablarlo?",
+      "cta": "Chatea por WhatsApp",
+      "message": "Hola Altio, tengo una pregunta sobre vuestros términos."
+    }
+  }
+}
