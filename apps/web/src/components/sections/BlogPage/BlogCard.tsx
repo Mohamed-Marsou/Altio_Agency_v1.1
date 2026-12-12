@@ -22,7 +22,7 @@ export default function BlogCard({ post, content }: BlogCardProps) {
   return (
     <article className={styles.blogCard} data-vibe={post.category}>
       <Link href={`/blog/${post.slug}/`} className={styles.blogCardLink}>
-        <BlogCover kind={post.category} image={post.coverImage} />
+        <BlogCover kind={post.category} slug={post.slug} image={post.coverImage} />
 
         <span className={styles.blogCardMeta}>
           <span className={styles.blogCardTag}>{category}</span>

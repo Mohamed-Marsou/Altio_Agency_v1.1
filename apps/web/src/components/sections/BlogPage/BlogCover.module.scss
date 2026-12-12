@@ -130,3 +130,52 @@
   height: 100%;
   object-fit: cover;
 }
+
+// The drawing sits in a box that keeps the 16:10 shape of a card, centred in the cover,
+// so one drawing fits both the card and the wider article header. Its children are
+// sized in cqw / cqh (see BlogScenes.module.scss).
+.blogCoverDrawing {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.blogCoverStage {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: 50%;
+  height: 100%;
+  aspect-ratio: 16 / 10;
+  translate: -50% 0;
+  container-type: size;
+
+  [dir="rtl"] & {
+    translate: 50% 0;
+  }
+}
+
+// The second cover: the photo fades in over the drawing.
+.blogCoverPhoto {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.7s var(--ease-out);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.blogCoverPhotoOn {
+  opacity: 1;
+}
+
+@include reduced-motion {
+  .blogCoverPhoto {
+    transition: none;
+  }
+}

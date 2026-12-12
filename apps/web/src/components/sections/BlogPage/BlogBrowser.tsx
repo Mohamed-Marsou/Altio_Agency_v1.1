@@ -77,7 +77,7 @@ export default function BlogBrowser({ posts, content, helpHref }: BlogBrowserPro
               {content.readMore}
             </Link>
           </div>
-          <BlogCover kind={featured.category} image={featured.coverImage} />
+          <BlogCover kind={featured.category} slug={featured.slug} image={featured.coverImage} />
         </article>
       )}
 

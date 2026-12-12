@@ -114,7 +114,7 @@ export default async function PostPage({ params }: PostPageProps) {
         </header>
 
         <div className={styles.postCover}>
-          <BlogCover kind={post.category} isWide image={post.coverImage} />
+          <BlogCover kind={post.category} slug={post.slug} isWide image={post.coverImage} />
         </div>
 
         <div className={styles.postBody}>

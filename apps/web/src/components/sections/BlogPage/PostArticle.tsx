@@ -83,7 +83,7 @@ export default function PostArticle({ post }: { post: Post }) {
           case "figure":
             return (
               <figure key={index} className={styles.postArticleFigure}>
-                <BlogCover kind={post.category} />
+                <BlogCover kind={post.category} slug={post.slug} />
                 <figcaption>{block.caption}</figcaption>
               </figure>
             );
