@@ -6,6 +6,7 @@ Only free-licence photos are used. Each one is converted to WebP (480, 960 and 1
 |---|---|---|---|---|---|
 | `80a634a3c482` | Cover of the article "From counter to screen" (`from-counter-to-screen`) | Ali Aziz (@thealiaziz) | https://unsplash.com/photos/woman-leaning-on-bar-counter-0fqZqDKJWkg | Unsplash License (free to use, no attribution required; credited here anyway) | 2026-12-12 |
 | `1bd79e8f36c7` | Cover of the article "Artists and creators: your own website, not only Instagram" (`own-website-not-only-instagram`), cropped to a wide band | Svitlana Pochatun (@spochatun) | https://unsplash.com/photos/woman-holding-art-book-inside-art-studio-DgCaEOnfBdo | Unsplash License | 2026-12-12 |
+| `2a00d2db3673` | Cover of the article "When a website is not enough: a platform built for your team" (`when-a-website-is-not-enough`) | Jud Mackrill (@judmackrill) | https://unsplash.com/photos/four-coworkers-smiling-around-laptop-at-table-Of_m3hMsoAA | Unsplash License | 2026-12-12 |
 
 The photo was taken in Paris, France. Its alt text describes only what is visible and does not claim a place.
 
@@ -16,3 +17,4 @@ Sources of the figures in that article (checked 2026-12-12):
 - maroc.ma, 9 April 2026, launch of the DigiTPME network.
 
 A2 sources (checked 2026-12-12): Instagram Terms of Use (https://help.instagram.com/581066165581870), Google Search Central image best practices (https://developers.google.com/search/docs/appearance/google-images).
+A3 sources (checked 2026-12-12): CNDP, procedure for notifying the processing of personal data (https://www.cndp.ma/wp-content/uploads/2025/07/CNDP_Procedure-de-Notification-des-traitements_20250724.pdf).

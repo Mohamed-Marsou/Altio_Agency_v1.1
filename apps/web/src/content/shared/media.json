@@ -60,5 +60,36 @@
       }
     ],
     "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": "2a00d2db3673",
+    "hash": "cd1d52347c2653d374944853912ec24aca6a2b51578ee2ac1840d87f42cb9b37",
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 480,
+        "path": "/uploads/2a00d2db3673-480.webp",
+        "bytes": 23384
+      },
+      {
+        "width": 960,
+        "path": "/uploads/2a00d2db3673-960.webp",
+        "bytes": 79258
+      },
+      {
+        "width": 1600,
+        "path": "/uploads/2a00d2db3673-1600.webp",
+        "bytes": 143762
+      }
+    ],
+    "originalName": "unsplash-jud-mackrill-Of_m3hMsoAA.jpg",
+    "alt": {
+      "en": "Four colleagues smiling and looking at a laptop around a wooden table",
+      "fr": "Quatre collègues souriants regardent un ordinateur portable autour d’une table en bois",
+      "ar": "أربعة زملاء مبتسمون ينظرون إلى حاسوب محمول حول طاولة خشبية",
+      "es": "Cuatro compañeros sonrientes miran un portátil alrededor de una mesa de madera"
+    },
+    "createdAt": "2026-12-12T00:00:00.000Z"
   }
 ]
