@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "@/components/ui/LocaleLink/LocaleLink";
 import { notFound } from "next/navigation";
 import Navbar from "@/components/layout/Navbar/Navbar";
@@ -9,7 +10,6 @@ import PostProgress from "@/components/sections/BlogPage/PostProgress";
 import PostShare from "@/components/sections/BlogPage/PostShare";
 import PostToc from "@/components/sections/BlogPage/PostToc";
 import CtaBand from "@/components/sections/CtaBand/CtaBand";
-import Logo from "@/components/ui/Logo/Logo";
 import MorphButton from "@/components/ui/MorphButton/MorphButton";
 import Reveal from "@/components/ui/Reveal/Reveal";
 import JsonLd from "@/components/system/JsonLd";
@@ -99,8 +99,9 @@ export default async function PostPage({ params }: PostPageProps) {
             <h1 className={styles.postHeaderTitle}>{post.title}</h1>
             <p className={styles.postHeaderLead}>{post.excerpt}</p>
             <div className={styles.postHeaderAuthor}>
-              <span className={styles.postHeaderAvatar}>
-                <Logo label={`ALTIO, ${text.author}`} size={18} />
+              {/* Only the mark: the full logo (mark + wordmark) is wider than the circle and ran into the name. */}
+              <span className={styles.postHeaderAvatar} aria-hidden="true">
+                <Image src="/logo/altio-mark.svg" alt="" width={22} height={22} />
               </span>
               <p>
                 <b>{text.author}</b>
