@@ -191,7 +191,7 @@ test("the server itself refuses an oversize file (not only the browser)", async 
   expect(response.status()).toBe(413);
   expect((await response.json()).error.code).toBe("TOO_LARGE");
   // and the API refuses a request that does not come from our own pages
-  const foreign = await request.delete(`${API}/api/posts/design-before-build`, { headers: { Origin: "http://evil.example" } });
+  const foreign = await request.delete(`${API}/api/posts/from-counter-to-screen`, { headers: { Origin: "http://evil.example" } });
   expect(foreign.status()).toBe(403);
 });
 

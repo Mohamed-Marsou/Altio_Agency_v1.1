@@ -28,10 +28,14 @@ type PostPageProps = {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) => getPosts(locale).map((post) => ({ locale, slug: post.slug })));
+  return LOCALES.flatMap((locale) =>
+    getPosts(locale).map((post) => ({ locale, slug: post.slug })),
+  );
 }
 
-export async function generateMetadata({ params }: PostPageProps): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: PostPageProps): Promise<Metadata> {
   const { locale: rawLocale, slug } = await params;
   const locale = rawLocale as Locale;
   const post = getPost(slug, locale);
@@ -58,14 +62,19 @@ export default async function PostPage({ params }: PostPageProps) {
 
   const content = getBlogPage();
   const text = content.post;
-  const category = content.categories[post.category as keyof typeof content.categories];
+  const category =
+    content.categories[post.category as keyof typeof content.categories];
   const toc = post.body
     .filter((block) => block.type === "h2" && block.id)
     .map((block) => ({ id: block.id as string, text: block.text as string }));
   // Two other articles of the same topic first, then the newest ones.
   const related = getPosts()
     .filter((item) => item.slug !== slug)
-    .sort((a, b) => Number(b.category === post.category) - Number(a.category === post.category))
+    .sort(
+      (a, b) =>
+        Number(b.category === post.category) -
+        Number(a.category === post.category),
+    )
     .slice(0, 3);
 
   const shareLabels = {
@@ -101,7 +110,12 @@ export default async function PostPage({ params }: PostPageProps) {
             <div className={styles.postHeaderAuthor}>
               {/* Only the mark: the full logo (mark + wordmark) is wider than the circle and ran into the name. */}
               <span className={styles.postHeaderAvatar} aria-hidden="true">
-                <Image src="/logo/altio-mark.svg" alt="" width={22} height={22} />
+                <Image
+                  src="/logo/altio-mark.svg"
+                  alt=""
+                  width={22}
+                  height={22}
+                />
               </span>
               <p>
                 <b>{text.author}</b>
@@ -115,7 +129,12 @@ export default async function PostPage({ params }: PostPageProps) {
         </header>
 
         <div className={styles.postCover}>
-          <BlogCover kind={post.category} slug={post.slug} isWide image={post.coverImage} />
+          <BlogCover
+            kind={post.category}
+            slug={post.slug}
+            isWide
+            image={post.coverImage}
+          />
         </div>
 
         <div className={styles.postBody}>
@@ -154,20 +173,22 @@ export default async function PostPage({ params }: PostPageProps) {
           </div>
         </div>
 
-        <Reveal>
-          <section className={styles.postRelated}>
-            <div className={styles.postRelatedContent}>
-              <h2>{text.related}</h2>
-              <ul className={styles.postRelatedGrid}>
-                {related.map((item) => (
-                  <li key={item.slug}>
-                    <BlogCard post={item} content={content} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
-        </Reveal>
+        {related.length > 0 && (
+          <Reveal>
+            <section className={styles.postRelated}>
+              <div className={styles.postRelatedContent}>
+                <h2>{text.related}</h2>
+                <ul className={styles.postRelatedGrid}>
+                  {related.map((item) => (
+                    <li key={item.slug}>
+                      <BlogCard post={item} content={content} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+          </Reveal>
+        )}
         <Reveal>
           <CtaBand />
         </Reveal>

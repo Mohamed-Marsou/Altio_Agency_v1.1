@@ -32,7 +32,7 @@ describe("dev API: posts", () => {
     const list = await call("GET", "/api/posts");
     expect(list.status).toBe(200);
     const items = (list.body as { items: PostRecord[] }).items;
-    expect(items).toHaveLength(8);
+    expect(items).toHaveLength(1);
 
     const one = await call("GET", `/api/posts/${items[0]!.slug}`);
     expect(one.status).toBe(200);

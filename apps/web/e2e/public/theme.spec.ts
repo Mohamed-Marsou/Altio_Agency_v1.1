@@ -42,11 +42,10 @@ test("the mobile menu covers the whole screen and has a close button, even after
   await expect(menu).toBeHidden();
 });
 
-test("the blog filter and a post page work", async ({ page }) => {
+test("the blog lists the article and its page opens", async ({ page }) => {
   await open(page, "/en/blog/");
-  await page.getByRole("button", { name: "SEO" }).first().click();
-  await expect(page.getByRole("link", { name: /Google Maps/ }).first()).toBeVisible();
-  await page.getByRole("link", { name: /Google Maps/ }).first().click();
-  await expect(page).toHaveURL(/show-up-on-google-maps\/$/);
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Google Maps");
+  await expect(page.getByRole("link", { name: /From counter to screen/ }).first()).toBeVisible();
+  await page.getByRole("link", { name: /From counter to screen/ }).first().click();
+  await expect(page).toHaveURL(/from-counter-to-screen\/$/);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("From counter to screen");
 });

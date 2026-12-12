@@ -39,7 +39,7 @@ for (const locale of LOCALES) {
 }
 
 await check("a case study opens", async () => void (await expectStatus("/en/work/halfway-cafe/", 200)));
-await check("a blog post opens", async () => void (await expectStatus("/fr/blog/local-business-website-checklist/", 200)));
+await check("a blog post opens", async () => void (await expectStatus("/fr/blog/from-counter-to-screen/", 200)));
 await check("the contact page opens", async () => void (await expectStatus("/ar/contact/", 200)));
 await check("sitemap.xml lists pages", async () => {
   const text = await (await expectStatus("/sitemap.xml", 200)).text();

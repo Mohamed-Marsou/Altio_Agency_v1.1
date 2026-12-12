@@ -25,7 +25,7 @@ describe("content loaders", () => {
 
   it("returns posts newest first and finds one by address", () => {
     const posts = getPosts("fr");
-    expect(posts.length).toBeGreaterThan(3);
+    expect(posts.length).toBeGreaterThan(0);
     expect(posts.map((p) => p.date)).toEqual([...posts.map((p) => p.date)].sort().reverse());
     expect(getPost(posts[0]!.slug, "fr")?.title).toBe(posts[0]!.title);
     expect(getPost("does-not-exist", "en")).toBeUndefined();

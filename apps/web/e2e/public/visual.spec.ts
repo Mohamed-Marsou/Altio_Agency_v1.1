@@ -8,7 +8,7 @@ const PAGES: [string, string][] = [
   ["home", "/"],
   ["services", "/services/"],
   ["contact", "/contact/"],
-  ["blog-post", "/blog/local-business-website-checklist/"],
+  ["blog-post", "/blog/from-counter-to-screen/"],
   ["case-study", "/work/halfway-cafe/"],
 ];
 

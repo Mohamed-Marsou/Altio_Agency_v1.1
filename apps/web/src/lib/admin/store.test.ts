@@ -54,7 +54,7 @@ describe("the real content passes the rules", () => {
   it("lists posts newest first", () => {
     const dates = store.posts.list().map((p) => p.date);
     expect(dates).toEqual([...dates].sort().reverse());
-    expect(dates.length).toBe(8);
+    expect(dates.length).toBe(1);
   });
 });
 
@@ -65,7 +65,7 @@ describe("posts: create, read, update, delete", () => {
       expect(readList(locale, "posts").find((p) => p.slug === "my-new-post")?.title).toBe(title);
     }
     expect(store.posts.get("my-new-post")?.i18n.fr.title).toBe("Mon nouvel article");
-    expect(store.posts.list()).toHaveLength(9);
+    expect(store.posts.list()).toHaveLength(2);
   });
 
   it("refuses a slug that is already used", () => {
@@ -142,7 +142,7 @@ describe("posts: create, read, update, delete", () => {
 
   it("keeps the files valid JSON after many saves (written all or nothing)", () => {
     for (let i = 0; i < 5; i++) store.posts.create(newPost(`post-number-${i}`));
-    for (const locale of ["en", "fr", "ar", "es"]) expect(readList(locale, "posts")).toHaveLength(13);
+    for (const locale of ["en", "fr", "ar", "es"]) expect(readList(locale, "posts")).toHaveLength(6);
   });
 });
 

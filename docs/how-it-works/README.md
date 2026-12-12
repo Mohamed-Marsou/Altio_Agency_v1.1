@@ -44,7 +44,7 @@ Other documents: `docs/finalFE.md` and `docs/finalBE.md` (the plans), `docs/OWNE
 ## Words used in this guide
 
 - **Locale**: a language, here `en`, `fr` or `ar`.
-- **Slug**: the address part of a post or project (`/blog/design-before-build/`).
+- **Slug**: the address part of a post or project (`/blog/from-counter-to-screen/`).
 - **Static export**: Next.js writes finished HTML files into `apps/web/out`.
 - **Dev API**: the small server that runs inside `npm run dev` so the dashboard can save.
 - **Placeholder**: a fake value (fake phone) that must be replaced before launch.
