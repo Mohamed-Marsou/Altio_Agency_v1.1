@@ -5,6 +5,7 @@ Only free-licence photos are used. Each one is converted to WebP (480, 960 and 1
 | Media id | Used for | Photographer | Source | Licence | Retrieved |
 |---|---|---|---|---|---|
 | `80a634a3c482` | Cover of the article "From counter to screen" (`from-counter-to-screen`) | Ali Aziz (@thealiaziz) | https://unsplash.com/photos/woman-leaning-on-bar-counter-0fqZqDKJWkg | Unsplash License (free to use, no attribution required; credited here anyway) | 2026-12-12 |
+| `1bd79e8f36c7` | Cover of the article "Artists and creators: your own website, not only Instagram" (`own-website-not-only-instagram`), cropped to a wide band | Svitlana Pochatun (@spochatun) | https://unsplash.com/photos/woman-holding-art-book-inside-art-studio-DgCaEOnfBdo | Unsplash License | 2026-12-12 |
 
 The photo was taken in Paris, France. Its alt text describes only what is visible and does not claim a place.
 
@@ -13,3 +14,5 @@ Sources of the figures in that article (checked 2026-12-12):
 - ANRT national ICT survey 2024-2025, summary brochure: https://www.anrt.ma/sites/default/files/2025-10/Synth%C3%A8se-Brochure_Fr.pdf (24.90% in 2024 vs 15.10% in 2019, individuals aged 5 and over)
 - le360, 3 November 2025, and Hespress FR report the same ANRT figures.
 - maroc.ma, 9 April 2026, launch of the DigiTPME network.
+
+A2 sources (checked 2026-12-12): Instagram Terms of Use (https://help.instagram.com/581066165581870), Google Search Central image best practices (https://developers.google.com/search/docs/appearance/google-images).

@@ -7,6 +7,12 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MediaError, TARGET_BYTES, detectImageType, processImage } from "./mediaPipeline";
 import { MAX_UPLOAD_BYTES, postRecordSchema, projectRecordSchema, type PostRecord } from "./schemas";
 import { StoreError, createStore, type Store } from "./store";
+import enPosts from "../../content/en/posts.json";
+import realMedia from "../../content/shared/media.json";
+
+// How many posts and pictures the real content holds: the tests count from there, so adding an article does not break them.
+const POSTS = enPosts.length;
+const PICTURES = realMedia.length;
 
 // Every test works on a COPY of the real content in a temporary folder, so the
 // project files are never touched.
@@ -54,7 +60,7 @@ describe("the real content passes the rules", () => {
   it("lists posts newest first", () => {
     const dates = store.posts.list().map((p) => p.date);
     expect(dates).toEqual([...dates].sort().reverse());
-    expect(dates.length).toBe(1);
+    expect(dates.length).toBe(POSTS);
   });
 });
 
@@ -65,7 +71,7 @@ describe("posts: create, read, update, delete", () => {
       expect(readList(locale, "posts").find((p) => p.slug === "my-new-post")?.title).toBe(title);
     }
     expect(store.posts.get("my-new-post")?.i18n.fr.title).toBe("Mon nouvel article");
-    expect(store.posts.list()).toHaveLength(2);
+    expect(store.posts.list()).toHaveLength(POSTS + 1);
   });
 
   it("refuses a slug that is already used", () => {
@@ -142,7 +148,7 @@ describe("posts: create, read, update, delete", () => {
 
   it("keeps the files valid JSON after many saves (written all or nothing)", () => {
     for (let i = 0; i < 5; i++) store.posts.create(newPost(`post-number-${i}`));
-    for (const locale of ["en", "fr", "ar", "es"]) expect(readList(locale, "posts")).toHaveLength(6);
+    for (const locale of ["en", "fr", "ar", "es"]) expect(readList(locale, "posts")).toHaveLength(POSTS + 5);
   });
 });
 
@@ -256,7 +262,7 @@ describe("media library", () => {
     const second = await store.media.add(buffer, "b.jpg");
     expect(second.duplicate).toBe(true);
     expect(second.entry.id).toBe(first.entry.id);
-    expect(store.media.list()).toHaveLength(2); // the real cover photo of the first article + this one
+    expect(store.media.list()).toHaveLength(PICTURES + 1); // the real cover photos + this one
   });
 
   it("keeps alt texts per language", async () => {
@@ -282,7 +288,7 @@ describe("media library", () => {
 
     store.posts.update(post.slug, { ...post, cover: null });
     store.media.remove(entry.id);
-    expect(store.media.list()).toHaveLength(1); // only the real cover photo is left
+    expect(store.media.list()).toHaveLength(PICTURES); // only the real cover photos are left
     for (const variant of entry.variants) expect(existsSync(path.join(tmp, "public", variant.path))).toBe(false);
   });
 

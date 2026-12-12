@@ -29,5 +29,36 @@
       }
     ],
     "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": "1bd79e8f36c7",
+    "hash": "b4505d604d09aa8b6f3dd718eb1afa5333226f8d09e559181dde4529dc0ca58e",
+    "originalName": "unsplash-svitlana-pochatun-DgCaEOnfBdo.jpg",
+    "alt": {
+      "en": "A young woman holding a sketchbook between easels in an art studio",
+      "fr": "Une jeune femme tenant un carnet de croquis entre des chevalets dans un atelier d’art",
+      "ar": "شابة تحمل دفتر رسم بين حوامل اللوحات في مرسم",
+      "es": "Una joven con un cuaderno de bocetos entre caballetes en un taller de arte"
+    },
+    "width": 2331,
+    "height": 1554,
+    "variants": [
+      {
+        "width": 480,
+        "path": "/uploads/1bd79e8f36c7-480.webp",
+        "bytes": 15566
+      },
+      {
+        "width": 960,
+        "path": "/uploads/1bd79e8f36c7-960.webp",
+        "bytes": 39508
+      },
+      {
+        "width": 1600,
+        "path": "/uploads/1bd79e8f36c7-1600.webp",
+        "bytes": 76458
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z"
   }
 ]
