@@ -375,5 +375,49 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "from-counter-to-screen",
+    "category": "web",
+    "featured": false,
+    "date": "2026-12-12",
+    "readTime": 5,
+    "cover": "80a634a3c482",
+    "title": "Del mostrador a la pantalla: lo que gana un negocio al estar en línea",
+    "excerpt": "Casi uno de cada cuatro marroquíes compra en línea. Lo que gana un café, tienda o clínica con un sitio web: ser encontrado, recibir pedidos y fidelizar.",
+    "body": [
+      {"type": "p", "text": "Un negocio que se pone en línea gana tres cosas. La gente lo encuentra cuando lo busca. Puede pedir o reservar a cualquier hora, incluso con la persiana bajada. Y los clientes habituales vuelven con más facilidad. También gana tiempo: menos llamadas con las mismas preguntas sobre horarios y precios."},
+      {"type": "p", "text": "No es solo para las grandes empresas. Según la [encuesta nacional TIC de la ANRT](https://www.anrt.ma/sites/default/files/2025-10/Synth%C3%A8se-Brochure_Fr.pdf), el 24,9 % de las personas de 5 años o más compró en línea en 2024, frente al 15,1 % en 2019. Sus clientes ya lo hacen. La cuestión es si le encuentran a usted."},
+      {"type": "h2", "id": "seen", "text": "Lo que ya hacen sus clientes"},
+      {"type": "p", "text": "Es un aumento del 65 % en cinco años. Quienes compran también lo hacen con más frecuencia: en 2024, el 76,3 % de los compradores en línea hizo entre 2 y 5 pedidos al año, frente al 51,5 % en 2019."},
+      {"type": "p", "text": "Estas cifras describen todo el país, no su barrio. No dicen que sus propios clientes vayan a comprar en línea. Muestran la dirección: comprar o reservar en línea se está volviendo un gesto habitual."},
+      {"type": "p", "text": "Los pequeños negocios son muchos. El portal oficial [maroc.ma](https://www.maroc.ma/fr/actualites/lancement-du-reseau-digitpme-pour-accelerer-la-transformation-digitale-des-tpme) recuerda que las muy pequeñas, pequeñas y medianas empresas representan más del 95 % del tejido económico, y que el Estado puso en marcha en abril de 2026 la red DigiTPME para acompañarlas en su paso a lo digital."},
+      {"type": "h2", "id": "found", "text": "Ser encontrado cuando le buscan"},
+      {"type": "p", "text": "Alguien busca «café cerca de mí», «farmacia de guardia» o «clínica dental en Tánger». Mira los primeros resultados y elige. Si usted no aparece, o si sus horarios son incorrectos, elige a otro."},
+      {"type": "p", "text": "Bastan dos cosas para empezar: una ficha de Google actualizada y un pequeño sitio que responda a las preguntas básicas (dirección, horarios, precios o carta, un botón para contactar). Explicamos el primer paso en nuestra guía [para aparecer en Google Maps en su ciudad](/blog/show-up-on-google-maps/)."},
+      {"type": "h2", "id": "orders", "text": "Recibir pedidos y citas, incluso con el negocio cerrado"},
+      {"type": "p", "text": "En el mostrador, todo pasa por la persona que está allí. El teléfono suena durante el servicio. Un mensaje llega por la noche y espera hasta el día siguiente. Una cita apuntada en una libreta a veces se olvida."},
+      {"type": "p", "text": "En línea, el cliente actúa cuando le conviene. Un café puede recibir pedidos por adelantado. Una clínica puede ofrecer franjas horarias. Una tienda puede mostrar su catálogo y dejar que el cliente escriba por WhatsApp con un solo toque."},
+      {"type": "p", "text": "En [Halfway](https://halfway.altioagency.com), un sitio de pedidos para un café, añadimos franjas de recogida: el cliente elige una hora, pide desde su teléfono y paga en el local. La idea es que la espera ya no se haga en el mostrador."},
+      {"type": "p", "text": "Para un negocio pequeño, el objetivo no es automatizarlo todo. Es quitar las tareas que se repiten y que le restan tiempo al servicio."},
+      {"type": "h2", "id": "regulars", "text": "Hacer volver a los habituales"},
+      {"type": "p", "text": "Un cliente satisfecho vuelve, siempre que se acuerde de usted. Un sitio sencillo ayuda de tres maneras: reúne su información en un solo lugar, permite escribirle con un toque y puede incluir una pequeña tarjeta de fidelidad o una oferta del momento."},
+      {"type": "p", "text": "No hacen falta grandes campañas. Un mensaje claro por WhatsApp para anunciar un producto nuevo o un horario de fiestas ya marca la diferencia, siempre que la persona haya aceptado recibir sus mensajes."},
+      {"type": "h2", "id": "change", "text": "Papel y teléfono, o sitio web: qué cambia"},
+      {"type": "callout", "title": "En un día normal", "items": ["Un cliente busca su horario: llama, o renuncia. Con un sitio, lo lee en Google o en su página.", "Un pedido o una cita por la noche: espera al día siguiente. Con un sitio, lo hace cuando quiere.", "Una pregunta sobre un precio: alguien responde al teléfono. Con un sitio, la respuesta ya está en la página.", "Un habitual quiere volver: tiene que acordarse solo. Con un sitio, un mensaje o una oferta se lo recuerda.", "Usted cambia un horario: avisa a cada uno. Con un sitio, modifica una línea."]},
+      {"type": "h2", "id": "limits", "text": "Lo que un sitio web no hace"},
+      {"type": "p", "text": "Un sitio no sustituye a una buena acogida. No trae clientes por sí solo: una página que nunca se actualiza, con horarios falsos o fotos borrosas, hace más daño que bien. Y no todo el mundo comprará en línea: algunos siguen prefiriendo el mostrador, y está muy bien."},
+      {"type": "p", "text": "Mejor pocas páginas, pero correctas. Hemos reunido [7 puntos que revisar en el sitio de un negocio local](/blog/local-business-website-checklist/). Si duda entre una plantilla lista para usar y un sitio a medida, nuestra [comparación honesta](/blog/template-or-custom-website/) le ayudará a elegir."},
+      {"type": "h2", "id": "start", "text": "Por dónde empezar, en cuatro pasos"},
+      {"type": "callout", "title": "Los cuatro pasos", "items": ["Anote lo que más le preguntan los clientes: horarios, precios, dirección, disponibilidad. Es lo primero que hay que poner en línea.", "Actualice su ficha de Google: mismo nombre, mismos horarios y mismo número que en la vida real.", "Cree una página de inicio clara: una foto real, sus horarios, un mapa, un botón de WhatsApp.", "Añada una sola cosa útil: pedidos por adelantado, una reserva o un catálogo. No las tres a la vez."]},
+      {"type": "h2", "id": "faq", "text": "Preguntas frecuentes"},
+      {"type": "p", "text": "**¿Un negocio pequeño necesita de verdad un sitio web?** No siempre. Si sus clientes ya le encuentran y el teléfono no le molesta, puede esperar. Pero si la gente le busca por la noche, o responde una y otra vez a las mismas preguntas, un sitio sencillo le ahorra tiempo."},
+      {"type": "p", "text": "**¿Hay que vender en línea para tener un sitio web?** No. Muchos negocios empiezan con un sitio informativo: horarios, dirección, fotos, contacto. La venta en línea puede llegar después."},
+      {"type": "p", "text": "**¿Cuál es la diferencia entre una ficha de Google y un sitio web?** La ficha de Google es la tarjeta de visita que aparece en los resultados y en el mapa. El sitio web es su casa: usted decide lo que se ve y puede añadir pedidos o reservas."},
+      {"type": "p", "text": "**¿Cuánto se tarda en empezar?** Depende de lo que quiera tener en línea. Una página de inicio sencilla se prepara en unos días. Los pedidos en línea requieren más ajustes. Cuéntenos su actividad y le daremos una respuesta honesta."},
+      {"type": "h2", "id": "talk", "text": "¿Quiere hablar de ello?"},
+      {"type": "p", "text": "En Altio diseñamos gratis su página de inicio en 48 a 72 horas, y solo paga si le gusta. Si quiere ver cómo quedaría para su negocio, [escríbanos](/contact/). Le diremos con franqueza qué merece la pena poner en línea y qué puede esperar."},
+      {"type": "links", "title": "Fuentes (verificadas el 12 de diciembre de 2026)", "items": [{"text": "ANRT, encuesta nacional TIC 2024-2025, folleto de síntesis (en francés)", "href": "https://www.anrt.ma/sites/default/files/2025-10/Synth%C3%A8se-Brochure_Fr.pdf"}, {"text": "le360: uno de cada cuatro marroquíes ya compra en línea (3 de noviembre de 2025, en francés)", "href": "https://fr.le360.ma/economie/un-quart-des-marocains-achetent-desormais-en-ligne-en-hausse-de-65-en-cinq-ans_NJBP7FBCGJF4TCG4MKYEVOJMU4/"}, {"text": "maroc.ma: lanzamiento de la red DigiTPME (9 de abril de 2026, en francés)", "href": "https://www.maroc.ma/fr/actualites/lancement-du-reseau-digitpme-pour-accelerer-la-transformation-digitale-des-tpme"}]}
+    ]
   }
 ]

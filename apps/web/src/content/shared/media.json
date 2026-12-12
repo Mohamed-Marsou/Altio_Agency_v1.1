@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "80a634a3c482",
+    "hash": "80f3ae2515a0964205054580415e3abbb63c5f1c51e86259f014552712d5456a",
+    "originalName": "unsplash-ali-aziz-0fqZqDKJWkg.jpg",
+    "alt": {
+      "en": "A smiling woman leaning on a café counter next to a coffee cup, with glasses and lamps behind her",
+      "fr": "Une femme souriante accoudée au comptoir d’un café, à côté d’une tasse, avec des verres et des lampes derrière elle",
+      "ar": "امرأة مبتسمة تستند إلى كاونتر مقهى بجانب فنجان قهوة، وخلفها كؤوس ومصابيح",
+      "es": "Una mujer sonriente apoyada en el mostrador de un café, junto a una taza, con vasos y lámparas detrás"
+    },
+    "width": 2400,
+    "height": 1676,
+    "variants": [
+      {
+        "width": 480,
+        "path": "/uploads/80a634a3c482-480.webp",
+        "bytes": 19882
+      },
+      {
+        "width": 960,
+        "path": "/uploads/80a634a3c482-960.webp",
+        "bytes": 54686
+      },
+      {
+        "width": 1600,
+        "path": "/uploads/80a634a3c482-1600.webp",
+        "bytes": 105200
+      }
+    ],
+    "createdAt": "2026-12-12T00:00:00.000Z"
+  }
+]

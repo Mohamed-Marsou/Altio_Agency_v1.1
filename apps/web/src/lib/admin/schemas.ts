@@ -41,6 +41,12 @@ export const postBlockSchema = z.discriminatedUnion("type", [
   z.object({ type: z.literal("quote"), text: text(500) }),
   z.object({ type: z.literal("callout"), title: text(120), items: z.array(text(200)).min(1).max(10) }),
   z.object({ type: z.literal("figure"), caption: text(300) }),
+  // A list of links (sources, related guides). "href" is a full https address or a site path like /blog/x/.
+  z.object({
+    type: z.literal("links"),
+    title: text(120),
+    items: z.array(z.object({ text: text(200), href: z.string().trim().regex(/^(https:\/\/|\/)[^\s]*$/, "Use an https address or a site path").max(300) })).min(1).max(10),
+  }),
 ]);
 export type PostBlockInput = z.infer<typeof postBlockSchema>;
 

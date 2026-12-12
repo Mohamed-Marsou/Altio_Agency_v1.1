@@ -32,7 +32,7 @@ describe("dev API: posts", () => {
     const list = await call("GET", "/api/posts");
     expect(list.status).toBe(200);
     const items = (list.body as { items: PostRecord[] }).items;
-    expect(items).toHaveLength(7);
+    expect(items).toHaveLength(8);
 
     const one = await call("GET", `/api/posts/${items[0]!.slug}`);
     expect(one.status).toBe(200);
@@ -97,7 +97,7 @@ describe("dev API: media", () => {
     const entry = uploaded.body as { id: string; variants: { path: string }[] };
     expect(entry.variants.length).toBeGreaterThan(0);
 
-    expect(((await call("GET", "/api/media")).body as { items: unknown[] }).items).toHaveLength(1);
+    expect(((await call("GET", "/api/media")).body as { items: unknown[] }).items).toHaveLength(2);
     const patched = await call("PATCH", `/api/media/${entry.id}`, { en: "The team", fr: "L’équipe", ar: "الفريق" });
     expect(patched.status).toBe(200);
     expect((await call("PATCH", `/api/media/${entry.id}`, { en: "x".repeat(300), fr: "", ar: "" })).status).toBe(422);

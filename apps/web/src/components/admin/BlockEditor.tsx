@@ -117,6 +117,37 @@ export default function BlockEditor({ blocks, onChange, errors, dir }: BlockEdit
             </>
           )}
 
+          {block.type === "links" && (
+            <>
+              <label className={ui.field}>
+                <span>List title</span>
+                <input dir={dir} value={block.title} aria-invalid={Boolean(err(index, "title"))} onChange={(event) => update(index, { ...block, title: event.target.value })} />
+                {err(index, "title") && <span className={ui.error}>{err(index, "title")}</span>}
+              </label>
+              <label className={ui.field}>
+                <span>
+                  Links <span className={ui.hint}>(one per line: text | address)</span>
+                </span>
+                <textarea
+                  dir="ltr"
+                  rows={4}
+                  value={block.items.map((i) => `${i.text} | ${i.href}`).join("\n")}
+                  aria-invalid={Boolean(err(index, "items"))}
+                  onChange={(event) =>
+                    update(index, {
+                      ...block,
+                      items: event.target.value.split("\n").map((line) => {
+                        const cut = line.lastIndexOf("|");
+                        return cut < 0 ? { text: line, href: "" } : { text: line.slice(0, cut).trim(), href: line.slice(cut + 1).trim() };
+                      }),
+                    })
+                  }
+                />
+                {err(index, "items") && <span className={ui.error}>{err(index, "items")}</span>}
+              </label>
+            </>
+          )}
+
           {block.type === "figure" && (
             <label className={ui.field}>
               <span>Caption</span>

@@ -1,0 +1,15 @@
+# Image credits
+
+Only free-licence photos are used. Each one is converted to WebP (480, 960 and 1600 px wide) with all metadata removed, and registered in `apps/web/src/content/shared/media.json`.
+
+| Media id | Used for | Photographer | Source | Licence | Retrieved |
+|---|---|---|---|---|---|
+| `80a634a3c482` | Cover of the article "From counter to screen" (`from-counter-to-screen`) | Ali Aziz (@thealiaziz) | https://unsplash.com/photos/woman-leaning-on-bar-counter-0fqZqDKJWkg | Unsplash License (free to use, no attribution required; credited here anyway) | 2026-12-12 |
+
+The photo was taken in Paris, France. Its alt text describes only what is visible and does not claim a place.
+
+Sources of the figures in that article (checked 2026-12-12):
+
+- ANRT national ICT survey 2024-2025, summary brochure: https://www.anrt.ma/sites/default/files/2025-10/Synth%C3%A8se-Brochure_Fr.pdf (24.90% in 2024 vs 15.10% in 2019, individuals aged 5 and over)
+- le360, 3 November 2025, and Hespress FR report the same ANRT figures.
+- maroc.ma, 9 April 2026, launch of the DigiTPME network.

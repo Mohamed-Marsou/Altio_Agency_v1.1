@@ -81,3 +81,15 @@
     line-height: 1.5;
   }
 }
+
+.postArticleLinks a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.postArticle p a {
+  color: var(--pv);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

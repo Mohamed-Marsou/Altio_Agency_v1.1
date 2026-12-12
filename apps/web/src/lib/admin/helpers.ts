@@ -89,6 +89,7 @@ export const BLOCK_LABELS: Record<PostBlockInput["type"], string> = {
   quote: "Quote",
   callout: "Tip box",
   figure: "Picture caption",
+  links: "Links and sources",
 };
 
 export function emptyBlock(type: PostBlockInput["type"], index: number): PostBlockInput {
@@ -99,6 +100,8 @@ export function emptyBlock(type: PostBlockInput["type"], index: number): PostBlo
       return { type, title: "", items: [""] };
     case "figure":
       return { type, caption: "" };
+    case "links":
+      return { type, title: "", items: [{ text: "", href: "https://" }] };
     default:
       return { type, text: "" };
   }
