@@ -122,5 +122,36 @@
       "es": "Cestas y tarros de especias de colores y hierbas secas en un puesto de mercado en Marrakech"
     },
     "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": "f4199e5f3aff",
+    "hash": "5acf5c25055b9a977bca62760484e8e47acbae56b6b9195c6f79a30c63e02640",
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 480,
+        "path": "/uploads/f4199e5f3aff-480.webp",
+        "bytes": 8040
+      },
+      {
+        "width": 960,
+        "path": "/uploads/f4199e5f3aff-960.webp",
+        "bytes": 21144
+      },
+      {
+        "width": 1600,
+        "path": "/uploads/f4199e5f3aff-1600.webp",
+        "bytes": 42496
+      }
+    ],
+    "originalName": "unsplash-rifki-kurniawan-k63Or81F8-M.jpg",
+    "alt": {
+      "en": "A smiling shop owner scanning a parcel with her phone, with a laptop and stacked boxes around her",
+      "fr": "Une commerçante souriante scanne un colis avec son téléphone, entourée d’un ordinateur portable et de cartons empilés",
+      "ar": "صاحبة متجر مبتسمة تمسح طردًا بهاتفها، وحولها حاسوب محمول وصناديق مكدسة",
+      "es": "Una comerciante sonriente escanea un paquete con su teléfono, con un portátil y cajas apiladas a su alrededor"
+    },
+    "createdAt": "2026-12-12T00:00:00.000Z"
   }
 ]
