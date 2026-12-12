@@ -91,5 +91,36 @@
       "es": "Cuatro compañeros sonrientes miran un portátil alrededor de una mesa de madera"
     },
     "createdAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+    "id": "9bc2ff192e14",
+    "hash": "ec47ba5be3c9b9310898dc45081461e202a05209161cca3863c5d8e5758b6a99",
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 480,
+        "path": "/uploads/9bc2ff192e14-480.webp",
+        "bytes": 53744
+      },
+      {
+        "width": 960,
+        "path": "/uploads/9bc2ff192e14-960.webp",
+        "bytes": 151926
+      },
+      {
+        "width": 1600,
+        "path": "/uploads/9bc2ff192e14-1600.webp",
+        "bytes": 329386
+      }
+    ],
+    "originalName": "unsplash-zakariae-daoui-Dql2_LN5sRg.jpg",
+    "alt": {
+      "en": "Baskets and jars of colourful spices and dried herbs at a market stall in Marrakech",
+      "fr": "Paniers et bocaux d’épices colorées et d’herbes séchées sur un étal de marché à Marrakech",
+      "ar": "سلال وأوعية من التوابل الملونة والأعشاب المجففة في كشك بسوق بمراكش",
+      "es": "Cestas y tarros de especias de colores y hierbas secas en un puesto de mercado en Marrakech"
+    },
+    "createdAt": "2026-12-12T00:00:00.000Z"
   }
 ]
