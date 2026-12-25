@@ -430,5 +430,149 @@
         "by": "La devise de l'école, sur le site en ligne"
       }
     }
+  },
+  {
+    "slug": "dima",
+    "vibe": "estate",
+    "art": "app",
+    "featured": false,
+    "status": "soon",
+    "url": "",
+    "category": "apps",
+    "tag": "Application d’habitudes",
+    "title": "Dima, habitudes et tâches",
+    "featuredTitle": "",
+    "teaser": "Notre application Android pour les habitudes et les tâches. Quand quelque chose ne se fait pas, elle propose un autre moment, sans culpabiliser.",
+    "result": "Sans culpabilité, un autre moment",
+    "stats": [
+      {
+        "value": "3",
+        "label": "options après un oubli"
+      },
+      {
+        "value": "4",
+        "label": "catégories en bibliothèque"
+      },
+      {
+        "value": "0",
+        "label": "mot de passe"
+      }
+    ],
+    "case": {
+      "heroTitle": "Dima,",
+      "heroAccent": "l’appli d’habitudes qui ne vous fait jamais repartir de zéro.",
+      "heroLead": "Une application Android que nous développons nous-mêmes : habitudes, tâches et bibliothèque de progression, avec une petite tortue à vos côtés.",
+      "liveSince": "En développement",
+      "facts": {
+        "client": "Produit propre d’Altio",
+        "service": "Application mobile et page de lancement",
+        "timeline": "2026",
+        "stack": "Flutter · Android"
+      },
+      "problem": {
+        "title": "Une mauvaise journée, et on abandonne",
+        "lead": "Beaucoup de suivis d’habitudes comptent les jours d’affilée : un oubli donne l’impression de tout recommencer.",
+        "pains": [
+          "Une série cassée ressemble à un échec",
+          "Une journée chargée n’a pas de seconde chance",
+          "Les rappels continuent sans s’adapter"
+        ],
+        "notes": [
+          "Retour à zéro",
+          "Culpabilité",
+          "Supprimée"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Recherche",
+          "text": "Nous avons étudié les applis d’habitudes et ce qui fait abandonner."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Des écrans calmes, une tortue sympathique et aucun visage fâché."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Développement",
+          "text": "L’application Android, une fonction après l’autre, testée sur un vrai téléphone."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Essai",
+          "text": "Une première version entre amis avant toute sortie publique."
+        }
+      ],
+      "built": [
+        {
+          "title": "Un autre moment, sans culpabiliser",
+          "text": "Déplacez la tâche vers un créneau libre, réduisez-la ou passez-la. Rien n’est ajouté sans votre accord.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Une progression à la semaine",
+          "text": "Les jours où vous étiez là ne diminuent jamais, et c’est la semaine qui compte.",
+          "visual": "report"
+        },
+        {
+          "title": "Une bibliothèque de vos envies",
+          "text": "Livres, séries, jeux et cours, chacun avec sa progression.",
+          "visual": "listing"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Droit à une mauvaise journée",
+            "value": 0
+          },
+          {
+            "label": "Un autre créneau proposé",
+            "value": 0
+          },
+          {
+            "label": "Une progression qui reste",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Droit à une mauvaise journée",
+            "value": 100
+          },
+          {
+            "label": "Un autre créneau proposé",
+            "value": 100
+          },
+          {
+            "label": "Une progression qui reste",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "3",
+          "label": "Façons d’avancer",
+          "note": "Déplacer, réduire ou passer"
+        },
+        {
+          "value": "1,000",
+          "label": "Places fondateurs",
+          "note": "Premium gratuit à vie"
+        },
+        {
+          "value": "0",
+          "label": "Mot de passe",
+          "note": "Les données restent sur le téléphone"
+        }
+      ],
+      "quote": {
+        "text": "Pas pu le faire ? Voici un autre moment, sans culpabiliser.",
+        "by": "Le premier message de Dima"
+      }
+    }
   }
 ]

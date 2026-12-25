@@ -26,7 +26,9 @@
     "privateNoLink": "Proyecto privado, sin enlace público",
     "viewCase": "Ver caso de estudio →",
     "readCase": "Leer el caso de estudio →",
-    "visit": "Visitar"
+    "visit": "Visitar",
+    "soon": "Próximamente",
+    "soonNoLink": "Aún no publicada"
   },
   "next": {
     "title": "Tu proyecto podría ser el siguiente",
@@ -72,7 +74,14 @@
       "counter": "{{n}} de {{total}}",
       "hint": "Haz clic en la pantalla para ampliar. Desplázate para explorar.",
       "liveSite": "Web publicada",
-      "privateNote": "Este proyecto es privado, así que solo estas pantallas son públicas."
+      "privateNote": "Este proyecto es privado, así que solo estas pantallas son públicas.",
+      "soonLead": "Pantallas de la página de lanzamiento. Ábrelas para ampliar y desplazarte.",
+      "soonNote": "Dima aún no está publicada, así que no hay enlace público."
+    },
+    "soon": {
+      "builtTitle": "Tres cosas que distinguen a Dima",
+      "resultsKicker": "El plan",
+      "resultsTitle": "Lo que trae la primera versión"
     }
   }
 }

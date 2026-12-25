@@ -73,7 +73,8 @@ function coverFor(id: string | undefined, locale: Locale): CoverImage | undefine
 // ---- project screenshots -------------------------------------------------------
 // public/work/<slug>/01-720.webp (cards, tiles) and 01-1440.webp (the zoom view). The
 // captions per language live in content/shared/project-shots.json, keyed by project slug.
-type ShotRecord = { file: string; width: number; height: number; caption: Record<Locale, string> };
+// `wide`: a second, 16:10 picture (NN-wide-720/1440.webp) made to fit the small preview windows.
+type ShotRecord = { file: string; width: number; height: number; wide?: boolean; caption: Record<Locale, string> };
 
 function shotsFor(slug: string, locale: Locale): ProjectShot[] {
   const records = (shotsJson as unknown as Record<string, ShotRecord[]>)[slug] ?? [];
@@ -83,6 +84,7 @@ function shotsFor(slug: string, locale: Locale): ProjectShot[] {
       src: `${base}-720.webp`,
       srcSet: `${base}-720.webp 720w, ${base}-1440.webp 1440w`,
       full: `${base}-1440.webp`,
+      wide: shot.wide ? { src: `${base}-wide-720.webp`, srcSet: `${base}-wide-720.webp 720w, ${base}-wide-1440.webp 1440w`, width: 1440, height: 900 } : undefined,
       width: shot.width,
       height: shot.height,
       alt: shot.caption[locale] || shot.caption.en,
@@ -133,7 +135,15 @@ export type Post = D["posts"][number] & { cover?: string; coverImage?: CoverImag
 export type PostBlock = Post["body"][number];
 export type BlogPageContent = D["blogPage"];
 // A screenshot of a finished project (files in public/work/<slug>/, two sizes each).
-export type ProjectShot = { src: string; srcSet: string; full: string; width: number; height: number; alt: string };
+export type ProjectShot = {
+  src: string;
+  srcSet: string;
+  full: string;
+  width: number;
+  height: number;
+  alt: string;
+  wide?: { src: string; srcSet: string; width: number; height: number };
+};
 export type Project = D["projects"][number] & { cover?: string; coverImage?: CoverImage; shots: ProjectShot[] };
 export type WorkPageContent = D["workPage"];
 export type PacksContent = D["packs"];

@@ -80,7 +80,7 @@ export type PostRecord = z.infer<typeof postRecordSchema>;
 // ---- projects (case studies) ------------------------------------------------
 export const PROJECT_CATEGORIES = ["websites", "stores", "apps", "managed"] as const;
 export const PROJECT_VIBES = ["estate", "store", "app", "managed"] as const;
-export const PROJECT_STATUSES = ["live", "private"] as const;
+export const PROJECT_STATUSES = ["live", "private", "soon"] as const;
 export const CASE_VISUALS = ["listing", "admin", "whatsapp", "cart", "calendar", "report"] as const;
 
 const barSchema = z.object({ label: text(60), value: z.number().min(0).max(100) });

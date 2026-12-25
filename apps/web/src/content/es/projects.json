@@ -45,7 +45,11 @@
           "Sin forma de pedir antes en un descanso",
           "Sin una forma sencilla de hacer volver a los habituales"
         ],
-        "notes": ["Cola", "Solo en barra", "Sin fidelización"]
+        "notes": [
+          "Cola",
+          "Solo en barra",
+          "Sin fidelización"
+        ]
       },
       "journey": [
         {
@@ -185,7 +189,11 @@
           "Ningún lugar seguro para vender fotos",
           "La historia y la ruta, difíciles de compartir"
         ],
-        "notes": ["Asientos manuales", "Sin tienda", "Historia perdida"]
+        "notes": [
+          "Asientos manuales",
+          "Sin tienda",
+          "Historia perdida"
+        ]
       },
       "journey": [
         {
@@ -325,7 +333,11 @@
           "Ninguna forma sencilla de reservar una visita",
           "Las familias leen en distintos idiomas, la web hablaba uno"
         ],
-        "notes": ["Difícil de explorar", "Sin visitas", "Un solo idioma"]
+        "notes": [
+          "Difícil de explorar",
+          "Sin visitas",
+          "Un solo idioma"
+        ]
       },
       "journey": [
         {
@@ -416,6 +428,150 @@
       "quote": {
         "text": "Con raíces en Tánger, abierto al mundo.",
         "by": "El lema del colegio, desde la web publicada"
+      }
+    }
+  },
+  {
+    "slug": "dima",
+    "vibe": "estate",
+    "art": "app",
+    "featured": false,
+    "status": "soon",
+    "url": "",
+    "category": "apps",
+    "tag": "App de hábitos",
+    "title": "Dima, hábitos y tareas",
+    "featuredTitle": "",
+    "teaser": "Nuestra propia app Android de hábitos y tareas. Cuando algo no sale, propone otro momento, sin culpa.",
+    "result": "Sin culpa, solo otro momento",
+    "stats": [
+      {
+        "value": "3",
+        "label": "salidas si algo no sale"
+      },
+      {
+        "value": "4",
+        "label": "tipos en la biblioteca"
+      },
+      {
+        "value": "0",
+        "label": "contraseñas"
+      }
+    ],
+    "case": {
+      "heroTitle": "Dima,",
+      "heroAccent": "la app de hábitos que nunca te hace empezar de cero.",
+      "heroLead": "Una app Android que desarrollamos nosotros: hábitos, tareas y una biblioteca de progreso, con una pequeña tortuga de tu lado.",
+      "liveSince": "En desarrollo",
+      "facts": {
+        "client": "Producto propio de Altio",
+        "service": "App móvil y página de lanzamiento",
+        "timeline": "2026",
+        "stack": "Flutter · Android"
+      },
+      "problem": {
+        "title": "Un mal día y la gente abandona",
+        "lead": "Muchos contadores de hábitos suman días seguidos, así que un fallo parece volver a empezar.",
+        "pains": [
+          "Una racha rota parece un fracaso",
+          "Un día ocupado no tiene segunda oportunidad",
+          "Los avisos siguen y nunca se adaptan"
+        ],
+        "notes": [
+          "De cero",
+          "Culpa",
+          "Borrada"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Paso 1",
+          "title": "Investigación",
+          "text": "Estudiamos apps de hábitos y qué hace que la gente las deje."
+        },
+        {
+          "when": "Paso 2",
+          "title": "Diseño",
+          "text": "Pantallas tranquilas, una tortuga amable y ninguna cara enfadada."
+        },
+        {
+          "when": "Paso 3",
+          "title": "Desarrollo",
+          "text": "La app Android, función a función, probada en un teléfono real."
+        },
+        {
+          "when": "Paso 4",
+          "title": "Prueba",
+          "text": "Una primera versión con amigos antes de publicarla."
+        }
+      ],
+      "built": [
+        {
+          "title": "Otro momento, sin culpa",
+          "text": "Mueve la tarea a un hueco libre, hazla más pequeña u omítela. Nada se añade sin tu sí.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Progreso por semanas",
+          "text": "Los días que estuviste nunca bajan y lo que cuenta es la semana.",
+          "visual": "report"
+        },
+        {
+          "title": "Una biblioteca de lo que te gusta",
+          "text": "Libros, series, juegos y cursos, cada uno con su progreso.",
+          "visual": "listing"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Margen para un mal día",
+            "value": 0
+          },
+          {
+            "label": "Un segundo momento propuesto",
+            "value": 0
+          },
+          {
+            "label": "Progreso que se queda",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Margen para un mal día",
+            "value": 100
+          },
+          {
+            "label": "Un segundo momento propuesto",
+            "value": 100
+          },
+          {
+            "label": "Progreso que se queda",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "3",
+          "label": "Formas de seguir",
+          "note": "Mover, reducir u omitir"
+        },
+        {
+          "value": "1,000",
+          "label": "Plazas de fundador",
+          "note": "Premium gratis de por vida"
+        },
+        {
+          "value": "0",
+          "label": "Contraseñas",
+          "note": "Los datos se quedan en el teléfono"
+        }
+      ],
+      "quote": {
+        "text": "¿No pudiste? Aquí tienes otro momento, sin culpa.",
+        "by": "El primer mensaje de Dima"
       }
     }
   }

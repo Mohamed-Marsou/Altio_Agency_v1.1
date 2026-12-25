@@ -430,5 +430,149 @@
         "by": "The school's motto, from the live site"
       }
     }
+  },
+  {
+    "slug": "dima",
+    "vibe": "estate",
+    "art": "app",
+    "featured": false,
+    "status": "soon",
+    "url": "",
+    "category": "apps",
+    "tag": "Habit app",
+    "title": "Dima, habits and tasks",
+    "featuredTitle": "",
+    "teaser": "Our own Android app for habits and tasks. When something does not happen, it offers another time, with no shame.",
+    "result": "No shame, just another time",
+    "stats": [
+      {
+        "value": "3",
+        "label": "ways out of a missed task"
+      },
+      {
+        "value": "4",
+        "label": "kinds in the library"
+      },
+      {
+        "value": "0",
+        "label": "passwords"
+      }
+    ],
+    "case": {
+      "heroTitle": "Dima,",
+      "heroAccent": "the habit app that never starts you over.",
+      "heroLead": "An Android app we are building ourselves: habits, tasks and a progress library, with a small tortoise on your side.",
+      "liveSince": "In development",
+      "facts": {
+        "client": "Altio’s own product",
+        "service": "Mobile app and landing page",
+        "timeline": "2026",
+        "stack": "Flutter · Android"
+      },
+      "problem": {
+        "title": "One bad day, and people quit",
+        "lead": "Many habit trackers count days in a row, so one miss feels like starting over.",
+        "pains": [
+          "A broken streak feels like failure",
+          "A busy day has no second chance",
+          "Reminders keep coming and never adapt"
+        ],
+        "notes": [
+          "Back to zero",
+          "Guilt",
+          "Deleted"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Research",
+          "text": "We studied habit apps and what makes people give up."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "Calm screens, a friendly tortoise and no angry faces."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "The Android app, one feature at a time, tested on a real phone."
+        },
+        {
+          "when": "Step 4",
+          "title": "Test",
+          "text": "A first version with friends before any public release."
+        }
+      ],
+      "built": [
+        {
+          "title": "Another time, no shame",
+          "text": "Move a task to a free time, make it smaller, or skip it. Nothing is added without a yes.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Progress by the week",
+          "text": "Days you showed up never go down, and the week is what counts.",
+          "visual": "report"
+        },
+        {
+          "title": "A library of what you are into",
+          "text": "Books, TV shows, games and courses, each with its own progress.",
+          "visual": "listing"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Room for a bad day",
+            "value": 0
+          },
+          {
+            "label": "A second time offered",
+            "value": 0
+          },
+          {
+            "label": "Progress that stays",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Room for a bad day",
+            "value": 100
+          },
+          {
+            "label": "A second time offered",
+            "value": 100
+          },
+          {
+            "label": "Progress that stays",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "3",
+          "label": "Ways forward",
+          "note": "Move, smaller or skip"
+        },
+        {
+          "value": "1,000",
+          "label": "Founding places",
+          "note": "Premium free for life"
+        },
+        {
+          "value": "0",
+          "label": "Passwords",
+          "note": "Data stays on the phone"
+        }
+      ],
+      "quote": {
+        "text": "Could not do it? Here is another time, no shame.",
+        "by": "Dima’s first message"
+      }
+    }
   }
 ]

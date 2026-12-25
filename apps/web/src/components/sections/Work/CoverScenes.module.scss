@@ -6,7 +6,8 @@
 
 .cafe,
 .tours,
-.school {
+.school,
+.dima {
   background: #f6f1e3;
   display: block;
   width: 100%;
@@ -116,4 +117,37 @@
   :global(.is-playing) * {
     animation: none !important;
   }
+}
+
+// ---- habit app ----
+.dima {
+  background: #f6f5ee;
+  .bg { fill: #f6f5ee; }
+  .halo { fill: #dcefe4; }
+  .shell { fill: #1f9d72; }
+  .plate { fill: #2fb988; stroke: #0f6e50; stroke-width: 3; }
+  .limb { fill: #8fd8a8; }
+  .belt { fill: #ffc23d; }
+  .eye { fill: #17231f; }
+  .smile { fill: none; stroke: #17231f; stroke-width: 3; stroke-linecap: round; }
+  .day { fill: #1f9d72; }
+  .rest { fill: #dedcd0; }
+}
+
+:global(.is-playing) .dima {
+  .tortoise { animation: dima-walk 1.4s var(--ease-out) backwards; }
+  .day,
+  .rest { animation: dima-day 0.4s var(--ease-out) backwards; }
+}
+
+@keyframes dima-walk {
+  from { transform: translateX(-60px); opacity: 0; }
+}
+
+@keyframes dima-day {
+  from { transform: scale(0.2); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dima * { animation: none !important; }
 }

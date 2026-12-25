@@ -33,7 +33,7 @@ export default function Work() {
                 <Link href={item.href} className={styles.workCard}>
                   <span className={styles.workCardPreview}>
                     {project && shots.length > 0 ? (
-                      <WorkCover id={project.slug} url={project.url} shots={shots} />
+                      <WorkCover id={project.slug} url={project.url || project.slug} shots={shots} />
                     ) : (
                       <span className={styles.workCardPlaceholder}>
                         <ArrowRight size={28} aria-hidden="true" />
