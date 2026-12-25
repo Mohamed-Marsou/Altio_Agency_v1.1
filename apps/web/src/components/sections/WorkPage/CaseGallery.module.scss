@@ -557,6 +557,28 @@
   }
 }
 
+// Closing: the reverse of opening, backdrop included.
+.viewer.viewerIsClosing {
+  animation: viewerOut 0.25s ease forwards;
+
+  &::backdrop {
+    animation: viewerFade 0.25s ease forwards;
+  }
+}
+
+@keyframes viewerOut {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes viewerFade {
+  to {
+    opacity: 0;
+  }
+}
+
 @include reduced-motion {
   .galleryItem,
   .viewer[open],

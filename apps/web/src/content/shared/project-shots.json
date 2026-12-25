@@ -180,5 +180,67 @@
         "es": "Pasos de admisión y cómo visitarnos"
       }
     }
+  ],
+  "dima": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home: join the founding list",
+        "fr": "Accueil : rejoindre la liste des fondateurs",
+        "ar": "الرئيسية: انضم إلى قائمة المؤسسين",
+        "es": "Inicio: únete a la lista de fundadores"
+      },
+      "wide": true
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "One bad day should not erase a good month",
+        "fr": "Une mauvaise journée ne doit pas effacer un bon mois",
+        "ar": "يوم سيئ لا يجب أن يمحو شهراً جيداً",
+        "es": "Un mal día no debe borrar un buen mes"
+      },
+      "wide": true
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Today: habits and tasks in one list",
+        "fr": "Aujourd’hui : habitudes et tâches dans une liste",
+        "ar": "اليوم: العادات والمهام في قائمة واحدة",
+        "es": "Hoy: hábitos y tareas en una lista"
+      },
+      "wide": true
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Library and progress",
+        "fr": "Bibliothèque et progression",
+        "ar": "المكتبة والتقدم",
+        "es": "Biblioteca y progreso"
+      },
+      "wide": true
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The founding offer and the name",
+        "fr": "L’offre fondateurs et le nom",
+        "ar": "عرض المؤسسين ومعنى الاسم",
+        "es": "La oferta de fundadores y el nombre"
+      },
+      "wide": true
+    }
   ]
 }

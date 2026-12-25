@@ -15,6 +15,7 @@ type ProjectCardProps = {
 // "Selected work" cards). Server component (also used inside the client filter).
 export default function ProjectCard({ project, labels }: ProjectCardProps) {
   const isLive = project.status === "live";
+  const isSoon = project.status === "soon";
 
   return (
     <article className={styles.projectCard} data-vibe={project.vibe}>
@@ -27,8 +28,8 @@ export default function ProjectCard({ project, labels }: ProjectCardProps) {
             url={project.url}
             isLive={isLive}
             liveLabel={labels.live}
-            privateLabel={labels.privateBuild}
-            privatePreviewLabel={labels.privatePreview}
+            privateLabel={isSoon ? labels.soon : labels.privateBuild}
+            privatePreviewLabel={isSoon ? labels.soon : labels.privatePreview}
           />
           <svg className={styles.projectCardOutline} aria-hidden="true">
             <rect className={styles.projectCardOutlinePath} pathLength={1} />
@@ -43,7 +44,7 @@ export default function ProjectCard({ project, labels }: ProjectCardProps) {
               <ExternalLink size={13} aria-hidden="true" />
             </span>
           ) : (
-            <span className={styles.projectCardUrlIsPrivate}>{labels.privateNoLink}</span>
+            <span className={styles.projectCardUrlIsPrivate}>{isSoon ? labels.soonNoLink : labels.privateNoLink}</span>
           )}
         </span>
 

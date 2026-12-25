@@ -26,7 +26,9 @@
     "privateNoLink": "Private project, no public link",
     "viewCase": "View case study →",
     "readCase": "Read the case study →",
-    "visit": "Visit"
+    "visit": "Visit",
+    "soon": "Coming soon",
+    "soonNoLink": "Not released yet"
   },
   "next": {
     "title": "Your project could be next",
@@ -72,7 +74,14 @@
       "counter": "{{n}} of {{total}}",
       "hint": "Click the screen to zoom. Scroll to explore.",
       "liveSite": "Live site",
-      "privateNote": "This project is private, so only these screens are public."
+      "privateNote": "This project is private, so only these screens are public.",
+      "soonLead": "Screens from the landing page. Open any of them to zoom in and scroll.",
+      "soonNote": "Dima is not released yet, so there is no public link."
+    },
+    "soon": {
+      "builtTitle": "Three things that make Dima different",
+      "resultsKicker": "The plan",
+      "resultsTitle": "What the first version brings"
     }
   }
 }

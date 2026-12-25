@@ -96,7 +96,40 @@ function School() {
   );
 }
 
+/** Habit app: the tortoise walks in and the week fills, one day at a time. */
+function Dima() {
+  return (
+    <svg viewBox="0 0 320 200" className={styles.dima}>
+      <rect className={styles.bg} width="320" height="200" />
+      <circle className={styles.halo} cx="112" cy="104" r="72" />
+      <g className={styles.tortoise}>
+        <path className={styles.limb} d="M62 150h20v16H62zM124 150h20v16h-20z" />
+        <path className={styles.shell} d="M48 152c0-44 24-70 56-70s56 26 56 70z" />
+        <path className={styles.plate} d="M104 96l20 12v24l-20 12-20-12v-24z" />
+        <rect className={styles.belt} x="44" y="146" width="122" height="14" rx="7" />
+        <circle className={styles.limb} cx="178" cy="112" r="24" />
+        <circle className={styles.eye} cx="174" cy="108" r="3.5" />
+        <circle className={styles.eye} cx="188" cy="108" r="3.5" />
+        <path className={styles.smile} d="M174 120q7 7 15 0" />
+      </g>
+      {[0, 1, 2, 3, 4, 5, 6].map((day) => (
+        <rect
+          key={day}
+          className={day === 3 ? styles.rest : styles.day}
+          x={226 + (day % 2) * 36}
+          y={38 + Math.floor(day / 2) * 34}
+          width="28"
+          height="26"
+          rx="7"
+          style={{ animationDelay: `${0.2 + day * 0.18}s` }}
+        />
+      ))}
+    </svg>
+  );
+}
+
 const SCENES: Record<string, () => React.JSX.Element> = {
+  dima: Dima,
   "halfway-cafe": Cafe,
   "bus-tours-morocco": Tours,
   "ibn-battouta-school": School,

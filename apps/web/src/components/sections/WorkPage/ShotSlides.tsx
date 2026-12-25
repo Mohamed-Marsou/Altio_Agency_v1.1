@@ -34,15 +34,15 @@ export default function ShotSlides({ shots, isLarge = false }: ShotSlidesProps) 
         // eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files
         <img
           key={shot.src}
-          src={shot.src}
-          srcSet={shot.srcSet}
+          src={(shot.wide ?? shot).src}
+          srcSet={(shot.wide ?? shot).srcSet}
           sizes={isLarge ? "(min-width: 1024px) 560px, 90vw" : "(min-width: 1024px) 380px, 90vw"}
-          width={shot.width}
-          height={shot.height}
+          width={(shot.wide ?? shot).width}
+          height={(shot.wide ?? shot).height}
           alt=""
           loading={index === 0 && isLarge ? "eager" : "lazy"}
           decoding="async"
-          className={clsx(styles.projectArtShot, index === active && styles.projectArtShotIsActive)}
+          className={clsx(styles.projectArtShot, shot.wide && styles.projectArtShotIsWide, index === active && styles.projectArtShotIsActive)}
         />
       ))}
       {shots.length > 1 && (

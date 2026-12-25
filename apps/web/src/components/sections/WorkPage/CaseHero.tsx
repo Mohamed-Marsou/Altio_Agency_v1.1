@@ -18,6 +18,7 @@ export default function CaseHero({ project, content }: CaseHeroProps) {
   const isLive = project.status === "live";
   const { labels } = content;
   const factLabels = content.case.factLabels;
+  const isSoon = project.status === "soon";
 
   return (
     <div data-vibe={project.vibe}>
@@ -47,7 +48,7 @@ export default function CaseHero({ project, content }: CaseHeroProps) {
                   <ExternalLink size={16} aria-hidden="true" />
                 </a>
               ) : (
-                <span className={styles.caseHeroPrivate}>{labels.privateNoLink}</span>
+                <span className={styles.caseHeroPrivate}>{isSoon ? labels.soonNoLink : labels.privateNoLink}</span>
               )}
               <span className={clsx(styles.caseHeroStatus, !isLive && styles.caseHeroStatusIsPrivate)}>
                 <i />
@@ -63,8 +64,8 @@ export default function CaseHero({ project, content }: CaseHeroProps) {
             url={project.url}
             isLive={isLive}
             liveLabel={labels.live}
-            privateLabel={labels.privateBuild}
-            privatePreviewLabel={labels.privatePreview}
+            privateLabel={isSoon ? labels.soon : labels.privateBuild}
+            privatePreviewLabel={isSoon ? labels.soon : labels.privatePreview}
             isLarge
             href={isLive && project.url ? `https://${project.url}` : undefined}
             linkLabel={`${labels.visit} ${project.url}`}

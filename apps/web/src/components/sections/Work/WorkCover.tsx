@@ -81,11 +81,11 @@ export default function WorkCover({ id, url, shots }: WorkCoverProps) {
               // eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files
               <img
                 key={shot.src}
-                src={shot.src}
-                srcSet={shot.srcSet}
+                src={(shot.wide ?? shot).src}
+                srcSet={(shot.wide ?? shot).srcSet}
                 sizes="(min-width: 640px) 45vw, 90vw"
-                width={shot.width}
-                height={shot.height}
+                width={(shot.wide ?? shot).width}
+                height={(shot.wide ?? shot).height}
                 alt={index === active ? shot.alt : ""}
                 decoding="async"
                 className={clsx(styles.workCoverShot, index === active && styles.workCoverShotIsActive)}

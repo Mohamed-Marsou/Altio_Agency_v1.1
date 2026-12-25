@@ -269,6 +269,12 @@
     object-position 4.2s cubic-bezier(0.45, 0, 0.35, 1);
 }
 
+// A picture that already fits the window: show all of it, no scrolling and no crop.
+.projectArtShot.projectArtShotIsWide {
+  object-position: 50% 0;
+  transform: none;
+}
+
 .projectArtPips {
   @include flex-center(rem(5));
   position: absolute;

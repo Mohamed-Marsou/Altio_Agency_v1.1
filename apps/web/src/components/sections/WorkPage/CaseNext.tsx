@@ -33,8 +33,8 @@ export default function CaseNext({ project, content }: CaseNextProps) {
             url={project.url}
             isLive={project.status === "live"}
             liveLabel={labels.live}
-            privateLabel={labels.privateBuild}
-            privatePreviewLabel={labels.privatePreview}
+            privateLabel={project.status === "soon" ? labels.soon : labels.privateBuild}
+            privatePreviewLabel={project.status === "soon" ? labels.soon : labels.privatePreview}
           />
         </div>
       </div>

@@ -2,7 +2,7 @@
 
 import clsx from "clsx";
 import { ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Maximize2, X, ZoomIn, ZoomOut } from "lucide-react";
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent } from "react";
 import type { Project, WorkPageContent } from "@/lib/content";
 import styles from "./CaseGallery.module.scss";
 
@@ -13,6 +13,7 @@ type CaseGalleryProps = {
 
 const PREVIEW_COUNT = 3;
 const ZOOMS = [1, 1.5, 2, 3] as const;
+const CLOSE_MS = 250; // matches .viewerIsClosing
 const fill = (template: string, values: Record<string, string | number>) =>
   template.replace(/\{\{(\w+)\}\}/g, (match, key: string) => (key in values ? String(values[key]) : match));
 
@@ -20,24 +21,43 @@ const fill = (template: string, values: Record<string, string | number>) =>
 //  - three real screenshots in little browser windows, and a button that unrolls the rest;
 //  - a visit button when the project is live;
 //  - every screen opens in a full-screen viewer (native <dialog>: focus stays inside, Esc closes)
-//    where the page can be zoomed (buttons, keys or a click), dragged and scrolled, and
-//    flipped through with arrows or the filmstrip.
+//    where the page can be zoomed (buttons, keys, or a click on the spot to enlarge:
+//    100% > 200% > 300% > back), dragged and scrolled, and flipped through with arrows
+//    or the filmstrip. A click on the dark area around the picture closes it.
 export default function CaseGallery({ project, text }: CaseGalleryProps) {
   const { shots } = project;
   const isLive = project.status === "live" && Boolean(project.url);
   const [expanded, setExpanded] = useState(false);
   const [current, setCurrent] = useState<number | null>(null);
   const [zoom, setZoom] = useState<number>(1);
+  const [isClosing, setIsClosing] = useState(false);
+  const closeTimer = useRef<number | undefined>(undefined);
+  // The point of the picture to keep under the pointer while it grows (set by a click).
+  const anchor = useRef<{ fx: number; fy: number; x: number; y: number } | null>(null);
+  const imageRef = useRef<HTMLImageElement | null>(null);
   const dialogRef = useRef<HTMLDialogElement | null>(null);
   const stageRef = useRef<HTMLDivElement | null>(null);
   const drag = useRef({ active: false, moved: 0, x: 0, y: 0, left: 0, top: 0 });
 
   const isOpen = current !== null;
   const open = (index: number) => {
+    window.clearTimeout(closeTimer.current);
+    setIsClosing(false);
+    anchor.current = null;
     setZoom(1);
     setCurrent(index);
   };
-  const close = useCallback(() => setCurrent(null), []);
+  const close = useCallback(() => {
+    const finish = () => {
+      setIsClosing(false);
+      setCurrent(null);
+    };
+    window.clearTimeout(closeTimer.current);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
+    setIsClosing(true);
+    closeTimer.current = window.setTimeout(finish, CLOSE_MS);
+  }, []);
+  useEffect(() => () => window.clearTimeout(closeTimer.current), []);
   const go = useCallback(
     (step: number) => {
       setZoom(1);
@@ -46,6 +66,7 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
     [shots.length],
   );
   const changeZoom = useCallback((direction: 1 | -1 | 0) => {
+    anchor.current = null;
     setZoom((value) => {
       if (direction === 0) return 1;
       const at = ZOOMS.indexOf(value as (typeof ZOOMS)[number]);
@@ -72,7 +93,24 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
   }, [current]);
   useEffect(() => {
     const stage = stageRef.current;
-    if (stage) stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+    const image = imageRef.current;
+    if (!stage) return;
+    const point = anchor.current;
+    if (!point || !image) {
+      stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+      return;
+    }
+    // Follow the width animation frame by frame so the clicked spot does not move.
+    const until = performance.now() + 550;
+    let frame = 0;
+    const follow = () => {
+      const box = image.getBoundingClientRect();
+      stage.scrollLeft += box.left + point.fx * box.width - point.x;
+      stage.scrollTop += box.top + point.fy * box.height - point.y;
+      if (performance.now() < until) frame = requestAnimationFrame(follow);
+    };
+    frame = requestAnimationFrame(follow);
+    return () => cancelAnimationFrame(frame);
   }, [zoom, current]);
 
   // Keyboard: arrows flip (they follow the reading direction), + - 0 zoom.
@@ -90,10 +128,13 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
     return () => window.removeEventListener("keydown", onKey);
   }, [isOpen, go, changeZoom]);
 
-  // Drag to move around a screen; a click without moving toggles the zoom.
+  // Drag to move around a screen; a click without moving zooms or closes.
   const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
     const stage = stageRef.current;
-    if (!stage) return;
+    if (!stage || event.button !== 0) return;
+    // A press on the scrollbar is neither a drag nor a click.
+    const area = stage.getBoundingClientRect();
+    if (event.clientX > area.left + stage.clientWidth || event.clientY > area.top + stage.clientHeight) return;
     drag.current = { active: true, moved: 0, x: event.clientX, y: event.clientY, left: stage.scrollLeft, top: stage.scrollTop };
     stage.setPointerCapture(event.pointerId);
   };
@@ -108,10 +149,22 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
     stage.scrollLeft = state.left - dx;
     stage.scrollTop = state.top - dy;
   };
-  const onPointerUp = () => {
+  const onPointerUp = (event: PointerEvent<HTMLDivElement>) => {
     const wasClick = drag.current.active && drag.current.moved <= 4;
     drag.current.active = false;
-    if (wasClick) setZoom((value) => (value === 1 ? 2 : 1));
+    const box = imageRef.current?.getBoundingClientRect();
+    if (!wasClick || !box) return;
+    const { clientX: x, clientY: y } = event;
+    if (x < box.left || x > box.right || y < box.top || y > box.bottom) return close();
+    const next = zoom < 2 ? 2 : zoom < ZOOMS[ZOOMS.length - 1]! ? ZOOMS[ZOOMS.length - 1]! : 1;
+    anchor.current = next === 1 ? null : { fx: (x - box.left) / box.width, fy: (y - box.top) / box.height, x, y };
+    setZoom(next);
+  };
+
+  // Clicks on the empty parts of the top and bottom bars close too.
+  const onBackgroundClick = (event: MouseEvent<HTMLDivElement>) => {
+    const target = event.target as Element;
+    if (!stageRef.current?.contains(target) && !target.closest("button")) close();
   };
 
   if (shots.length === 0) return null;
@@ -159,7 +212,7 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
             <h2 id="case-gallery-title" className={styles.galleryTitle}>
               {text.title}
             </h2>
-            <p className={styles.galleryLead}>{text.lead}</p>
+            <p className={styles.galleryLead}>{project.status === "soon" ? text.soonLead : text.lead}</p>
           </div>
 
           {isLive ? (
@@ -173,7 +226,7 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
               </i>
             </a>
           ) : (
-            <p className={styles.galleryPrivate}>{text.privateNote}</p>
+            <p className={styles.galleryPrivate}>{project.status === "soon" ? text.soonNote : text.privateNote}</p>
           )}
         </header>
 
@@ -195,9 +248,19 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
       </div>
 
       {/* The viewer ---------------------------------------------------------------------- */}
-      <dialog ref={dialogRef} className={styles.viewer} aria-label={active?.alt} onClose={close} data-vibe={project.vibe}>
+      <dialog
+        ref={dialogRef}
+        className={clsx(styles.viewer, isClosing && styles.viewerIsClosing)}
+        aria-label={active?.alt}
+        onClose={() => setCurrent(null)}
+        onCancel={(event) => {
+          event.preventDefault(); // Escape gets the same closing animation
+          close();
+        }}
+        data-vibe={project.vibe}
+      >
         {active && (
-          <div className={styles.viewerFrame}>
+          <div className={styles.viewerFrame} onClick={onBackgroundClick}>
             <header className={styles.viewerBar}>
               <p className={styles.viewerTitle}>
                 <b>{fill(text.counter, { n: (current ?? 0) + 1, total: shots.length })}</b>
@@ -242,6 +305,8 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
                 {/* eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files */}
                 <img
                   key={active.full}
+                  ref={imageRef}
+                  data-cursor="zoom"
                   className={styles.viewerImage}
                   src={active.full}
                   width={active.width}
@@ -251,7 +316,7 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
                   onTransitionEnd={(event) => {
                     // the zoom animates the width; once it has settled, keep the view centred sideways
                     const stage = stageRef.current;
-                    if (event.propertyName === "width" && stage) stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+                    if (event.propertyName === "width" && stage && !anchor.current) stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
                   }}
                   style={{ "--zoom": zoom } as CSSProperties}
                 />

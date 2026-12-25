@@ -19,6 +19,8 @@ type CaseChaptersProps = {
 export default function CaseChapters({ project, content }: CaseChaptersProps) {
   const { case: study } = project;
   const text = content.case;
+  const isSoon = project.status === "soon";
+  const heading = isSoon ? { ...text, ...text.soon } : text;
 
   return (
     <div data-vibe={project.vibe}>
@@ -94,7 +96,7 @@ export default function CaseChapters({ project, content }: CaseChaptersProps) {
           <div className={styles.caseChapterContent}>
             <div className={styles.caseChapterText}>
               <p className={styles.caseKicker}>{text.builtKicker}</p>
-              <h2 className={styles.caseTitle}>{text.builtTitle}</h2>
+              <h2 className={styles.caseTitle}>{heading.builtTitle}</h2>
             </div>
 
             <ul className={styles.caseBuilt}>
@@ -111,6 +113,7 @@ export default function CaseChapters({ project, content }: CaseChaptersProps) {
       </Reveal>
 
       {/* 4. Before and after --------------------------------------------------------- */}
+      {!isSoon && (
       <Reveal>
         <section className={clsx(styles.caseChapter, styles.caseChapterIsWhite)}>
           <div className={styles.caseChapterContent}>
@@ -145,14 +148,15 @@ export default function CaseChapters({ project, content }: CaseChaptersProps) {
           </div>
         </section>
       </Reveal>
+      )}
 
       {/* 5. The result + quote ------------------------------------------------------ */}
       <Reveal>
         <section className={styles.caseChapter}>
           <div className={styles.caseChapterContent}>
             <div className={styles.caseChapterText}>
-              <p className={styles.caseKicker}>{text.resultsKicker}</p>
-              <h2 className={styles.caseTitle}>{text.resultsTitle}</h2>
+              <p className={styles.caseKicker}>{heading.resultsKicker}</p>
+              <h2 className={styles.caseTitle}>{heading.resultsTitle}</h2>
             </div>
 
             <ul className={styles.caseResults}>
@@ -164,7 +168,7 @@ export default function CaseChapters({ project, content }: CaseChaptersProps) {
                 </li>
               ))}
             </ul>
-            <p className={styles.caseSample}>{content.sampleNote}</p>
+            {!isSoon && <p className={styles.caseSample}>{content.sampleNote}</p>}
 
             <figure className={styles.caseQuote}>
               <blockquote>“{study.quote.text}”</blockquote>

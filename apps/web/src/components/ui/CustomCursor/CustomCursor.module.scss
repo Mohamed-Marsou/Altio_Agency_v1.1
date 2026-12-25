@@ -31,6 +31,20 @@
   }
 }
 
+// The popover that carries the cursor: strip the browser's popover box completely.
+.customCursorLayerRoot {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  pointer-events: none;
+}
+
 // The dot: 8px, solid brand blue, glued to the mouse.
 .customCursorDot {
   @extend %customCursorLayer;

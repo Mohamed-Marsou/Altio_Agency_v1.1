@@ -42,6 +42,11 @@
 
   @include mq(sm) {
     grid-template-columns: repeat(2, 1fr);
+
+    // With an even number of projects the "your project" card is alone: give it the row.
+    > :last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
   }
 }
 
@@ -75,6 +80,10 @@
 
 .workItem[data-project="ibn-battouta-school"] {
   --card-color: #2f9a70;
+}
+
+.workItem[data-project="dima"] {
+  --card-color: #1f9d72;
 }
 
 .workCard {

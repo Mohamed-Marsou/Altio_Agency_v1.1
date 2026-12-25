@@ -27,6 +27,13 @@
       "href": "/work/ibn-battouta-school/"
     },
     {
+      "id": "dima",
+      "tag": "App de hábitos",
+      "title": "Dima, la app de hábitos",
+      "meta": "Flutter · 2026 · Próximamente",
+      "href": "/work/dima/"
+    },
+    {
       "id": "your-project",
       "tag": "Tu proyecto",
       "title": "Tu negocio podría ser el siguiente",

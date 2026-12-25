@@ -7,7 +7,7 @@ type Ripple = { id: number; x: number; y: number };
 
 // Everything the pointer can interact with: over these the cursor "opens up".
 const INTERACTIVE_SELECTOR =
-  'a, button, summary, label, select, input, textarea, [role="button"], [role="option"], [tabindex]:not([tabindex="-1"])';
+  'a, button, summary, label, select, input, textarea, [data-cursor="zoom"], [role="button"], [role="option"], [tabindex]:not([tabindex="-1"])';
 
 // How long a click ripple lives before we remove it from the page (ms).
 const RIPPLE_LIFETIME = 1300;
@@ -29,6 +29,7 @@ const RING_FOLLOW_SPEED = 0.18;
 //    (not React state), so moving the mouse never re-renders the page.
 //  - With "reduce motion" on: no delay on the ring and no click ripples.
 export default function CustomCursor() {
+  const layerRef = useRef<HTMLDivElement | null>(null);
   const dotRef = useRef<HTMLDivElement | null>(null);
   const ringRef = useRef<HTMLDivElement | null>(null);
   const [ripples, setRipples] = useState<Ripple[]>([]);
@@ -43,6 +44,21 @@ export default function CustomCursor() {
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const root = document.documentElement;
+
+    // Modal dialogs live in the browser's "top layer", above any z-index. The cursor
+    // is a popover so it can live there too, and is re-shown after a dialog opens to
+    // stay the topmost. Without popover support the normal arrow is simply kept.
+    const layer = layerRef.current;
+    if (!layer?.showPopover) return;
+    layer.showPopover();
+    const dialogs = new MutationObserver((records) => {
+      if (records.some((r) => r.target instanceof HTMLDialogElement && r.target.open)) {
+        layer.hidePopover();
+        layer.showPopover();
+      }
+    });
+    dialogs.observe(document.body, { subtree: true, attributes: true, attributeFilter: ["open"] });
+
     root.dataset.customCursor = "on"; // hides the native arrow (CSS)
 
     let mouseX = -100;
@@ -122,6 +138,7 @@ export default function CustomCursor() {
 
     return () => {
       cancelAnimationFrame(frame);
+      dialogs.disconnect();
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("pointerdown", onPointerDown);
       window.removeEventListener("pointerup", onPointerUp);
@@ -133,7 +150,7 @@ export default function CustomCursor() {
 
   return (
     // aria-hidden: purely visual, screen readers ignore it.
-    <div aria-hidden="true">
+    <div ref={layerRef} popover="manual" className={styles.customCursorLayerRoot} aria-hidden="true">
       <div ref={ringRef} className={styles.customCursorRing} data-visible="false" />
       <div ref={dotRef} className={styles.customCursorDot} data-visible="false" />
 
