@@ -116,10 +116,15 @@
   position: relative;
   display: block;
   margin-bottom: space(2);
-  aspect-ratio: 16 / 10;
-  border-radius: radius(card);
-  background: linear-gradient(135deg, color(surface-2), color(accent-soft));
+  // Same corner as the project preview, so the hover outline follows it.
+  border-radius: rem(22);
   overflow: hidden;
+}
+
+// The "your project" card has no preview: it keeps a fixed shape of its own.
+.workCardPreviewIsEmpty {
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, color(surface-2), color(accent-soft));
 }
 
 .workCardPlaceholder {
@@ -149,7 +154,7 @@
   y: 1.5px;
   width: calc(100% - 3px);
   height: calc(100% - 3px);
-  rx: calc(#{radius(card)} - 1.5px);
+  rx: calc(#{rem(22)} - 1.5px);
   fill: none;
   // The project's own colour; blue on the card without a project.
   stroke: var(--card-color, #{color(accent)});

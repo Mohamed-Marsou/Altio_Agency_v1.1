@@ -1,17 +1,19 @@
+import clsx from "clsx";
 import Link from "@/components/ui/LocaleLink/LocaleLink";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { getProject, getWork, getWorkPage } from "@/lib/content";
 import Button from "@/components/ui/Button/Button";
 import SectionHeading from "@/components/ui/SectionHeading/SectionHeading";
-import WorkCover from "./WorkCover";
+import ProjectPreview from "@/components/sections/WorkPage/ProjectPreview";
 import styles from "./Work.module.scss";
 
 // Section 6 of the Home page: "Selected work". One card per live project plus the
 // "your project" card, two per row. The card links to the case study; the address
-// under it opens the live site. Server component (the cover is the client part).
+// under it opens the live site. The picture is the same preview as on the Work
+// page (real screenshots that take turns). Server component.
 export default function Work() {
   const work = getWork();
-  const { visit } = getWorkPage().labels;
+  const { labels } = getWorkPage();
 
   return (
     <section className={styles.workSection}>
@@ -26,14 +28,13 @@ export default function Work() {
         <ul className={styles.workList}>
           {work.items.map((item) => {
             const project = getProject(item.id);
-            const shots = project?.shots ?? [];
 
             return (
               <li key={item.id} className={styles.workItem} data-vibe={project?.vibe} data-project={project?.slug}>
                 <Link href={item.href} className={styles.workCard}>
-                  <span className={styles.workCardPreview}>
-                    {project && shots.length > 0 ? (
-                      <WorkCover id={project.slug} url={project.url || project.slug} shots={shots} />
+                  <span className={clsx(styles.workCardPreview, !project && styles.workCardPreviewIsEmpty)}>
+                    {project ? (
+                      <ProjectPreview project={project} labels={labels} />
                     ) : (
                       <span className={styles.workCardPlaceholder}>
                         <ArrowRight size={28} aria-hidden="true" />
@@ -54,7 +55,7 @@ export default function Work() {
 
                 {project?.url && (
                   <a className={styles.workCardVisit} href={`https://${project.url}`} target="_blank" rel="noopener noreferrer">
-                    {visit} <bdi dir="ltr">{project.url}</bdi>
+                    {labels.visit} <bdi dir="ltr">{project.url}</bdi>
                     <ExternalLink size={13} aria-hidden="true" />
                   </a>
                 )}

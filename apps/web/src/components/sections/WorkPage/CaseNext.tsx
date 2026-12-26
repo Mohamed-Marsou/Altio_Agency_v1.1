@@ -1,6 +1,6 @@
 import Link from "@/components/ui/LocaleLink/LocaleLink";
 import type { Project, WorkPageContent } from "@/lib/content";
-import ProjectArt from "./ProjectArt";
+import ProjectPreview from "./ProjectPreview";
 import styles from "./CaseNext.module.scss";
 
 type CaseNextProps = {
@@ -26,16 +26,7 @@ export default function CaseNext({ project, content }: CaseNextProps) {
             </Link>
           </div>
 
-          <ProjectArt
-            kind={project.art}
-            image={project.coverImage}
-            shots={project.shots}
-            url={project.url}
-            isLive={project.status === "live"}
-            liveLabel={labels.live}
-            privateLabel={project.status === "soon" ? labels.soon : labels.privateBuild}
-            privatePreviewLabel={project.status === "soon" ? labels.soon : labels.privatePreview}
-          />
+          <ProjectPreview project={project} labels={labels} />
         </div>
       </div>
     </section>

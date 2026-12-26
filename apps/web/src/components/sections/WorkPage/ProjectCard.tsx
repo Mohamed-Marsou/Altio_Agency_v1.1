@@ -1,7 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import Link from "@/components/ui/LocaleLink/LocaleLink";
 import type { Project, WorkPageContent } from "@/lib/content";
-import ProjectArt from "./ProjectArt";
+import ProjectPreview from "./ProjectPreview";
 import styles from "./ProjectCard.module.scss";
 
 type ProjectCardProps = {
@@ -21,16 +21,7 @@ export default function ProjectCard({ project, labels }: ProjectCardProps) {
     <article className={styles.projectCard} data-vibe={project.vibe}>
       <Link href={`/work/${project.slug}/`} className={styles.projectCardLink}>
         <span className={styles.projectCardPicture}>
-          <ProjectArt
-            kind={project.art}
-            image={project.coverImage}
-            shots={project.shots}
-            url={project.url}
-            isLive={isLive}
-            liveLabel={labels.live}
-            privateLabel={isSoon ? labels.soon : labels.privateBuild}
-            privatePreviewLabel={isSoon ? labels.soon : labels.privatePreview}
-          />
+          <ProjectPreview project={project} labels={labels} />
           <svg className={styles.projectCardOutline} aria-hidden="true">
             <rect className={styles.projectCardOutlinePath} pathLength={1} />
           </svg>
