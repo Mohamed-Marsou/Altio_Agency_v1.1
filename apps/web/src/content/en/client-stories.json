@@ -1,0 +1,108 @@
+{
+  "eyebrow": "Two starting points",
+  "title": "An old website, or nothing at all.",
+  "lead": "See how we rebuild a dated website, and how we take a business online from zero.",
+  "badge": "Example projects, not client work",
+  "tabsLabel": "Examples",
+  "tabs": [
+    {
+      "title": "A dated website",
+      "text": "An old WordPress look, rebuilt"
+    },
+    {
+      "title": "Starting from zero",
+      "text": "No logo, no website"
+    }
+  ],
+  "compare": {
+    "showLabel": "Show",
+    "before": "Before",
+    "compare": "Compare",
+    "after": "After",
+    "sizeLabel": "Screen size",
+    "computer": "Computer",
+    "phone": "Phone",
+    "dragLabel": "Drag to compare the old and new website",
+    "phoneNote": "The old page on a phone: too small to read",
+    "oldAlt": "Illustration of a dated real estate website",
+    "newAlt": "The rebuilt website, with a property search and featured homes"
+  },
+  "changesTitle": "What a rebuild includes",
+  "changes": [
+    {
+      "title": "A design of your own",
+      "text": "Your colours, type and photos instead of a stock theme."
+    },
+    {
+      "title": "Search up front",
+      "text": "Visitors filter by city, budget and rooms from the first screen."
+    },
+    {
+      "title": "Best offers shown first",
+      "text": "A featured listing with photo and price before any scrolling."
+    },
+    {
+      "title": "A path for owners",
+      "text": "Sellers can list with you, so the site brings in new stock too."
+    },
+    {
+      "title": "Made for phones",
+      "text": "The layout is rebuilt for small screens. Compare it in the phone view."
+    }
+  ],
+  "rebuildCta": {
+    "label": "Rebuild my website",
+    "message": "Hi Altio, my website needs a rebuild."
+  },
+  "zero": {
+    "steps": [
+      "Nothing",
+      "Name and logo",
+      "Colours and type",
+      "Website"
+    ],
+    "startTitle": "The starting point",
+    "empties": [
+      "No logo",
+      "No colours",
+      "No website"
+    ],
+    "startText": "Good coffee, a counter and a queue. Nothing to find online.",
+    "motto": [
+      "Order ahead.",
+      "Pick up in 8 minutes."
+    ],
+    "swatches": [
+      "Roast",
+      "Sun",
+      "Milk",
+      "Crema"
+    ],
+    "logoAlt": "The halfway logo",
+    "siteAlt": "The coffee shop website with online ordering",
+    "phoneAlt": "The same website on a phone"
+  },
+  "deliveredTitle": "Everything, from the first sketch",
+  "delivered": [
+    {
+      "title": "A starting point",
+      "text": "We sit with you and learn how the business works."
+    },
+    {
+      "title": "Name and logo",
+      "text": "A mark that works on a cup, a sign and a phone."
+    },
+    {
+      "title": "Colours, type and voice",
+      "text": "One look across the counter and the screen."
+    },
+    {
+      "title": "A website that takes orders",
+      "text": "Order from the phone, pay at pickup."
+    }
+  ],
+  "startCta": {
+    "label": "Start mine from zero",
+    "message": "Hi Altio, I am starting from zero and need a brand and a website."
+  }
+}

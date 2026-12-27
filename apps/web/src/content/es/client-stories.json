@@ -1,0 +1,108 @@
+{
+  "eyebrow": "Dos puntos de partida",
+  "title": "Una web antigua, o nada en absoluto.",
+  "lead": "Así rehacemos una web anticuada y así llevamos un negocio a internet desde cero.",
+  "badge": "Proyectos de ejemplo, no de clientes",
+  "tabsLabel": "Ejemplos",
+  "tabs": [
+    {
+      "title": "Una web anticuada",
+      "text": "Un WordPress antiguo, rehecho"
+    },
+    {
+      "title": "Empezar de cero",
+      "text": "Sin logo y sin web"
+    }
+  ],
+  "compare": {
+    "showLabel": "Ver",
+    "before": "Antes",
+    "compare": "Comparar",
+    "after": "Después",
+    "sizeLabel": "Tamaño de pantalla",
+    "computer": "Ordenador",
+    "phone": "Móvil",
+    "dragLabel": "Arrastra para comparar la web antigua y la nueva",
+    "phoneNote": "La página antigua en un móvil: no se puede leer",
+    "oldAlt": "Ilustración de una web inmobiliaria anticuada",
+    "newAlt": "La web rehecha, con buscador de viviendas y anuncios destacados"
+  },
+  "changesTitle": "Qué incluye una renovación",
+  "changes": [
+    {
+      "title": "Un diseño propio",
+      "text": "Tus colores, tipografía y fotos en lugar de una plantilla."
+    },
+    {
+      "title": "El buscador primero",
+      "text": "El visitante filtra por ciudad, presupuesto y habitaciones desde la primera pantalla."
+    },
+    {
+      "title": "Lo mejor a la vista",
+      "text": "Un anuncio destacado con foto y precio antes de desplazarse."
+    },
+    {
+      "title": "Un camino para propietarios",
+      "text": "Quien vende puede anunciar contigo desde la propia web."
+    },
+    {
+      "title": "Pensada para móviles",
+      "text": "El diseño se rehace para pantallas pequeñas. Compáralo en la vista móvil."
+    }
+  ],
+  "rebuildCta": {
+    "label": "Renovar mi web",
+    "message": "Hola Altio, mi web necesita una renovación."
+  },
+  "zero": {
+    "steps": [
+      "Nada",
+      "Nombre y logo",
+      "Colores y letra",
+      "Web"
+    ],
+    "startTitle": "El punto de partida",
+    "empties": [
+      "Sin logo",
+      "Sin colores",
+      "Sin web"
+    ],
+    "startText": "Buen café, una barra y una cola. Nada que encontrar en internet.",
+    "motto": [
+      "Pide antes.",
+      "Recoge en 8 minutos."
+    ],
+    "swatches": [
+      "Tueste",
+      "Sol",
+      "Leche",
+      "Crema"
+    ],
+    "logoAlt": "El logo de halfway",
+    "siteAlt": "La web de la cafetería con pedidos en línea",
+    "phoneAlt": "La misma web en un móvil"
+  },
+  "deliveredTitle": "Todo, desde el primer boceto",
+  "delivered": [
+    {
+      "title": "Un punto de partida",
+      "text": "Nos sentamos contigo y entendemos cómo funciona el negocio."
+    },
+    {
+      "title": "Nombre y logo",
+      "text": "Una marca que funciona en un vaso, un rótulo y un móvil."
+    },
+    {
+      "title": "Colores, letra y tono",
+      "text": "La misma identidad en la barra y en la pantalla."
+    },
+    {
+      "title": "Una web que recibe pedidos",
+      "text": "Se pide desde el móvil y se paga al recoger."
+    }
+  ],
+  "startCta": {
+    "label": "Empezar de cero",
+    "message": "Hola Altio, empiezo de cero y necesito una marca y una web."
+  }
+}

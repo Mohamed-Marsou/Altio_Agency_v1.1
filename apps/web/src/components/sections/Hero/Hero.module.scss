@@ -12,6 +12,7 @@
 // section starts just below the fold. (svh = the visible screen height, even
 // with a phone's browser bars showing.)
 .heroSection {
+  overflow-x: clip; // the floating picture must not widen the page on narrow laptops
   @include flex(row, flex-start, center);
   min-height: calc(100svh - var(--navbar-height));
   padding-block: space(8) space(12);

@@ -1,0 +1,111 @@
+{
+  "eyebrow": "Sites de démonstration",
+  "title": "Choisissez votre activité. Voyez-la sur chaque écran.",
+  "lead": "Six démos que nous avons conçues pour montrer ce que la vôtre pourrait faire. Ce sont des exemples, pas des travaux clients.",
+  "listLabel": "Type d’activité",
+  "screenLabel": "Écran",
+  "all": "Tous",
+  "computer": "Ordinateur",
+  "tablet": "Tablette",
+  "phone": "Téléphone",
+  "pause": "Mettre l’animation en pause",
+  "play": "Lancer l’animation",
+  "badge": "Site de démonstration",
+  "problemLabel": "Le problème résolu",
+  "wantCta": "Je veux un site comme ça",
+  "liveCta": "Ouvrir la démo en ligne",
+  "liveSoon": "Démo en ligne bientôt",
+  "hint": "La même page défile sur chaque écran. Faites glisser un écran pour la déplacer.",
+  "alt": "Démo {{name}} sur {{device}}",
+  "deviceNames": [
+    "ordinateur",
+    "tablette",
+    "téléphone"
+  ],
+  "items": [
+    {
+      "id": "halfway",
+      "name": "halfway",
+      "kind": "Cafés et restaurants",
+      "need": "La file au comptoir aux heures de pointe.",
+      "title": "Commandez à l’avance, sans file",
+      "text": "Un site de café de spécialité où l’on commande sur son téléphone et paie au retrait.",
+      "points": [
+        "Heures de retrait et commande à table",
+        "Carte avec filtres et allergènes",
+        "Anglais, français et arabe"
+      ],
+      "message": "Bonjour Altio, je voudrais un site comme la démo halfway."
+    },
+    {
+      "id": "theo",
+      "name": "Theo Hartley",
+      "kind": "Voyages et excursions",
+      "need": "Des places vendues par message, comptées à la main.",
+      "title": "Réservez votre place sur la route",
+      "text": "Des voyages en petit groupe avec départs réservables et une boutique de tirages photo.",
+      "points": [
+        "Départs avec places restantes",
+        "Une place bloquée pendant 48 heures",
+        "Boutique photo intégrée"
+      ],
+      "message": "Bonjour Altio, je voudrais un site comme la démo Theo Hartley."
+    },
+    {
+      "id": "school",
+      "name": "Ibn Battouta",
+      "kind": "Écoles",
+      "need": "Les parents comparent les écoles sur leur téléphone.",
+      "title": "Une école que les parents comprennent vite",
+      "text": "Programmes par âge, inscriptions et demandes de visite sur un site clair.",
+      "points": [
+        "Une page pour chaque niveau",
+        "Demandes d’inscription et de visite",
+        "Français, anglais et espagnol"
+      ],
+      "message": "Bonjour Altio, je voudrais un site comme la démo de l’école Ibn Battouta."
+    },
+    {
+      "id": "riva",
+      "name": "Riva",
+      "kind": "Immobilier",
+      "need": "Des annonces noyées dans les réseaux sociaux.",
+      "title": "Trouvez un logement en trois gestes",
+      "text": "Vente, location et courts séjours avec une recherche que l’on utilise vraiment.",
+      "points": [
+        "Recherche par ville, budget et pièces",
+        "Biens mis en avant",
+        "Anglais, français et arabe"
+      ],
+      "message": "Bonjour Altio, je voudrais un site comme la démo immobilière Riva."
+    },
+    {
+      "id": "dentist",
+      "name": "Dr. Idrissi",
+      "kind": "Cliniques et médecins",
+      "need": "Le téléphone sonne pendant les soins.",
+      "title": "Prendre rendez-vous sereinement",
+      "text": "Les soins, l’équipe et la première visite expliqués, avec la réservation à portée de main.",
+      "points": [
+        "Demandes de rendez-vous en ligne",
+        "Appel et WhatsApp toujours accessibles",
+        "Anglais, français et arabe"
+      ],
+      "message": "Bonjour Altio, je voudrais un site comme la démo du dentiste."
+    },
+    {
+      "id": "wildbloom",
+      "name": "Wildbloom",
+      "kind": "Boutiques et fleuristes",
+      "need": "Des commandes perdues entre les messages.",
+      "title": "Offrez des fleurs sans appeler",
+      "text": "Une boutique de fleurs avec catalogue, occasions et livraison à Tanger.",
+      "points": [
+        "Choisir selon l’occasion",
+        "Livraison le jour même possible",
+        "Paiement à la livraison"
+      ],
+      "message": "Bonjour Altio, je voudrais un site comme la démo du fleuriste Wildbloom."
+    }
+  ]
+}

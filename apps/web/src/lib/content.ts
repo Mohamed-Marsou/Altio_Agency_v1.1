@@ -100,6 +100,8 @@ export type HeroContent = D["hero"];
 export type SiteContent = SharedSite;
 export type ProofContent = D["proof"];
 export type ProblemContent = D["problem"];
+export type ClientStoriesContent = D["clientStories"];
+export type DemosContent = D["demos"];
 export type AudiencesContent = D["audiences"];
 export type AudienceOption = AudiencesContent["options"][number];
 export type ServicesContent = D["services"];
@@ -196,6 +198,12 @@ export function getHero(locale?: Locale): HeroContent {
 }
 export function getProof(locale?: Locale): ProofContent {
   return read("proof", locale);
+}
+export function getClientStories(locale?: Locale): ClientStoriesContent {
+  return read("clientStories", locale);
+}
+export function getDemos(locale?: Locale): DemosContent {
+  return read("demos", locale);
 }
 export function getAudiences(locale?: Locale): AudiencesContent {
   return read("audiences", locale);

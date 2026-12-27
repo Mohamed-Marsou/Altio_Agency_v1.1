@@ -4,7 +4,9 @@
 import enAbout from "./en/about.json";
 import enAudiences from "./en/audiences.json";
 import enBlogPage from "./en/blog-page.json";
+import enClientStories from "./en/client-stories.json";
 import enContact from "./en/contact.json";
+import enDemos from "./en/demos.json";
 import enCta from "./en/cta.json";
 import enFaq from "./en/faq.json";
 import enFooter from "./en/footer.json";
@@ -29,7 +31,9 @@ import enSeo from "./en/seo.json";
 import frAbout from "./fr/about.json";
 import frAudiences from "./fr/audiences.json";
 import frBlogPage from "./fr/blog-page.json";
+import frClientStories from "./fr/client-stories.json";
 import frContact from "./fr/contact.json";
+import frDemos from "./fr/demos.json";
 import frCta from "./fr/cta.json";
 import frFaq from "./fr/faq.json";
 import frFooter from "./fr/footer.json";
@@ -54,7 +58,9 @@ import frSeo from "./fr/seo.json";
 import arAbout from "./ar/about.json";
 import arAudiences from "./ar/audiences.json";
 import arBlogPage from "./ar/blog-page.json";
+import arClientStories from "./ar/client-stories.json";
 import arContact from "./ar/contact.json";
+import arDemos from "./ar/demos.json";
 import arCta from "./ar/cta.json";
 import arFaq from "./ar/faq.json";
 import arFooter from "./ar/footer.json";
@@ -80,7 +86,9 @@ import arSeo from "./ar/seo.json";
 import esAbout from "./es/about.json";
 import esAudiences from "./es/audiences.json";
 import esBlogPage from "./es/blog-page.json";
+import esClientStories from "./es/client-stories.json";
 import esContact from "./es/contact.json";
+import esDemos from "./es/demos.json";
 import esCta from "./es/cta.json";
 import esFaq from "./es/faq.json";
 import esFooter from "./es/footer.json";
@@ -107,7 +115,9 @@ const en = {
   about: enAbout,
   audiences: enAudiences,
   blogPage: enBlogPage,
+  clientStories: enClientStories,
   contact: enContact,
+  demos: enDemos,
   cta: enCta,
   faq: enFaq,
   footer: enFooter,
@@ -134,7 +144,9 @@ const fr = {
   about: frAbout,
   audiences: frAudiences,
   blogPage: frBlogPage,
+  clientStories: frClientStories,
   contact: frContact,
+  demos: frDemos,
   cta: frCta,
   faq: frFaq,
   footer: frFooter,
@@ -161,7 +173,9 @@ const ar = {
   about: arAbout,
   audiences: arAudiences,
   blogPage: arBlogPage,
+  clientStories: arClientStories,
   contact: arContact,
+  demos: arDemos,
   cta: arCta,
   faq: arFaq,
   footer: arFooter,
@@ -188,7 +202,9 @@ const es = {
   about: esAbout,
   audiences: esAudiences,
   blogPage: esBlogPage,
+  clientStories: esClientStories,
   contact: esContact,
+  demos: esDemos,
   cta: esCta,
   faq: esFaq,
   footer: esFooter,
