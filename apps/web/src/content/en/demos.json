@@ -1,0 +1,111 @@
+{
+  "eyebrow": "Demo sites",
+  "title": "Pick your kind of business. See it on every screen.",
+  "lead": "Six demos we designed and built to show what yours could do. They are examples, not client work.",
+  "listLabel": "Kind of business",
+  "screenLabel": "Screen",
+  "all": "All",
+  "computer": "Computer",
+  "tablet": "Tablet",
+  "phone": "Phone",
+  "pause": "Pause the animation",
+  "play": "Play the animation",
+  "badge": "Demo site",
+  "problemLabel": "The problem it solves",
+  "wantCta": "I want one like this",
+  "liveCta": "Open the live demo",
+  "liveSoon": "Live demo coming soon",
+  "hint": "The same page scrolls on every screen. Drag a screen to move it yourself.",
+  "alt": "{{name}} demo on a {{device}}",
+  "deviceNames": [
+    "computer",
+    "tablet",
+    "phone"
+  ],
+  "items": [
+    {
+      "id": "halfway",
+      "name": "halfway",
+      "kind": "Cafés and restaurants",
+      "need": "A queue at the counter at rush hour.",
+      "title": "Order ahead, skip the line",
+      "text": "A specialty coffee site where guests order from their phone and pay at pickup.",
+      "points": [
+        "Pickup times and table ordering",
+        "Menu with filters and allergens",
+        "English, French and Arabic"
+      ],
+      "message": "Hi Altio, I would like a website like the halfway demo."
+    },
+    {
+      "id": "theo",
+      "name": "Theo Hartley",
+      "kind": "Tours and travel",
+      "need": "Seats sold by message, counted by hand.",
+      "title": "Book a seat on the road",
+      "text": "Small-group journeys with departures you can book and a shop for photo prints.",
+      "points": [
+        "Departures with seats left",
+        "A seat can be held for 48 hours",
+        "Photo shop built in"
+      ],
+      "message": "Hi Altio, I would like a website like the Theo Hartley demo."
+    },
+    {
+      "id": "school",
+      "name": "Ibn Battouta",
+      "kind": "Schools",
+      "need": "Parents compare schools on their phones.",
+      "title": "A school parents understand fast",
+      "text": "Programmes by age, admissions and visit requests in one calm site.",
+      "points": [
+        "A page for every level",
+        "Admission and visit requests",
+        "French, English and Spanish"
+      ],
+      "message": "Hi Altio, I would like a website like the Ibn Battouta school demo."
+    },
+    {
+      "id": "riva",
+      "name": "Riva",
+      "kind": "Real estate",
+      "need": "Listings buried in social media posts.",
+      "title": "Find a home in three taps",
+      "text": "Sales, rentals and short stays with a search that visitors actually use.",
+      "points": [
+        "Search by city, budget and rooms",
+        "Featured homes up front",
+        "English, French and Arabic"
+      ],
+      "message": "Hi Altio, I would like a website like the Riva real estate demo."
+    },
+    {
+      "id": "dentist",
+      "name": "Dr. Idrissi",
+      "kind": "Clinics and doctors",
+      "need": "The phone rings while the dentist is busy.",
+      "title": "A calm way to book a visit",
+      "text": "Care, team and first visit explained, with booking a tap away.",
+      "points": [
+        "Visit requests online",
+        "Call and WhatsApp always in reach",
+        "English, French and Arabic"
+      ],
+      "message": "Hi Altio, I would like a website like the dentist demo."
+    },
+    {
+      "id": "wildbloom",
+      "name": "Wildbloom",
+      "kind": "Shops and florists",
+      "need": "Orders lost between messages.",
+      "title": "Send flowers without calling",
+      "text": "A flower shop with a catalogue, occasions and delivery in Tangier.",
+      "points": [
+        "Shop by occasion",
+        "Same-day delivery options",
+        "Pay on delivery"
+      ],
+      "message": "Hi Altio, I would like a website like the Wildbloom flower shop demo."
+    }
+  ]
+}

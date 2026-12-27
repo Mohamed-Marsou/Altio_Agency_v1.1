@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar/Navbar";
 import Hero from "@/components/sections/Hero/Hero";
-import ProofStrip from "@/components/sections/ProofStrip/ProofStrip";
+import ClientStories from "@/components/sections/ClientStories/ClientStories";
+import DemoShowcase from "@/components/sections/DemoShowcase/DemoShowcase";
 import Problem from "@/components/sections/Problem/Problem";
 import Audiences from "@/components/sections/Audiences/Audiences";
 import Services from "@/components/sections/Services/Services";
@@ -39,7 +40,10 @@ export default async function Home({ params }: LocaleParams) {
             below is wrapped in <Reveal>: it slides up when scrolled into view. */}
         <Hero />
         <Reveal>
-          <ProofStrip />
+          <ClientStories />
+        </Reveal>
+        <Reveal>
+          <DemoShowcase />
         </Reveal>
         <Reveal>
           <Problem />

@@ -1,6 +1,11 @@
 {
   "_comment": "Review state of every content file. 'draft' = not yet read by a native speaker. Set a file to 'reviewed' only after a person has read it. The release check (npm run check:release) can refuse to ship while drafts remain.",
-  "reviewedBy": { "en": "", "fr": "", "ar": "", "es": "" },
+  "reviewedBy": {
+    "en": "",
+    "fr": "",
+    "ar": "",
+    "es": ""
+  },
   "files": {
     "en": {
       "about": "draft",
@@ -27,7 +32,9 @@
       "services-page": "draft",
       "why": "draft",
       "work": "draft",
-      "work-page": "draft"
+      "work-page": "draft",
+      "client-stories": "draft",
+      "demos": "draft"
     },
     "fr": {
       "about": "draft",
@@ -54,7 +61,9 @@
       "services-page": "draft",
       "why": "draft",
       "work": "draft",
-      "work-page": "draft"
+      "work-page": "draft",
+      "client-stories": "draft",
+      "demos": "draft"
     },
     "ar": {
       "about": "draft",
@@ -81,7 +90,9 @@
       "services-page": "draft",
       "why": "draft",
       "work": "draft",
-      "work-page": "draft"
+      "work-page": "draft",
+      "client-stories": "draft",
+      "demos": "draft"
     },
     "es": {
       "about": "draft",
@@ -108,7 +119,9 @@
       "services-page": "draft",
       "why": "draft",
       "work": "draft",
-      "work-page": "draft"
+      "work-page": "draft",
+      "client-stories": "draft",
+      "demos": "draft"
     }
   }
 }

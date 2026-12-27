@@ -1,0 +1,111 @@
+{
+  "eyebrow": "Webs de demostración",
+  "title": "Elige tu tipo de negocio. Míralo en todas las pantallas.",
+  "lead": "Seis demos que diseñamos y construimos para mostrar lo que podría hacer la tuya. Son ejemplos, no trabajos de clientes.",
+  "listLabel": "Tipo de negocio",
+  "screenLabel": "Pantalla",
+  "all": "Todas",
+  "computer": "Ordenador",
+  "tablet": "Tableta",
+  "phone": "Móvil",
+  "pause": "Pausar la animación",
+  "play": "Reproducir la animación",
+  "badge": "Web de demostración",
+  "problemLabel": "El problema que resuelve",
+  "wantCta": "Quiero una como esta",
+  "liveCta": "Abrir la demo en vivo",
+  "liveSoon": "Demo en vivo próximamente",
+  "hint": "La misma página se desplaza en todas las pantallas. Arrastra una para moverla.",
+  "alt": "Demo de {{name}} en {{device}}",
+  "deviceNames": [
+    "ordenador",
+    "tableta",
+    "móvil"
+  ],
+  "items": [
+    {
+      "id": "halfway",
+      "name": "halfway",
+      "kind": "Cafeterías y restaurantes",
+      "need": "Cola en la barra en hora punta.",
+      "title": "Pide antes y evita la cola",
+      "text": "Una web de café de especialidad donde se pide desde el móvil y se paga al recoger.",
+      "points": [
+        "Horas de recogida y pedidos en mesa",
+        "Carta con filtros y alérgenos",
+        "Inglés, francés y árabe"
+      ],
+      "message": "Hola Altio, quiero una web como la demo de halfway."
+    },
+    {
+      "id": "theo",
+      "name": "Theo Hartley",
+      "kind": "Viajes y rutas",
+      "need": "Plazas vendidas por mensaje y contadas a mano.",
+      "title": "Reserva tu plaza en la ruta",
+      "text": "Viajes en grupos pequeños con salidas reservables y una tienda de fotos impresas.",
+      "points": [
+        "Salidas con plazas libres",
+        "Una plaza se guarda 48 horas",
+        "Tienda de fotos incluida"
+      ],
+      "message": "Hola Altio, quiero una web como la demo de Theo Hartley."
+    },
+    {
+      "id": "school",
+      "name": "Ibn Battouta",
+      "kind": "Colegios",
+      "need": "Las familias comparan colegios desde el móvil.",
+      "title": "Un colegio que se entiende rápido",
+      "text": "Programas por edad, admisiones y solicitudes de visita en una web clara.",
+      "points": [
+        "Una página para cada nivel",
+        "Solicitudes de admisión y visita",
+        "Francés, inglés y español"
+      ],
+      "message": "Hola Altio, quiero una web como la demo del colegio Ibn Battouta."
+    },
+    {
+      "id": "riva",
+      "name": "Riva",
+      "kind": "Inmobiliaria",
+      "need": "Anuncios perdidos entre publicaciones en redes.",
+      "title": "Encuentra casa en tres toques",
+      "text": "Venta, alquiler y estancias cortas con un buscador que de verdad se usa.",
+      "points": [
+        "Búsqueda por ciudad, precio y habitaciones",
+        "Viviendas destacadas",
+        "Inglés, francés y árabe"
+      ],
+      "message": "Hola Altio, quiero una web como la demo inmobiliaria Riva."
+    },
+    {
+      "id": "dentist",
+      "name": "Dr. Idrissi",
+      "kind": "Clínicas y médicos",
+      "need": "El teléfono suena mientras el dentista atiende.",
+      "title": "Pedir cita con calma",
+      "text": "Tratamientos, equipo y primera visita explicados, con la cita a un toque.",
+      "points": [
+        "Solicitud de cita en línea",
+        "Llamada y WhatsApp siempre a mano",
+        "Inglés, francés y árabe"
+      ],
+      "message": "Hola Altio, quiero una web como la demo del dentista."
+    },
+    {
+      "id": "wildbloom",
+      "name": "Wildbloom",
+      "kind": "Tiendas y floristerías",
+      "need": "Pedidos que se pierden entre mensajes.",
+      "title": "Envía flores sin llamar",
+      "text": "Una floristería con catálogo, ocasiones y entrega en Tánger.",
+      "points": [
+        "Comprar según la ocasión",
+        "Entrega en el mismo día",
+        "Pago a la entrega"
+      ],
+      "message": "Hola Altio, quiero una web como la demo de la floristería Wildbloom."
+    }
+  ]
+}

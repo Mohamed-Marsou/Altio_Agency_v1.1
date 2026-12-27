@@ -1,0 +1,108 @@
+{
+  "eyebrow": "Deux points de départ",
+  "title": "Un vieux site, ou rien du tout.",
+  "lead": "Voici comment nous refaisons un site dépassé, et comment nous mettons une activité en ligne à partir de zéro.",
+  "badge": "Projets d’exemple, pas des clients",
+  "tabsLabel": "Exemples",
+  "tabs": [
+    {
+      "title": "Un site dépassé",
+      "text": "Un ancien WordPress, refait"
+    },
+    {
+      "title": "Partir de zéro",
+      "text": "Ni logo, ni site web"
+    }
+  ],
+  "compare": {
+    "showLabel": "Afficher",
+    "before": "Avant",
+    "compare": "Comparer",
+    "after": "Après",
+    "sizeLabel": "Taille d’écran",
+    "computer": "Ordinateur",
+    "phone": "Téléphone",
+    "dragLabel": "Faites glisser pour comparer l’ancien et le nouveau site",
+    "phoneNote": "L’ancienne page sur téléphone : illisible",
+    "oldAlt": "Illustration d’un site immobilier dépassé",
+    "newAlt": "Le site refait, avec recherche de biens et annonces mises en avant"
+  },
+  "changesTitle": "Ce que comprend une refonte",
+  "changes": [
+    {
+      "title": "Un design à vous",
+      "text": "Vos couleurs, votre typographie et vos photos à la place d’un thème standard."
+    },
+    {
+      "title": "La recherche en premier",
+      "text": "Les visiteurs filtrent par ville, budget et pièces dès le premier écran."
+    },
+    {
+      "title": "Les meilleures offres d’abord",
+      "text": "Une annonce mise en avant avec photo et prix, sans défiler."
+    },
+    {
+      "title": "Une place pour les propriétaires",
+      "text": "Les vendeurs vous confient leur bien directement depuis le site."
+    },
+    {
+      "title": "Pensé pour le téléphone",
+      "text": "La mise en page est refaite pour les petits écrans. Comparez en vue téléphone."
+    }
+  ],
+  "rebuildCta": {
+    "label": "Refaire mon site",
+    "message": "Bonjour Altio, mon site a besoin d’une refonte."
+  },
+  "zero": {
+    "steps": [
+      "Rien",
+      "Nom et logo",
+      "Couleurs et typo",
+      "Site web"
+    ],
+    "startTitle": "Le point de départ",
+    "empties": [
+      "Pas de logo",
+      "Pas de couleurs",
+      "Pas de site"
+    ],
+    "startText": "Un bon café, un comptoir et une file. Rien à trouver en ligne.",
+    "motto": [
+      "Commandez à l’avance.",
+      "Prêt en 8 minutes."
+    ],
+    "swatches": [
+      "Torréfaction",
+      "Soleil",
+      "Lait",
+      "Crema"
+    ],
+    "logoAlt": "Le logo halfway",
+    "siteAlt": "Le site du café avec commande en ligne",
+    "phoneAlt": "Le même site sur un téléphone"
+  },
+  "deliveredTitle": "Tout, dès la première esquisse",
+  "delivered": [
+    {
+      "title": "Un point de départ",
+      "text": "Nous nous asseyons avec vous pour comprendre votre activité."
+    },
+    {
+      "title": "Nom et logo",
+      "text": "Une signature lisible sur un gobelet, une enseigne et un téléphone."
+    },
+    {
+      "title": "Couleurs, typo et ton",
+      "text": "Une même identité au comptoir et à l’écran."
+    },
+    {
+      "title": "Un site qui prend les commandes",
+      "text": "On commande sur son téléphone et on paie au retrait."
+    }
+  ],
+  "startCta": {
+    "label": "Démarrer de zéro",
+    "message": "Bonjour Altio, je pars de zéro et j’ai besoin d’une identité et d’un site."
+  }
+}
