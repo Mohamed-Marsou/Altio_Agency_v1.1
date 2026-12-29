@@ -338,8 +338,8 @@ Source of truth: `apps/web/src/content/shared/site.json`. The release build refu
 | brand | Altio | |
 | legalName | Altio | |
 | domain | altioagency.com | |
-| whatsappNumber | 212600000000 | |
-| phoneDisplay | +212 6 00 00 00 00 | |
+| whatsappNumber | 212645440946 | |
+| phoneDisplay | +212 6 45 44 09 46 | |
 | email | altioagency@gmail.com | |
 | verified | false | |
 | city | Tangier | |
