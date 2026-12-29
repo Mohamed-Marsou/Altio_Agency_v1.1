@@ -14,7 +14,7 @@ describe("placeholder detection", () => {
 
   it("accepts real-looking values and format hints", () => {
     expect(findPlaceholders("+212 6XX XX XX XX")).toEqual([]);
-    expect(findPlaceholders("contact@altio.ma")).toEqual([]);
+    expect(findPlaceholders("contact@altioagency.com")).toEqual([]);
     expect(findPlaceholders("+212 661 23 45 67")).toEqual([]);
   });
 

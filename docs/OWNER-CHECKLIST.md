@@ -13,8 +13,8 @@ Send these in one message. Each one is changed in a single place and then appear
 |---|---|---|---|
 | 1 | **WhatsApp number** (international form, digits) | every WhatsApp button, the forms, footer, contact page, Google data | `212661234567` |
 | 2 | **Phone as you want it written** | footer, contact, privacy and terms | `+212 6 61 23 45 67` |
-| 3 | **Business email** | footer, contact, privacy and terms, email fallback of the forms | `hello@yourdomain.ma` |
-| 4 | **Domain name** and whether it is `yourdomain.ma` or `www.yourdomain.ma` | links, sitemap, social cards, 404 page | `altio.ma` |
+| 3 | **Business email** | footer, contact, privacy and terms, email fallback of the forms | `altioagency@gmail.com` (done for now, a professional address comes later) |
+| 4 | **Domain name** and whether it is `yourdomain.ma` or `www.yourdomain.ma` | links, sitemap, social cards, 404 page | `altioagency.com` (done, live address is `https://www.altioagency.com`) |
 | 5 | **City and public address** (or only the city) and the **GPS point** if you want a map pin | Google data, contact page | Tangier |
 | 6 | **Opening hours** (the site says Monday to Friday 09:00 to 18:00 and Saturday 10:00 to 14:00) | contact, about, Google data | confirm or correct |
 | 7 | **Social links** to show (or "none") | footer | Instagram, LinkedIn |

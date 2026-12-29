@@ -149,7 +149,7 @@ The Overview already built shows leads, tasks and payments with sample data. Tho
 | Passwords | Hashed with **argon2id**. Minimum 12 characters, checked against common passwords. Never logged, never returned by the API. |
 | Sessions | Short **access token** (15 min) kept in memory. **Refresh token** (7 days) in an **httpOnly, Secure, SameSite cookie**, rotated at every use. |
 | Token theft | Refresh tokens are grouped in families (`RefreshToken`). If an old token is used again, the **whole family is revoked** and the admin must log in again. |
-| Same-site cookie rule | The API must live on a **subdomain of our own domain** (e.g. `api.altio.ma`), not on the free host's default address. Otherwise browsers block the login cookie. Free hosts that allow custom domains are required. |
+| Same-site cookie rule | The API must live on a **subdomain of our own domain** (e.g. `api.altioagency.com`), not on the free host's default address. Otherwise browsers block the login cookie. Free hosts that allow custom domains are required. |
 | Brute force | Rate limit on login (5 attempts per 15 min per IP and per email), then a temporary lock. Same generic message whether the email exists or not. |
 | 2FA (extra) | Optional **TOTP** (Google Authenticator or similar) with 10 recovery codes. Recommended to be mandatory for the owner. |
 | Password reset | One-time link by email, 30 min, then all sessions are revoked. Email through Hostinger's mailbox SMTP if the plan includes one, otherwise a free transactional email tier (confirm limits). |

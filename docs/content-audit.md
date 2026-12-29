@@ -337,10 +337,10 @@ Source of truth: `apps/web/src/content/shared/site.json`. The release build refu
 |---|---|---|
 | brand | Altio | |
 | legalName | Altio | |
-| domain | altio.ma | |
+| domain | altioagency.com | |
 | whatsappNumber | 212600000000 | |
 | phoneDisplay | +212 6 00 00 00 00 | |
-| email | hello@yourdomain.ma | |
+| email | altioagency@gmail.com | |
 | verified | false | |
 | city | Tangier | |
 | country | MA | |

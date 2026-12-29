@@ -15,7 +15,7 @@ import { getSeo } from "./content";
 import { LOCALES, OG_LOCALES, type Locale } from "./i18n";
 
 /** Public address of the site, no trailing slash. Override with NEXT_PUBLIC_SITE_URL. */
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? `https://${sharedSite.domain}`).replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? sharedSite.url).replace(/\/$/, "");
 
 export type SeoPageKey =
   | "home"

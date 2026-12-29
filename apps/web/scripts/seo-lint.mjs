@@ -39,7 +39,7 @@ const attr = (tag, name) => {
 const tags = (html, re) => html.match(re) ?? [];
 const siteUrl = () => {
   const site = JSON.parse(readFileSync(path.join(root, "src/content/shared/site.json"), "utf8"));
-  return (process.env.NEXT_PUBLIC_SITE_URL ?? `https://${site.domain}`).replace(/\/$/, "");
+  return (process.env.NEXT_PUBLIC_SITE_URL ?? site.url).replace(/\/$/, "");
 };
 
 /** Does an internal address point to a file in out/ ? */
