@@ -37,7 +37,7 @@ export default async function BlogPage({ params }: LocaleParams) {
               <BlogBrowser
                 posts={posts}
                 content={content}
-                helpHref={getWhatsAppUrl(content.help.message)}
+                helpHref={getWhatsAppUrl(content.help.message, "blog-help")}
               />
             </div>
           </section>

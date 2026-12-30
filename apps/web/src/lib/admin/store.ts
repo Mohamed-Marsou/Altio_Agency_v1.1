@@ -271,16 +271,6 @@ export function createStore({ contentDir, publicDir, onChange }: StoreOptions) {
   };
 
   // ---- projects API --------------------------------------------------------
-  /** Pages that link to a project (the home page "Selected work" cards). */
-  function projectLinks(slug: string): string[] {
-    const found: string[] = [];
-    for (const locale of LOCALES) {
-      const work = readJson<{ items?: { href?: string }[] }>(file(locale, "work"), {});
-      if (work.items?.some((item) => item.href === `/work/${slug}/`)) found.push(`home page (${locale})`);
-    }
-    return found;
-  }
-
   const projects = {
     list(): ProjectRecord[] {
       return readProjects("en")
@@ -321,8 +311,6 @@ export function createStore({ contentDir, publicDir, onChange }: StoreOptions) {
     remove(slug: string) {
       if (!projectRecordFor(slug)) throw new StoreError(404, "NOT_FOUND", "Project not found.");
       if (projects.list().length <= 1) throw new StoreError(409, "LAST_ITEM", "The site needs at least one project.");
-      const links = projectLinks(slug);
-      if (links.length) throw new StoreError(409, "IN_USE", `This project is linked from the ${links[0]} (Selected work). Remove that card first.`);
       const lists = Object.fromEntries(LOCALES.map((l) => [l, readProjects(l).filter((p) => p.slug !== slug)])) as Record<LocaleKey, Json[]>;
       saveList("projects", lists);
     },

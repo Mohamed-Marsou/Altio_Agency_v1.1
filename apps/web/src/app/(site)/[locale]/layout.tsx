@@ -4,6 +4,7 @@ import Footer from "@/components/layout/Footer/Footer";
 import ErrorReporter from "@/components/system/ErrorReporter";
 import SiteLoader from "@/components/ui/SiteLoader/SiteLoader";
 import CustomCursor from "@/components/ui/CustomCursor/CustomCursor";
+import ContactSource from "@/components/system/ContactSource";
 import { dirOf, isLocale, LOCALES, type Locale } from "@/lib/i18n";
 import { setRequestLocale } from "@/lib/locale-server";
 import { organizationJsonLd, siteUrl, webSiteJsonLd } from "@/lib/seo";
@@ -68,6 +69,7 @@ export default async function LocaleLayout({
         <Footer />
         {/* The brand cursor + click ripple (only runs on devices with a mouse) */}
         <CustomCursor />
+        <ContactSource />
       </body>
     </html>
   );

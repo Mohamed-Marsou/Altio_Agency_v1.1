@@ -164,7 +164,7 @@ export default async function PostPage({ params }: PostPageProps) {
               <p>{text.endCta.text}</p>
             </div>
             <MorphButton
-              href={getWhatsAppUrl(text.endCta.message)}
+              href={getWhatsAppUrl(text.endCta.message, "article-end")}
               label={text.endCta.cta}
               hoverLabel="Send us a message"
               variant="light"

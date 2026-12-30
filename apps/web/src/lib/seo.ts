@@ -12,6 +12,7 @@
 import type { Metadata } from "next";
 import sharedSite from "@/content/shared/site.json";
 import { getSeo } from "./content";
+import { primaryEmail, primaryPhone } from "./contacts";
 import { LOCALES, OG_LOCALES, type Locale } from "./i18n";
 
 /** Public address of the site, no trailing slash. Override with NEXT_PUBLIC_SITE_URL. */
@@ -95,7 +96,7 @@ export function pageMetadata(locale: Locale, path: string, key: SeoPageKey): Met
 
 // ---- Structured data (JSON-LD) ---------------------------------------------
 const logoUrl = () => absoluteUrl("/altio-logo.webp");
-const phoneE164 = () => `+${sharedSite.whatsappNumber}`;
+const phoneE164 = () => `+${primaryPhone.number}`;
 
 export function organizationJsonLd(locale: Locale) {
   return {
@@ -105,7 +106,7 @@ export function organizationJsonLd(locale: Locale) {
     name: sharedSite.legalName,
     url: siteUrl,
     logo: logoUrl(),
-    email: sharedSite.email,
+    email: primaryEmail.address,
     telephone: phoneE164(),
     areaServed: "MA",
     inLanguage: locale,
@@ -134,7 +135,7 @@ export function localBusinessJsonLd(locale: Locale) {
     url: absoluteUrl(pagePath(locale, "/")),
     image: logoUrl(),
     telephone: phoneE164(),
-    email: sharedSite.email,
+    email: primaryEmail.address,
     address: {
       "@type": "PostalAddress",
       addressLocality: sharedSite.city,

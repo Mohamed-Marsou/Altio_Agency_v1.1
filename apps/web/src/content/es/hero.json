@@ -1,28 +1,144 @@
 {
   "badge": "Diseño gratuito en 48 horas",
-  "title": "Una web que trabaja tanto como tú.",
-  "headlines": [
-    "Una web que trabaja tanto como tú.",
-    "Consigue ya tu diseño gratuito.",
-    "Paga solo si te encanta.",
-    "Convierte visitantes en clientes.",
-    "Deja de parecerte a todos.",
-    "Tu negocio, en internet e inolvidable."
-  ],
-  "lead": "Webs a medida para clientes en Marruecos y en todo el mundo. Diseñamos tu página de inicio gratis en 48 horas y solo pagas si te encanta.",
-  "primaryCta": {
-    "label": "Consigue tu diseño gratuito",
-    "hoverLabel": "Escríbenos un mensaje",
-    "message": "Hola Altio, me gustaría un diseño gratuito para mi negocio."
-  },
-  "secondaryCta": {
-    "label": "Chatea por WhatsApp",
-    "message": "Hola Altio, tengo una pregunta sobre vuestros servicios."
-  },
+  "title": "El diseño de tu web está listo en 48 horas.",
   "microcopy": "Con base en Tánger · Respondemos por WhatsApp, 24/7",
+  "microcopyMark": "24/7",
+  "dotsLabel": "Elige qué ver",
+  "slides": [
+    {
+      "id": "design",
+      "name": "48 horas",
+      "title": "El diseño de tu web está listo en 48 horas.",
+      "lead": "Cuéntanos tu negocio por WhatsApp. Diseñamos tu página de inicio gratis y solo pagas si te encanta.",
+      "cta": "Consigue tu diseño gratuito",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, me gustaría un diseño gratuito para mi negocio."
+    },
+    {
+      "id": "managed",
+      "name": "Web gestionada",
+      "title": "Nosotros llevamos tu web. Tú llevas tu negocio.",
+      "lead": "Alojamiento, actualizaciones y arreglos a nuestro cargo, con mejoras periódicas y sin trabajo técnico para ti.",
+      "cta": "Que lleven mi web",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, me gustaría que os encarguéis de mi web."
+    },
+    {
+      "id": "dashboard",
+      "name": "Paneles",
+      "title": "Todo tu negocio en un solo panel.",
+      "lead": "Creamos sistemas a medida para tus clientes, reservas, pedidos e informes, en torno a tu forma de trabajar.",
+      "cta": "Planear mi panel",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, me gustaría un panel a medida para mi negocio."
+    },
+    {
+      "id": "seo",
+      "name": "Que te encuentren",
+      "title": "Que te vean cuando tus clientes te busquen.",
+      "lead": "Preparamos tu web para Google y Maps, para que más gente cercana te encuentre, te llame y entre.",
+      "cta": "Que me encuentren en Google",
+      "hoverLabel": "Escríbenos un mensaje",
+      "message": "Hola Altio, quiero que mi negocio aparezca en Google y Maps."
+    }
+  ],
   "visual": {
     "url": "tunegocio.ma",
-    "chipReady": "Tu diseño está listo",
-    "chipTime": "48h"
+    "chipReady": "Tu diseño está listo"
+  },
+  "managed": {
+    "url": "tunegocio.ma · cuidado",
+    "heading": "Este mes",
+    "online": "Web en línea",
+    "tasks": [
+      {
+        "title": "Alojamiento",
+        "text": "Funcionando, sin nada que hacer",
+        "state": "Resuelto"
+      },
+      {
+        "title": "Actualizaciones",
+        "text": "Instaladas y revisadas",
+        "state": "Hecho"
+      },
+      {
+        "title": "Tu arreglo",
+        "text": "Formulario en el móvil",
+        "state": "Hecho"
+      },
+      {
+        "title": "Mejora",
+        "text": "Carta más rápida",
+        "state": "Publicada"
+      }
+    ],
+    "reportTitle": "Informe mensual",
+    "reportText": "En palabras claras, en tu correo",
+    "open": "Abrir",
+    "chip": "Tu cambio ya está publicado"
+  },
+  "dashboard": {
+    "url": "tunegocio.ma/admin",
+    "nav": [
+      "Hoy",
+      "Reservas",
+      "Clientes",
+      "Pedidos",
+      "Informes"
+    ],
+    "tiles": [
+      {
+        "label": "Reservas hoy",
+        "value": "14"
+      },
+      {
+        "label": "Clientes nuevos",
+        "value": "6"
+      },
+      {
+        "label": "Por llamar",
+        "value": "3"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Sara B.",
+        "what": "Reserva, 14:30",
+        "state": "Confirmada"
+      },
+      {
+        "name": "Yassine M.",
+        "what": "Pedido, 2 artículos",
+        "state": "Preparando"
+      },
+      {
+        "name": "Nadia K.",
+        "what": "Primera visita",
+        "state": "Llamar"
+      }
+    ],
+    "chip": "Nueva reserva, 14:30"
+  },
+  "search": {
+    "url": "google.com",
+    "query": "cafetería cerca de mí",
+    "tabAll": "Todo",
+    "tabMaps": "Maps",
+    "tabImages": "Imágenes",
+    "you": "Tu negocio",
+    "open": "Abierto",
+    "call": "Llamar",
+    "directions": "Cómo llegar",
+    "website": "Web",
+    "chip": "Un cliente pidió cómo llegar",
+    "chipText": "a tu negocio, ahora mismo",
+    "sea": "Estrecho de Gibraltar",
+    "bay": "Bahía de Tánger",
+    "cape": "Cabo Espartel",
+    "park": "Bosque Rmilat",
+    "city": "Tánger", "spainCity": "Tarifa",
+    "west": "Mediouna",
+    "east": "Malabata",
+    "walk": "a 8 min"
   }
 }

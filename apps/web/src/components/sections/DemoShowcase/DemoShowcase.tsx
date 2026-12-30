@@ -7,7 +7,7 @@ import styles from "./DemoShowcase.module.scss";
 // computer, a tablet and a phone. These are demos, and the text says so.
 export default function DemoShowcase() {
   const content = getDemos();
-  const links = content.items.map((item) => getWhatsAppUrl(item.message));
+  const links = content.items.map((item) => getWhatsAppUrl(item.message, `demo-${item.id}`));
 
   return (
     <section className={styles.demos}>

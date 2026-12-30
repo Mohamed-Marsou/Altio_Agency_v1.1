@@ -11,8 +11,8 @@ import styles from "./Packs.module.scss";
 // the button opens WhatsApp with a message that names the pack.
 // The "featured" pack (Custom, the most used) is highlighted. On hover it also
 // reveals a "Most used pack" badge from behind the card and a blue outline that
-// draws itself around the card. On phones the cards are a swipe row (PacksSwipe
-// adds a small "swipe me" hint when nobody touches it).
+// draws itself around the card. On phones and tablets the cards are a swipe row
+// that opens with the featured card in the middle (PacksSwipe).
 export default function Packs() {
   const packs = getPacks();
 
@@ -27,7 +27,7 @@ export default function Packs() {
 
         <PacksSwipe className={styles.packsList}>
           {packs.items.map((pack) => (
-            <li key={pack.id} className={styles.packsItem}>
+            <li key={pack.id} className={styles.packsItem} data-featured={pack.featured || undefined}>
               {/* Sits BEHIND the card (the card is drawn on top of it) */}
               {pack.featured && (
                 <span className={styles.packsBadge}>
@@ -52,7 +52,7 @@ export default function Packs() {
 
                 {pack.featured ? (
                   <MorphButton
-                    href={getWhatsAppUrl(pack.message)}
+                    href={getWhatsAppUrl(pack.message, `pack-${pack.id}`)}
                     label={packs.ctaLabel}
                     hoverLabel={packs.hoverLabel}
                     fullWidth
@@ -60,7 +60,7 @@ export default function Packs() {
                   />
                 ) : (
                   <Button
-                    href={getWhatsAppUrl(pack.message)}
+                    href={getWhatsAppUrl(pack.message, `pack-${pack.id}`)}
                     variant="secondary"
                     fullWidth
                     className={styles.packsCardButton}

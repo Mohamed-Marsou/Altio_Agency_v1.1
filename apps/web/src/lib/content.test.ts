@@ -1,5 +1,6 @@
+import { primaryEmail, primaryPhone } from "./contacts";
 import { describe, expect, it } from "vitest";
-import { getFooter, getHero, getPost, getPosts, getProjects, getSeo, getSite, getWhatsAppUrl } from "./content";
+import { getFooter, getHero, getPost, getPosts, getProjects, getSeo, getWhatsAppUrl } from "./content";
 
 describe("content loaders", () => {
   it("read the language they are asked for", () => {
@@ -9,18 +10,17 @@ describe("content loaders", () => {
   });
 
   it("fill {{email}} and {{phone}} from the one shared file", () => {
-    const site = getSite();
     for (const locale of ["en", "fr", "ar", "es"] as const) {
       const footer = getFooter(locale);
-      expect(footer.contact.email).toBe(site.email);
-      expect(footer.contact.whatsapp).toContain(site.phoneDisplay);
+      expect(footer.contact.email).toBe(primaryEmail.address);
+      expect(footer.contact.whatsapp).toContain(primaryPhone.display);
       expect(JSON.stringify(footer)).not.toContain("{{");
     }
   });
 
   it("builds a WhatsApp link with the shared number and an encoded message", () => {
-    const url = getWhatsAppUrl("Hello Sara & friends");
-    expect(url).toBe(`https://wa.me/${getSite().whatsappNumber}?text=Hello%20Sara%20%26%20friends`);
+    const url = getWhatsAppUrl("Hello Sara & friends", "test");
+    expect(url).toBe(`https://wa.me/${primaryPhone.number}?text=Hello%20Sara%20%26%20friends%0A%0ARef%3A%20test`);
   });
 
   it("returns posts newest first and finds one by address", () => {

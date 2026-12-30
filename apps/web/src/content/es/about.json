@@ -11,17 +11,17 @@
     },
     "nodes": [
       {
-        "letter": "D",
+        
         "title": "Diseño",
         "text": "Figma, antes de cualquier código"
       },
       {
-        "letter": "E",
+        
         "title": "Ingeniería",
         "text": "Código limpio, rápido y a medida"
       },
       {
-        "letter": "S",
+        
         "title": "Soporte",
         "text": "Personas reales tras el lanzamiento"
       }
@@ -31,7 +31,7 @@
   },
   "numbers": [
     {
-      "value": "48 a 72 h",
+      "value": "48 h",
       "label": "para un diseño gratuito"
     },
     {
@@ -145,7 +145,6 @@
         "day": "WhatsApp",
         "time": "24/7"
       }
-    ],
-    "mapLabel": "Altio, Tánger"
+    ]
   }
 }

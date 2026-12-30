@@ -20,6 +20,7 @@
     "e2e": "npm run e2e -w @altio/web",
     "check": "npm run check -w @altio/web",
     "build:release": "npm run build:release -w @altio/web",
+    "contacts": "npm run contacts -w @altio/web --",
     "admin:password": "npm run admin:password -w @altio/web"
   },
   "devDependencies": {

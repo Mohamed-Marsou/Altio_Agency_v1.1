@@ -46,7 +46,7 @@ test("the WhatsApp message is written in Arabic on the Arabic site", async ({ pa
   await page.getByRole("button", { name: "أرسل واحصل على تصميمي المجاني" }).click();
   const url = (await popup).url();
   const message = decodeURIComponent(url.split("text=")[1] ?? "");
-  expect(message).toContain("مرحباً ألتيو");
+  expect(message).toContain("مرحباً Altio");
   expect(message).toContain("سارة بنعلي");
   await expect(page.getByText("تم فتح واتساب ومعه رسالتك. اضغط على إرسال هناك لتنتهي.")).toBeVisible();
   await expect(page.getByRole("link", { name: "لم يُفتح واتساب؟ اضغط هنا" })).toBeVisible();

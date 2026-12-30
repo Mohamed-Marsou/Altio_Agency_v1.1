@@ -54,7 +54,7 @@
     ],
     "sections": [
       { "id": "design", "title": "Le design gratuit", "blocks": [
-        { "type": "p", "text": "Nous livrons un design de page d’accueil sur mesure en 48 à 72 heures, selon la complexité. Il ne coûte rien et ne crée aucune obligation. Nous conservons les fichiers du design, sauf si vous le validez et que le projet démarre." }
+        { "type": "p", "text": "Nous livrons un design de page d’accueil sur mesure en 48 heures. Il ne coûte rien et ne crée aucune obligation. Nous conservons les fichiers du design, sauf si vous le validez et que le projet démarre." }
       ] },
       { "id": "quotes", "title": "Devis et prix", "blocks": [
         { "type": "p", "text": "Les prix ne sont pas publiés. Après avoir compris votre activité, vous recevez un devis écrit avec le périmètre, le délai et le prix. Le travail ne commence qu’une fois que vous l’avez accepté." }

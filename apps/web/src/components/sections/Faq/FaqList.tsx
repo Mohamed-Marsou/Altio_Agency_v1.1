@@ -40,7 +40,7 @@ export default function FaqList({ items }: FaqListProps) {
               </button>
             </h3>
 
-            <div id={answerId} className={styles.faqAnswer} role="region">
+            <div id={answerId} className={styles.faqAnswer}>
               <div className={styles.faqAnswerInner}>
                 <p className={styles.faqAnswerText}>{item.answer}</p>
               </div>

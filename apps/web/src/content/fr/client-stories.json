@@ -1,108 +1,163 @@
 {
-  "eyebrow": "Deux points de départ",
-  "title": "Un vieux site, ou rien du tout.",
-  "lead": "Voici comment nous refaisons un site dépassé, et comment nous mettons une activité en ligne à partir de zéro.",
-  "badge": "Projets d’exemple, pas des clients",
-  "tabsLabel": "Exemples",
+  "eyebrow": "Du point A au point B",
+  "title": "D’où ils sont partis. Où ils en sont.",
+  "lead": "Chaque entreprise part de quelque part. Voyez comment nous l’amenons à un site qui attire des clients et reste simple à gérer.",
+  "tabsLabel": "Histoires",
   "tabs": [
     {
       "title": "Un site dépassé",
-      "text": "Un ancien WordPress, refait"
+      "text": "Une agence immobilière, refaite"
     },
     {
-      "title": "Partir de zéro",
-      "text": "Ni logo, ni site web"
+      "title": "Pas encore de site",
+      "text": "Un café, mis en ligne"
     }
   ],
   "compare": {
-    "showLabel": "Afficher",
     "before": "Avant",
-    "compare": "Comparer",
     "after": "Après",
     "sizeLabel": "Taille d’écran",
     "computer": "Ordinateur",
     "phone": "Téléphone",
-    "dragLabel": "Faites glisser pour comparer l’ancien et le nouveau site",
-    "phoneNote": "L’ancienne page sur téléphone : illisible",
+    "dragLabel": "Glissez pour comparer l’ancien et le nouveau site",
     "oldAlt": "Illustration d’un site immobilier dépassé",
-    "newAlt": "Le site refait, avec recherche de biens et annonces mises en avant"
+    "newAlt": "Le nouveau site immobilier",
+    "aspectsLabel": "Que comparer"
   },
-  "changesTitle": "Ce que comprend une refonte",
-  "changes": [
+  "aspects": [
     {
-      "title": "Un design à vous",
-      "text": "Vos couleurs, votre typographie et vos photos à la place d’un thème standard."
+      "id": "first",
+      "title": "Première impression",
+      "text": "Ce qu’on voit d’abord",
+      "beforeTitle": "Semble abandonné",
+      "before": [
+        "Un thème d’il y a des années",
+        "Une bannière qui ne charge pas",
+        "Rien à faire ensuite"
+      ],
+      "afterTitle": "Inspire confiance",
+      "after": [
+        "Un design à soi",
+        "De vraies photos de la ville",
+        "La suite est évidente"
+      ]
     },
     {
-      "title": "La recherche en premier",
-      "text": "Les visiteurs filtrent par ville, budget et pièces dès le premier écran."
+      "id": "search",
+      "title": "Trouver un bien",
+      "text": "Comment on cherche",
+      "beforeTitle": "Écrire et attendre",
+      "before": [
+        "Aucune recherche",
+        "Il faut envoyer un e-mail",
+        "Puis on s’en va"
+      ],
+      "afterTitle": "Trouvé en secondes",
+      "after": [
+        "Ville, budget et chambres",
+        "Dès le premier écran",
+        "Achat, location ou séjour"
+      ]
     },
     {
-      "title": "Les meilleures offres d’abord",
-      "text": "Une annonce mise en avant avec photo et prix, sans défiler."
+      "id": "listings",
+      "title": "Les annonces",
+      "text": "Comment on présente",
+      "beforeTitle": "Une liste de codes",
+      "before": [
+        "Des références seulement",
+        "Photos manquantes",
+        "Prix sur demande"
+      ],
+      "afterTitle": "Des biens qui se vendent",
+      "after": [
+        "Grande photo et titre",
+        "Prix bien visible",
+        "La meilleure offre en avant"
+      ]
     },
     {
-      "title": "Une place pour les propriétaires",
-      "text": "Les vendeurs vous confient leur bien directement depuis le site."
-    },
-    {
-      "title": "Pensé pour le téléphone",
-      "text": "La mise en page est refaite pour les petits écrans. Comparez en vue téléphone."
+      "id": "owners",
+      "title": "Les vendeurs",
+      "text": "Comment arrivent les biens",
+      "beforeTitle": "Aucune entrée",
+      "before": [
+        "Il faut appeler",
+        "Les détails se perdent",
+        "Le stock s’épuise"
+      ],
+      "afterTitle": "Un chemin clair",
+      "after": [
+        "Un bouton sur chaque page",
+        "La demande arrive complète",
+        "De nouveaux biens arrivent"
+      ]
     }
   ],
   "rebuildCta": {
     "label": "Refaire mon site",
-    "message": "Bonjour Altio, mon site a besoin d’une refonte."
+    "message": "Bonjour Altio, mon site a besoin d’être refait."
   },
   "zero": {
     "steps": [
-      "Rien",
-      "Nom et logo",
-      "Couleurs et typo",
-      "Site web"
+      "Aucun site",
+      "Menu",
+      "Site web",
+      "Gestion"
     ],
-    "startTitle": "Le point de départ",
+    "startTitle": "Point A",
     "empties": [
-      "Pas de logo",
-      "Pas de couleurs",
-      "Pas de site"
+      "Pas de site",
+      "Pas de menu en ligne",
+      "Difficile à trouver"
     ],
-    "startText": "Un bon café, un comptoir et une file. Rien à trouver en ligne.",
-    "motto": [
-      "Commandez à l’avance.",
-      "Prêt en 8 minutes."
+    "startText": "Un café qui tournait bien, sans aucune présence en ligne.",
+    "menuTitle": "Le menu",
+    "menu": [
+      {
+        "name": "Espresso",
+        "price": "12 DH"
+      },
+      {
+        "name": "Latte glacé",
+        "price": "22 DH"
+      },
+      {
+        "name": "Croissant",
+        "price": "18 DH"
+      },
+      {
+        "name": "Jus frais",
+        "price": "25 DH"
+      }
     ],
-    "swatches": [
-      "Torréfaction",
-      "Soleil",
-      "Lait",
-      "Crema"
-    ],
-    "logoAlt": "Le logo halfway",
-    "siteAlt": "Le site du café avec commande en ligne",
-    "phoneAlt": "Le même site sur un téléphone"
+    "manageTitle": "Géré par le café",
+    "available": "Disponible",
+    "soldOut": "Épuisé",
+    "siteAlt": "Le site du café",
+    "phoneAlt": "Le même site sur téléphone"
   },
-  "deliveredTitle": "Tout, dès la première esquisse",
+  "deliveredTitle": "Pris en charge de bout en bout",
   "delivered": [
     {
-      "title": "Un point de départ",
-      "text": "Nous nous asseyons avec vous pour comprendre votre activité."
+      "title": "Nous avons travaillé avec la direction",
+      "text": "Nous avons appris le quotidien du lieu."
     },
     {
-      "title": "Nom et logo",
-      "text": "Une signature lisible sur un gobelet, une enseigne et un téléphone."
+      "title": "Le menu en ligne",
+      "text": "Chaque article, avec son prix."
     },
     {
-      "title": "Couleurs, typo et ton",
-      "text": "Une même identité au comptoir et à l’écran."
+      "title": "Le site complet",
+      "text": "Construit dès la première page, prêt pour mobile."
     },
     {
-      "title": "Un site qui prend les commandes",
-      "text": "On commande sur son téléphone et on paie au retrait."
+      "title": "Ils le gèrent eux-mêmes",
+      "text": "Ils modifient le menu sans nous appeler."
     }
   ],
   "startCta": {
-    "label": "Démarrer de zéro",
-    "message": "Bonjour Altio, je pars de zéro et j’ai besoin d’une identité et d’un site."
+    "label": "Créer le mien",
+    "message": "Bonjour Altio, je n’ai pas encore de site et j’en voudrais un."
   }
 }

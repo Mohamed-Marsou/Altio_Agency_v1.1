@@ -25,7 +25,6 @@ import enReferrals from "./en/referrals.json";
 import enServices from "./en/services.json";
 import enServicesPage from "./en/services-page.json";
 import enWhy from "./en/why.json";
-import enWork from "./en/work.json";
 import enWorkPage from "./en/work-page.json";
 import enSeo from "./en/seo.json";
 import frAbout from "./fr/about.json";
@@ -52,7 +51,6 @@ import frReferrals from "./fr/referrals.json";
 import frServices from "./fr/services.json";
 import frServicesPage from "./fr/services-page.json";
 import frWhy from "./fr/why.json";
-import frWork from "./fr/work.json";
 import frWorkPage from "./fr/work-page.json";
 import frSeo from "./fr/seo.json";
 import arAbout from "./ar/about.json";
@@ -79,7 +77,6 @@ import arReferrals from "./ar/referrals.json";
 import arServices from "./ar/services.json";
 import arServicesPage from "./ar/services-page.json";
 import arWhy from "./ar/why.json";
-import arWork from "./ar/work.json";
 import arWorkPage from "./ar/work-page.json";
 import arSeo from "./ar/seo.json";
 
@@ -107,7 +104,6 @@ import esReferrals from "./es/referrals.json";
 import esServices from "./es/services.json";
 import esServicesPage from "./es/services-page.json";
 import esWhy from "./es/why.json";
-import esWork from "./es/work.json";
 import esWorkPage from "./es/work-page.json";
 import esSeo from "./es/seo.json";
 
@@ -136,7 +132,6 @@ const en = {
   services: enServices,
   servicesPage: enServicesPage,
   why: enWhy,
-  work: enWork,
   workPage: enWorkPage,
   seo: enSeo,
 };
@@ -165,7 +160,6 @@ const fr = {
   services: frServices,
   servicesPage: frServicesPage,
   why: frWhy,
-  work: frWork,
   workPage: frWorkPage,
   seo: frSeo,
 };
@@ -194,7 +188,6 @@ const ar = {
   services: arServices,
   servicesPage: arServicesPage,
   why: arWhy,
-  work: arWork,
   workPage: arWorkPage,
   seo: arSeo,
 };
@@ -223,7 +216,6 @@ const es = {
   services: esServices,
   servicesPage: esServicesPage,
   why: esWhy,
-  work: esWork,
   workPage: esWorkPage,
   seo: esSeo,
 };

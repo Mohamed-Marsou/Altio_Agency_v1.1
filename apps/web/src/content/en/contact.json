@@ -19,8 +19,7 @@
       "title": "Tangier, Morocco",
       "text": "Mon to Fri 09:00 to 18:00"
     },
-    "reply": "We usually reply within a few hours, often in minutes.",
-    "mapLabel": "Altio, Tangier"
+    "reply": "We usually reply within a few hours, often in minutes."
   },
   "form": {
     "title": "Get your free design",
@@ -64,7 +63,7 @@
     },
     "note": "This opens WhatsApp with your answers filled in, ready to send.",
     "promises": [
-      "Design in 48 to 72 hours",
+      "Design in 48 hours",
       "No payment before you see it",
       "We never share your details"
     ],
@@ -90,7 +89,7 @@
         "text": "A real person reads your message, asks anything missing and confirms what you need."
       },
       {
-        "when": "48 to 72 hours",
+        "when": "48 hours",
         "title": "You get your design",
         "text": "A custom homepage in Figma, free, with no payment and no obligation."
       },

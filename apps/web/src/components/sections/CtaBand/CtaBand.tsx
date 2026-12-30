@@ -19,14 +19,14 @@ export default function CtaBand() {
 
           <div className={styles.ctaButtons}>
             <MorphButton
-              href={getWhatsAppUrl(cta.primary.message)}
+              href={getWhatsAppUrl(cta.primary.message, "bottom-banner-design")}
               label={cta.primary.label}
               hoverLabel={cta.primary.hoverLabel}
               variant="light"
               size="large"
               fullWidth
             />
-            <Button href={getWhatsAppUrl(cta.secondary.message)} variant="dark" size="large" fullWidth>
+            <Button href={getWhatsAppUrl(cta.secondary.message, "bottom-banner-question")} variant="dark" size="large" fullWidth>
               {cta.secondary.label}
             </Button>
           </div>

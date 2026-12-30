@@ -19,8 +19,7 @@
       "title": "Tanger, Maroc",
       "text": "Du lundi au vendredi, 09:00 à 18:00"
     },
-    "reply": "Nous répondons en général en quelques heures, souvent en quelques minutes.",
-    "mapLabel": "Altio, Tanger"
+    "reply": "Nous répondons en général en quelques heures, souvent en quelques minutes."
   },
   "form": {
     "title": "Recevoir mon design gratuit",
@@ -64,7 +63,7 @@
     },
     "note": "Cela ouvre WhatsApp avec vos réponses déjà remplies, prêtes à être envoyées.",
     "promises": [
-      "Design en 48 à 72 heures",
+      "Design en 48 heures",
       "Aucun paiement avant de le voir",
       "Nous ne partageons jamais vos coordonnées"
     ],
@@ -90,7 +89,7 @@
         "text": "Une vraie personne lit votre message, pose les questions manquantes et confirme votre besoin."
       },
       {
-        "when": "48 à 72 heures",
+        "when": "48 heures",
         "title": "Vous recevez votre design",
         "text": "Une page d’accueil sur mesure dans Figma, gratuite, sans paiement et sans engagement."
       },

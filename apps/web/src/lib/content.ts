@@ -14,6 +14,7 @@ import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { dictionaries, type Dictionary } from "@/content";
 import sharedSite from "@/content/shared/site.json";
+import { primaryEmail, primaryPhone, whatsappLink } from "./contacts";
 import mediaJson from "@/content/shared/media.json";
 import shotsJson from "@/content/shared/project-shots.json";
 import { type Locale } from "./i18n";
@@ -108,7 +109,6 @@ export type ServicesContent = D["services"];
 export type ServicesPageContent = D["servicesPage"];
 export type ServicesPageItem = ServicesPageContent["items"][number];
 export type ProcessContent = D["process"];
-export type WorkContent = D["work"];
 export type AboutContent = D["about"];
 export type ContactContent = D["contact"];
 // Legal pages are made of small typed blocks. Each page uses only some of the
@@ -157,8 +157,8 @@ export type SeoContent = D["seo"];
 
 // ---- {{token}} replacement -------------------------------------------------
 const TOKENS: Record<string, string> = {
-  email: sharedSite.email,
-  phone: sharedSite.phoneDisplay,
+  email: primaryEmail.address,
+  phone: primaryPhone.display,
   domain: sharedSite.domain,
   city: sharedSite.city,
 };
@@ -219,9 +219,6 @@ export function getServicesPage(locale?: Locale): ServicesPageContent {
 }
 export function getProcess(locale?: Locale): ProcessContent {
   return read("process", locale);
-}
-export function getWork(locale?: Locale): WorkContent {
-  return read("work", locale);
 }
 export function getProjects(locale?: Locale): Project[] {
   const language = locale ?? getRequestLocale();
@@ -294,6 +291,6 @@ export function getSite(): SharedSite {
 
 // Builds a WhatsApp link that opens a chat with our number and a ready-made
 // first message:  getWhatsAppUrl("Hello")  ->  https://wa.me/2126...?text=Hello
-export function getWhatsAppUrl(message: string): string {
-  return `https://wa.me/${sharedSite.whatsappNumber}?text=${encodeURIComponent(message)}`;
+export function getWhatsAppUrl(message: string, ref: string): string {
+  return whatsappLink(message, ref);
 }

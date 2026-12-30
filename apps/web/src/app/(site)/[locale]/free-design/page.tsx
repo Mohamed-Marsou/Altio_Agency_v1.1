@@ -8,7 +8,7 @@ import Navbar from "@/components/layout/Navbar/Navbar";
 import CtaBand from "@/components/sections/CtaBand/CtaBand";
 import FreeDesignSections from "@/components/sections/FreeDesignPage/FreeDesignSections";
 import Reveal from "@/components/ui/Reveal/Reveal";
-import { getSite } from "@/lib/content";
+import { primaryPhone } from "@/lib/contacts";
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
   const { locale } = await params;
@@ -25,7 +25,7 @@ export default async function FreeDesignPage({ params }: LocaleParams) {
       <PageSchema locale={locale as Locale} path="/free-design/" pageKey="freeDesign" />
       <Navbar currentPath="/free-design/" />
       <main>
-        <FreeDesignSections whatsappNumber={getSite().whatsappNumber} />
+        <FreeDesignSections whatsappNumber={primaryPhone.number} />
         <Reveal>
           <CtaBand />
         </Reveal>

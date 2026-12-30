@@ -7,7 +7,6 @@ import Problem from "@/components/sections/Problem/Problem";
 import Audiences from "@/components/sections/Audiences/Audiences";
 import Services from "@/components/sections/Services/Services";
 import Process from "@/components/sections/Process/Process";
-import Work from "@/components/sections/Work/Work";
 import Packs from "@/components/sections/Packs/Packs";
 import Why from "@/components/sections/Why/Why";
 import Faq from "@/components/sections/Faq/Faq";
@@ -56,9 +55,6 @@ export default async function Home({ params }: LocaleParams) {
         </Reveal>
         <Reveal>
           <Process />
-        </Reveal>
-        <Reveal>
-          <Work />
         </Reveal>
         <Reveal>
           <Packs />

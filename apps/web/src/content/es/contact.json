@@ -19,8 +19,7 @@
       "title": "Tánger, Marruecos",
       "text": "De lunes a viernes, de 09:00 a 18:00"
     },
-    "reply": "Solemos responder en pocas horas, a menudo en minutos.",
-    "mapLabel": "Altio, Tánger"
+    "reply": "Solemos responder en pocas horas, a menudo en minutos."
   },
   "form": {
     "title": "Consigue tu diseño gratuito",
@@ -64,7 +63,7 @@
     },
     "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar.",
     "promises": [
-      "Diseño en 48 a 72 horas",
+      "Diseño en 48 horas",
       "Sin pago antes de que lo veas",
       "Nunca compartimos tus datos"
     ],
@@ -90,7 +89,7 @@
         "text": "Una persona real lee tu mensaje, pregunta lo que falte y confirma lo que necesitas."
       },
       {
-        "when": "48 a 72 horas",
+        "when": "48 horas",
         "title": "Recibes tu diseño",
         "text": "Una página de inicio a medida en Figma, gratis, sin pago y sin compromiso."
       },

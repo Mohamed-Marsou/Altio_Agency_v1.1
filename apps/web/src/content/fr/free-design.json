@@ -3,8 +3,8 @@
     "eyebrow": "Design gratuit",
     "title": "Voyez votre site",
     "accent": "avant de payer.",
-    "lead": "Parlez-nous de votre activité. En 48 à 72 heures, vous recevez un design de page d’accueil sur mesure, gratuit et sans engagement. Il vous plaît ? Nous le construisons. Il ne vous convient pas ? Vous ne devez rien.",
-    "clockValue": "48 à 72 h",
+    "lead": "Parlez-nous de votre activité. En 48 heures, vous recevez un design de page d’accueil sur mesure, gratuit et sans engagement. Il vous plaît ? Nous le construisons. Il ne vous convient pas ? Vous ne devez rien.",
+    "clockValue": "48 h",
     "clockText": [
       "selon la complexité",
       "sans paiement, sans engagement"
@@ -99,7 +99,7 @@
         "text": "Nous confirmons votre besoin et posons les questions manquantes."
       },
       {
-        "when": "48 à 72 heures",
+        "when": "48 heures",
         "title": "Vous recevez votre design",
         "text": "Votre page d’accueil sur mesure, gratuite, prête à être examinée."
       },

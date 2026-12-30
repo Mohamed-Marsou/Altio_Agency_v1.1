@@ -20,7 +20,7 @@ export default function AboutHero() {
           </h1>
           <p className={styles.aboutHeroLead}>{hero.lead}</p>
           <MorphButton
-            href={getWhatsAppUrl(hero.cta.message)}
+            href={getWhatsAppUrl(hero.cta.message, "about-top")}
             label={hero.cta.label}
             hoverLabel={hero.cta.hoverLabel}
             size="large"
@@ -43,7 +43,6 @@ export default function AboutHero() {
               data-index={index}
               style={{ "--node": index } as CSSProperties}
             >
-              <i>{node.letter}</i>
               <b>{node.title}</b>
               {node.text}
             </span>

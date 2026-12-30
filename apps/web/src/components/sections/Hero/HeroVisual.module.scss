@@ -10,8 +10,7 @@
 //     `translate` property, so it never fights the hover effects below.
 //  2. HOVER: when the mouse is anywhere over the hero, everything reacts:
 //     the browser tilts and lifts, colours change (dark bars turn blue, the
-//     button turns WhatsApp green, the halo turns green), the 48h chip pops
-//     and pulses, the WhatsApp chip jumps and ripples. Done with `transform`.
+//     button turns WhatsApp green, the halo turns green), the WhatsApp chip jumps and ripples. Done with `transform`.
 // =============================================================================
 
 // Local helper: wraps rules so they run only while the mouse is over the hero
@@ -296,32 +295,6 @@
   color: color(white);
 }
 
-// "48h": a blue badge that gets bigger and pulses a ring on hover.
-.heroVisualChipTime {
-  @extend %heroVisualChip;
-  @include flex-center;
-  @include text(label);
-  top: 0;
-  right: space(2);
-  padding: space(3) space(4);
-  border-radius: radius(pill);
-  background: color(accent);
-  color: color(on-accent);
-  animation: heroVisualFloat 4s ease-in-out 0.6s infinite alternate;
-
-  @include mq(lg) {
-    right: 0;
-    top: space(2);
-  }
-
-  @include when-hero-hovered {
-    transform: scale(1.25);
-    animation:
-      heroVisualFloat 4s ease-in-out 0.6s infinite alternate,
-      heroVisualRingPulse 1.4s ease-out infinite;
-  }
-}
-
 // WhatsApp chip: green circle that jumps and sends out ripples on hover.
 .heroVisualChipWhatsApp {
   @extend %heroVisualChip;
@@ -380,16 +353,6 @@
   }
 }
 
-@keyframes heroVisualRingPulse {
-  0% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, #{color(accent)} 55%, transparent);
-  }
-
-  100% {
-    box-shadow: 0 0 0 rem(16) transparent;
-  }
-}
-
 @keyframes heroVisualRippleGreen {
   0% {
     box-shadow: 0 0 0 0 color-mix(in srgb, #{color(whatsapp)} 60%, transparent);
@@ -405,7 +368,6 @@
   .heroVisualGlowBlue,
   .heroVisualBrowser,
   .heroVisualChipReady,
-  .heroVisualChipTime,
   .heroVisualChipWhatsApp {
     animation: none !important;
   }

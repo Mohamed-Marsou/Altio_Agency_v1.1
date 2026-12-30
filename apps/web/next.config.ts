@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   reactStrictMode: true,
 
-  // Next 16.4 writes an AGENTS.md file for AI tools on every `dev` start. We do not want it in git.
+  // Stops `next dev` from writing its own instruction file into the project.
   agentRules: false,
 
   // One 404 page for the whole site (app/global-not-found.tsx), because the

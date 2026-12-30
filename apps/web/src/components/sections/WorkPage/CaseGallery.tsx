@@ -179,8 +179,8 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
         type="button"
         className={styles.galleryShot}
         onClick={() => open(index)}
-        aria-label={fill(text.openShot, { n: index + 1, caption: shot.alt })}
       >
+        <span className="visually-hidden">{fill(text.openShot, { n: index + 1, caption: shot.alt })}</span>
         <span className={styles.galleryWindow} aria-hidden="true">
           <span className={styles.galleryBar}>
             <i />
@@ -216,7 +216,7 @@ export default function CaseGallery({ project, text }: CaseGalleryProps) {
           </div>
 
           {isLive ? (
-            <a className={styles.galleryVisit} href={`https://${project.url}`} target="_blank" rel="noopener noreferrer" aria-label={`${text.visit}: ${project.url}`}>
+            <a className={styles.galleryVisit} href={`https://${project.url}`} target="_blank" rel="noopener noreferrer">
               <span>
                 <small>{text.liveSite}</small>
                 <b>{project.url}</b>

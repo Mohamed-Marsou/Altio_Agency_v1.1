@@ -1,5 +1,6 @@
 import { getServicesPage, getWhatsAppUrl } from "@/lib/content";
 import MorphButton from "@/components/ui/MorphButton/MorphButton";
+import ServicesHeroLayers from "./ServicesHeroLayers";
 import styles from "./ServicesHero.module.scss";
 
 // The top of the Services page. Left: headline, lead and ONE WhatsApp button
@@ -18,7 +19,7 @@ export default function ServicesHero() {
           </h1>
           <p className={styles.servicesHeroLead}>{hero.lead}</p>
           <MorphButton
-            href={getWhatsAppUrl(hero.cta.message)}
+            href={getWhatsAppUrl(hero.cta.message, "services-top")}
             label={hero.cta.label}
             hoverLabel={hero.cta.hoverLabel}
             size="large"
@@ -26,23 +27,7 @@ export default function ServicesHero() {
         </div>
 
         <div className={styles.servicesHeroStack} role="img" aria-label={stackLabel}>
-          <div className={styles.servicesHeroLayers}>
-            {hero.layers.map((layer, index) => (
-              <div
-                key={layer.name}
-                className={styles.servicesHeroLayer}
-                style={{ "--index": index } as React.CSSProperties}
-              >
-                <span className={styles.servicesHeroLayerName}>{layer.name}</span>
-                <span className={styles.servicesHeroLayerBars}>
-                  <i />
-                  <i />
-                  <i />
-                </span>
-                <span className={styles.servicesHeroLayerText}>{layer.text}</span>
-              </div>
-            ))}
-          </div>
+          <ServicesHeroLayers layers={hero.layers} />
 
           {hero.pins.map((pin, index) => (
             <span

@@ -23,16 +23,17 @@
   @include mq(md) {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "list" "stage" "info";
+    grid-template-areas: "list" "stage" "info" "cta" "live";
     gap: space(8);
     margin-top: space(12);
   }
 
   @include mq(lg) {
     grid-template-columns: rem(224) minmax(0, rem(288)) minmax(0, 1fr);
-    grid-template-areas: "list info stage";
-    gap: space(6);
-    align-items: start;
+    grid-template-areas:
+      "list info stage"
+      "cta cta live";
+    gap: space(4) space(6);
   }
 }
 
@@ -53,8 +54,10 @@
     overflow: visible;
   }
 
+  // As tall as the text and the screens beside it.
   @include mq(lg) {
     grid-template-columns: minmax(0, 1fr);
+    align-content: space-between;
   }
 }
 
@@ -386,6 +389,7 @@
 
   @include mq(lg) {
     grid-template-columns: minmax(0, 1fr);
+    align-content: space-between;
     gap: space(4);
   }
 
@@ -465,15 +469,130 @@
   }
 }
 
-.demosActions {
-  @include flex-col(space(2));
+// ---- bottom row: one button under list + text, the live address under the screens ----
+.demosCta,
+.demosLive {
+  min-width: 0;
+}
+
+.demosCta {
+  @include mq(md) {
+    grid-area: cta;
+  }
+
+  @include mq(lg) {
+    align-self: start;
+
+    > * {
+      min-height: rem(52);
+    }
+  }
+}
+
+.demosLive {
+  @include mq(md) {
+    grid-area: live;
+  }
+}
+
+.demosUrl {
+  @include focus-ring;
+  display: flex;
+  align-items: center;
+  gap: space(3);
+  min-height: rem(52);
+  padding: space(2) space(4);
+  border: 1px solid color(border);
+  border-radius: radius(pill);
+  background: color(surface);
+  font-size: rem(14);
+  transition: border-color var(--duration-base);
+
+  bdi {
+    min-width: 0;
+    overflow: hidden;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    animation: demoType 1s steps(28, end) backwards;
+  }
+
+  svg {
+    flex: none;
+    animation: demoNudge 1.8s ease-in-out infinite;
+  }
+
+  &:hover {
+    border-color: var(--c);
+  }
+}
+
+.demosOpen {
+  display: none;
+  margin-inline-start: auto;
+  color: color(muted);
+  white-space: nowrap;
+
+  @include mq(sm) {
+    display: block;
+  }
+
+  + svg {
+    @include mq-down(sm) {
+      margin-inline-start: auto;
+    }
+  }
+}
+
+// A green "online" dot that sends out a ring.
+.demosPulse {
+  position: relative;
+  flex: none;
+  width: rem(9);
+  height: rem(9);
+  border-radius: 50%;
+  background: color(success);
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: inherit;
+    animation: demoPulse 1.8s ease-out infinite;
+  }
 }
 
 .demosSoon {
-  padding: space(3);
+  @include flex-center;
+  min-height: rem(52);
+  border: 1px dashed color(border);
+  border-radius: radius(pill);
   color: color(muted);
   font-size: rem(14);
-  text-align: center;
+}
+
+@keyframes demoPulse {
+  to {
+    opacity: 0;
+    transform: scale(3);
+  }
+}
+
+@keyframes demoNudge {
+  50% {
+    transform: translate(rem(3), rem(-3));
+  }
+}
+
+@keyframes demoType {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
 }
 
 @keyframes demoWipe {

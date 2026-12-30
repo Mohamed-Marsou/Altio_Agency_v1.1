@@ -3,8 +3,8 @@
     "eyebrow": "Free design",
     "title": "See your website",
     "accent": "before you pay.",
-    "lead": "Tell us about your business. In 48 to 72 hours you get a custom homepage design, free and with no obligation. Love it? We build it. Not for you? You owe nothing.",
-    "clockValue": "48 to 72 h",
+    "lead": "Tell us about your business. In 48 hours you get a custom homepage design, free and with no obligation. Love it? We build it. Not for you? You owe nothing.",
+    "clockValue": "48 h",
     "clockText": [
       "depending on complexity",
       "no payment, no commitment"
@@ -99,7 +99,7 @@
         "text": "We confirm what you need and ask anything missing."
       },
       {
-        "when": "48 to 72 hours",
+        "when": "48 hours",
         "title": "You get your design",
         "text": "Your custom homepage, free, ready to review."
       },

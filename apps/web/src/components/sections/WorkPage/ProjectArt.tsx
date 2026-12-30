@@ -152,8 +152,8 @@ export default function ProjectArt({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={linkLabel}
       >
+        <span className="visually-hidden">{linkLabel}</span>
         <span aria-hidden="true" className={styles.projectArtInner}>
           {content}
         </span>

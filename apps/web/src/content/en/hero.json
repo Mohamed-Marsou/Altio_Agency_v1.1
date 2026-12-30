@@ -1,28 +1,144 @@
 {
   "badge": "Free design in 48 hours",
-  "title": "A website that works as hard as you do.",
-  "headlines": [
-    "A website that works as hard as you do.",
-    "Get your free design now.",
-    "Pay only when you love it.",
-    "Turn visitors into customers.",
-    "Stop looking like everyone else.",
-    "Your business, online and unforgettable."
-  ],
-  "lead": "Custom websites for businesses in Morocco and worldwide. We design your homepage for free in 48 hours, and you only pay if you love it.",
-  "primaryCta": {
-    "label": "Get your free design",
-    "hoverLabel": "Send us a message",
-    "message": "Hi Altio, I would like a free design for my business."
-  },
-  "secondaryCta": {
-    "label": "Chat on WhatsApp",
-    "message": "Hi Altio, I have a question about your services."
-  },
+  "title": "Your website design is ready in 48 hours.",
   "microcopy": "Based in Tangier · We answer on WhatsApp, 24/7",
+  "microcopyMark": "24/7",
+  "dotsLabel": "Choose what to see",
+  "slides": [
+    {
+      "id": "design",
+      "name": "48 hours",
+      "title": "Your website design is ready in 48 hours.",
+      "lead": "Tell us about your business on WhatsApp. We design your homepage for free, and you pay only if you love it.",
+      "cta": "Get your free design",
+      "hoverLabel": "Send us a message",
+      "message": "Hi Altio, I would like a free design for my business."
+    },
+    {
+      "id": "managed",
+      "name": "Managed website",
+      "title": "We run your website. You run your business.",
+      "lead": "Hosting, updates and fixes handled for you, with regular improvements and no technical work on your side.",
+      "cta": "Let us run my website",
+      "hoverLabel": "Send us a message",
+      "message": "Hi Altio, I would like you to run my website for me."
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboards",
+      "title": "Your whole business on one dashboard.",
+      "lead": "We build custom systems for your clients, bookings, orders and reports, so your business goes digital around the way you already work.",
+      "cta": "Plan my dashboard",
+      "hoverLabel": "Send us a message",
+      "message": "Hi Altio, I would like a custom dashboard for my business."
+    },
+    {
+      "id": "seo",
+      "name": "Get found",
+      "title": "Get seen when customers search for you.",
+      "lead": "We set up your site for Google and Maps, so more people nearby find your business, call you and walk in.",
+      "cta": "Get me found on Google",
+      "hoverLabel": "Send us a message",
+      "message": "Hi Altio, I want my business to be found on Google and Maps."
+    }
+  ],
   "visual": {
     "url": "yourbusiness.ma",
-    "chipReady": "Your design is ready",
-    "chipTime": "48h"
+    "chipReady": "Your design is ready"
+  },
+  "managed": {
+    "url": "yourbusiness.ma · care",
+    "heading": "This month",
+    "online": "Site online",
+    "tasks": [
+      {
+        "title": "Hosting",
+        "text": "Running, nothing for you to do",
+        "state": "Handled"
+      },
+      {
+        "title": "Updates",
+        "text": "Installed and checked",
+        "state": "Done"
+      },
+      {
+        "title": "Fix you asked for",
+        "text": "Contact form on phones",
+        "state": "Done"
+      },
+      {
+        "title": "Improvement",
+        "text": "A faster menu page",
+        "state": "Live"
+      }
+    ],
+    "reportTitle": "Monthly report",
+    "reportText": "In plain words, in your inbox",
+    "open": "Open",
+    "chip": "Your update is live"
+  },
+  "dashboard": {
+    "url": "yourbusiness.ma/admin",
+    "nav": [
+      "Today",
+      "Bookings",
+      "Clients",
+      "Orders",
+      "Reports"
+    ],
+    "tiles": [
+      {
+        "label": "Bookings today",
+        "value": "14"
+      },
+      {
+        "label": "New clients",
+        "value": "6"
+      },
+      {
+        "label": "To follow up",
+        "value": "3"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Sara B.",
+        "what": "Booking, 14:30",
+        "state": "Confirmed"
+      },
+      {
+        "name": "Yassine M.",
+        "what": "Order, 2 items",
+        "state": "Preparing"
+      },
+      {
+        "name": "Nadia K.",
+        "what": "First visit",
+        "state": "To call"
+      }
+    ],
+    "chip": "New booking, 14:30"
+  },
+  "search": {
+    "url": "google.com",
+    "query": "coffee shop near me",
+    "tabAll": "All",
+    "tabMaps": "Maps",
+    "tabImages": "Images",
+    "you": "Your business",
+    "open": "Open now",
+    "call": "Call",
+    "directions": "Directions",
+    "website": "Website",
+    "chip": "A customer asked for directions",
+    "chipText": "to your business, just now",
+    "sea": "Strait of Gibraltar",
+    "bay": "Bay of Tangier",
+    "cape": "Cap Spartel",
+    "park": "Rmilat Park",
+    "city": "Tangier", "spainCity": "Tarifa",
+    "west": "Mediouna",
+    "east": "Malabata",
+    "walk": "8 min away"
   }
 }

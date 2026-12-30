@@ -1,54 +1,30 @@
 import { getHero, getWhatsAppUrl } from "@/lib/content";
-import Button from "@/components/ui/Button/Button";
 import MorphButton from "@/components/ui/MorphButton/MorphButton";
-import HeroHeadline from "./HeroHeadline";
+import { DashboardArt, ManagedArt, SearchArt } from "./HeroArt";
+import HeroCarousel from "./HeroCarousel";
 import HeroVisual from "./HeroVisual";
-import styles from "./Hero.module.scss";
 
-// The first section of the Home page: promise, two WhatsApp buttons, a visual.
-// A SERVER component (it only prints HTML); only HeroHeadline needs JavaScript.
-//
-// `data-hero` is a plain attribute (not a hashed class) so that the hover rules
-// in HeroVisual.module.scss can react when the mouse is anywhere over the hero.
+// The first section of the Home page: one slide per offer. Each has its own
+// headline, button and picture; the texts are in hero.json.
+// A SERVER component: only HeroCarousel needs JavaScript.
 export default function Hero() {
   const hero = getHero();
 
-  return (
-    <section className={styles.heroSection} data-hero>
-      <div className={styles.heroGrid}>
-        {/* Left column on desktop / first block on phones */}
-        <div className={styles.heroTextColumn}>
-          <span className={styles.heroBadge}>
-            <span className={styles.heroBadgeDot} aria-hidden="true" />
-            {hero.badge}
-          </span>
+  const arts = [
+    <HeroVisual key="design" {...hero.visual} />,
+    <ManagedArt key="managed" content={hero.managed} />,
+    <DashboardArt key="dashboard" content={hero.dashboard} />,
+    <SearchArt key="seo" content={hero.search} />,
+  ];
 
-          <HeroHeadline title={hero.title} headlines={hero.headlines} />
+  const slides = hero.slides.map((slide, i) => ({
+    id: slide.id,
+    name: slide.name,
+    title: slide.title,
+    lead: slide.lead,
+    cta: <MorphButton href={getWhatsAppUrl(slide.message, `home-top-${slide.id}`)} label={slide.cta} hoverLabel={slide.hoverLabel} size="large" />,
+    art: arts[i],
+  }));
 
-          <p className={styles.heroLeadText}>{hero.lead}</p>
-
-          <div className={styles.heroButtonRow}>
-            <MorphButton
-              href={getWhatsAppUrl(hero.primaryCta.message)}
-              label={hero.primaryCta.label}
-              hoverLabel={hero.primaryCta.hoverLabel}
-              size="large"
-            />
-            <Button
-              href={getWhatsAppUrl(hero.secondaryCta.message)}
-              size="large"
-              variant="secondary"
-            >
-              {hero.secondaryCta.label}
-            </Button>
-          </div>
-
-          <p className={styles.heroSmallNote}>{hero.microcopy}</p>
-        </div>
-
-        {/* Right column on desktop / below the text on phones */}
-        <HeroVisual {...hero.visual} />
-      </div>
-    </section>
-  );
+  return <HeroCarousel slides={slides} note={hero.microcopy} mark={hero.microcopyMark} dotsLabel={hero.dotsLabel} />;
 }

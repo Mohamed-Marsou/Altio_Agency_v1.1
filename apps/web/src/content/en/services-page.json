@@ -16,7 +16,7 @@
       { "name": "Managed", "text": "We run it, you grow" }
     ],
     "pins": [
-      "Free design in 48 to 72 h",
+      "Free design in 48 hours",
       "Custom code, no templates",
       "Answers on WhatsApp, 24/7"
     ]
@@ -121,7 +121,7 @@
     "title": "Design, search and tracking come with all four.",
     "lead": "You never pay extra for the parts that make a site work.",
     "items": [
-      { "icon": "design", "title": "Free design first", "text": "Your homepage in Figma within 48 to 72 hours, depending on complexity. No obligation." },
+      { "icon": "design", "title": "Free design first", "text": "Your homepage in Figma within 48 hours. No obligation." },
       { "icon": "search", "title": "SEO foundations", "text": "Clean structure and Google Business setup, so people find you." },
       { "icon": "message", "title": "WhatsApp built in", "text": "One tap from any page to a conversation with you." },
       { "icon": "chart", "title": "Tracking from day one", "text": "You see calls, clicks and forms, not guesses." },

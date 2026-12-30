@@ -37,7 +37,7 @@ export default async function WorkPage({ params }: LocaleParams) {
               <ProjectsBrowser
                 projects={projects}
                 content={content}
-                nextHref={getWhatsAppUrl(content.next.message)}
+                nextHref={getWhatsAppUrl(content.next.message, "work-page")}
               />
             </div>
           </section>

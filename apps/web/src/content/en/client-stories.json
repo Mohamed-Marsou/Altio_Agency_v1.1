@@ -1,53 +1,97 @@
 {
-  "eyebrow": "Two starting points",
-  "title": "An old website, or nothing at all.",
-  "lead": "See how we rebuild a dated website, and how we take a business online from zero.",
-  "badge": "Example projects, not client work",
-  "tabsLabel": "Examples",
+  "eyebrow": "From point A to point B",
+  "title": "Where they started. Where they are now.",
+  "lead": "Every business starts somewhere. See how we take it to a website that brings in customers and is easy to run.",
+  "tabsLabel": "Stories",
   "tabs": [
     {
-      "title": "A dated website",
-      "text": "An old WordPress look, rebuilt"
+      "title": "An outdated website",
+      "text": "A property agency, rebuilt"
     },
     {
-      "title": "Starting from zero",
-      "text": "No logo, no website"
+      "title": "No website yet",
+      "text": "A coffee shop, brought online"
     }
   ],
   "compare": {
-    "showLabel": "Show",
     "before": "Before",
-    "compare": "Compare",
     "after": "After",
     "sizeLabel": "Screen size",
     "computer": "Computer",
     "phone": "Phone",
     "dragLabel": "Drag to compare the old and new website",
-    "phoneNote": "The old page on a phone: too small to read",
-    "oldAlt": "Illustration of a dated real estate website",
-    "newAlt": "The rebuilt website, with a property search and featured homes"
+    "oldAlt": "Illustration of an outdated property website",
+    "newAlt": "The new property website",
+    "aspectsLabel": "What to compare"
   },
-  "changesTitle": "What a rebuild includes",
-  "changes": [
+  "aspects": [
     {
-      "title": "A design of your own",
-      "text": "Your colours, type and photos instead of a stock theme."
+      "id": "first",
+      "title": "First impression",
+      "text": "What visitors see first",
+      "beforeTitle": "Looks abandoned",
+      "before": [
+        "A stock theme from years ago",
+        "A banner that never loads",
+        "Nothing to do next"
+      ],
+      "afterTitle": "Looks trusted",
+      "after": [
+        "A design of its own",
+        "Real photos of the city",
+        "The next step is obvious"
+      ]
     },
     {
-      "title": "Search up front",
-      "text": "Visitors filter by city, budget and rooms from the first screen."
+      "id": "search",
+      "title": "Finding a home",
+      "text": "How buyers search",
+      "beforeTitle": "Ask and wait",
+      "before": [
+        "No search at all",
+        "Visitors send an e-mail",
+        "Then they leave"
+      ],
+      "afterTitle": "Search in seconds",
+      "after": [
+        "City, budget and rooms",
+        "On the first screen",
+        "Buy, rent or short stay"
+      ]
     },
     {
-      "title": "Best offers shown first",
-      "text": "A featured listing with photo and price before any scrolling."
+      "id": "listings",
+      "title": "The listings",
+      "text": "How homes are shown",
+      "beforeTitle": "A list of codes",
+      "before": [
+        "Reference numbers only",
+        "Photos missing",
+        "Price on request"
+      ],
+      "afterTitle": "Homes that sell",
+      "after": [
+        "Large photo and title",
+        "Price shown clearly",
+        "Best offer up front"
+      ]
     },
     {
-      "title": "A path for owners",
-      "text": "Sellers can list with you, so the site brings in new stock too."
-    },
-    {
-      "title": "Made for phones",
-      "text": "The layout is rebuilt for small screens. Compare it in the phone view."
+      "id": "owners",
+      "title": "Owners who sell",
+      "text": "How new homes arrive",
+      "beforeTitle": "No way in",
+      "before": [
+        "Owners have to call",
+        "Details get lost",
+        "Stock runs low"
+      ],
+      "afterTitle": "A clear path",
+      "after": [
+        "A button on every page",
+        "The request arrives complete",
+        "New homes keep coming"
+      ]
     }
   ],
   "rebuildCta": {
@@ -56,53 +100,64 @@
   },
   "zero": {
     "steps": [
-      "Nothing",
-      "Name and logo",
-      "Colours and type",
-      "Website"
+      "No website",
+      "Menu",
+      "Website",
+      "Management"
     ],
-    "startTitle": "The starting point",
+    "startTitle": "Point A",
     "empties": [
-      "No logo",
-      "No colours",
-      "No website"
+      "No website",
+      "No online menu",
+      "Hard to find"
     ],
-    "startText": "Good coffee, a counter and a queue. Nothing to find online.",
-    "motto": [
-      "Order ahead.",
-      "Pick up in 8 minutes."
+    "startText": "A coffee shop that was working well, with no presence online.",
+    "menuTitle": "The menu",
+    "menu": [
+      {
+        "name": "Espresso",
+        "price": "12 DH"
+      },
+      {
+        "name": "Iced latte",
+        "price": "22 DH"
+      },
+      {
+        "name": "Croissant",
+        "price": "18 DH"
+      },
+      {
+        "name": "Fresh juice",
+        "price": "25 DH"
+      }
     ],
-    "swatches": [
-      "Roast",
-      "Sun",
-      "Milk",
-      "Crema"
-    ],
-    "logoAlt": "The halfway logo",
-    "siteAlt": "The coffee shop website with online ordering",
+    "manageTitle": "Managed by the shop",
+    "available": "Available",
+    "soldOut": "Sold out",
+    "siteAlt": "The coffee shop website",
     "phoneAlt": "The same website on a phone"
   },
-  "deliveredTitle": "Everything, from the first sketch",
+  "deliveredTitle": "Taken care of, end to end",
   "delivered": [
     {
-      "title": "A starting point",
-      "text": "We sit with you and learn how the business works."
+      "title": "We worked with the management",
+      "text": "We learned how the place runs, day to day."
     },
     {
-      "title": "Name and logo",
-      "text": "A mark that works on a cup, a sign and a phone."
+      "title": "The menu, online",
+      "text": "Every item, with its price."
     },
     {
-      "title": "Colours, type and voice",
-      "text": "One look across the counter and the screen."
+      "title": "The whole website",
+      "text": "Built from the first page, ready for phones."
     },
     {
-      "title": "A website that takes orders",
-      "text": "Order from the phone, pay at pickup."
+      "title": "They manage it themselves",
+      "text": "They update the menu without calling us."
     }
   ],
   "startCta": {
-    "label": "Start mine from zero",
-    "message": "Hi Altio, I am starting from zero and need a brand and a website."
+    "label": "Make mine",
+    "message": "Hi Altio, I have no website yet and I would like one for my business."
   }
 }
