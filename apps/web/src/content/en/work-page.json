@@ -14,16 +14,16 @@
     "apps": "Web apps",
     "managed": "Managed",
     "live": "Live",
-    "private": "Private builds"
+    "private": "Demo builds"
   },
   "featuredTag": "Featured",
   "allProjects": "All projects",
   "noResults": "No project matches this filter yet.",
   "labels": {
     "live": "Live",
-    "privateBuild": "Private build",
-    "privatePreview": "client-only preview",
-    "privateNoLink": "Private project, no public link",
+    "privateBuild": "Demo build",
+    "privatePreview": "demo preview",
+    "privateNoLink": "Demo, no public link yet",
     "viewCase": "View case study →",
     "readCase": "Read the case study →",
     "visit": "Visit",
@@ -74,7 +74,7 @@
       "counter": "{{n}} of {{total}}",
       "hint": "Click the screen to zoom. Scroll to explore.",
       "liveSite": "Live site",
-      "privateNote": "This project is private, so only these screens are public.",
+      "privateNote": "This is a demo without a public link yet, so only these screens are shown.",
       "soonLead": "Screens from the landing page. Open any of them to zoom in and scroll.",
       "soonNote": "Dima is not released yet, so there is no public link."
     },

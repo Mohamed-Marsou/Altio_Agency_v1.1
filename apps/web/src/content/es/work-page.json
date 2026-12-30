@@ -14,16 +14,16 @@
     "apps": "Apps web",
     "managed": "Gestionado",
     "live": "En línea",
-    "private": "Proyectos privados"
+    "private": "Demos"
   },
   "featuredTag": "Destacado",
   "allProjects": "Todos los proyectos",
   "noResults": "Ningún proyecto coincide aún con este filtro.",
   "labels": {
     "live": "En línea",
-    "privateBuild": "Proyecto privado",
-    "privatePreview": "vista previa solo para el cliente",
-    "privateNoLink": "Proyecto privado, sin enlace público",
+    "privateBuild": "Demo",
+    "privatePreview": "vista previa de la demo",
+    "privateNoLink": "Demo, sin enlace público aún",
     "viewCase": "Ver caso de estudio →",
     "readCase": "Leer el caso de estudio →",
     "visit": "Visitar",
@@ -74,7 +74,7 @@
       "counter": "{{n}} de {{total}}",
       "hint": "Haz clic en la pantalla para ampliar. Desplázate para explorar.",
       "liveSite": "Web publicada",
-      "privateNote": "Este proyecto es privado, así que solo estas pantallas son públicas.",
+      "privateNote": "Es una demo sin enlace público todavía, así que solo se muestran estas pantallas.",
       "soonLead": "Pantallas de la página de lanzamiento. Ábrelas para ampliar y desplazarte.",
       "soonNote": "Dima aún no está publicada, así que no hay enlace público."
     },
