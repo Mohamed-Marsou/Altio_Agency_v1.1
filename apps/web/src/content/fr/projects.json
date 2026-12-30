@@ -432,6 +432,661 @@
     }
   },
   {
+    "slug": "espace-jannat",
+    "vibe": "store",
+    "art": "store",
+    "featured": false,
+    "status": "live",
+    "url": "restaurant-jannat-demo.vercel.app",
+    "category": "websites",
+    "tag": "Carte de restaurant",
+    "title": "Espace Jannat, toute la carte en ligne",
+    "featuredTitle": "",
+    "teaser": "Une adresse de jus et de cuisine à Tanger, avec une longue carte que l’on parcourt et fouille sur son téléphone.",
+    "result": "Toute la carte, avec recherche",
+    "stats": [],
+    "case": {
+      "heroTitle": "Espace Jannat,",
+      "heroAccent": "une longue carte, facile à lire.",
+      "heroLead": "Jus, petits-déjeuners, crêpes et cuisine de rue. Le site met chaque plat et son prix à une recherche de distance.",
+      "liveSince": "Version de démonstration",
+      "facts": {
+        "client": "Bar à jus et restaurant, Tanger",
+        "service": "Site et carte numérique",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Une grande carte, difficile à partager",
+        "lead": "Une carte papier ne se fouille pas, et les prix changent.",
+        "pains": [
+          "Les clients demandent ce qu’il y a",
+          "Une longue carte se lit lentement",
+          "Un prix change, il faut réimprimer"
+        ],
+        "notes": [
+          "Sans recherche",
+          "Longue carte",
+          "Réimpression"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons parcouru la carte et la façon de commander."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un style chaud et coloré, à l’image des plats."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Développement",
+          "text": "Catégories, recherche, photos et prix."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Prêt",
+          "text": "En ligne en démonstration publique."
+        }
+      ],
+      "built": [
+        {
+          "title": "Une carte par catégories",
+          "text": "Jus, petits-déjeuners, crêpes et plus, avec photos et prix.",
+          "visual": "listing"
+        },
+        {
+          "title": "Le restaurant à un geste",
+          "text": "Un bouton WhatsApp et une demande de table depuis chaque page.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "Une carte que le patron modifie",
+          "text": "Un espace privé pour les prix et les plats, prêt pour un serveur permanent.",
+          "visual": "admin"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Carte en ligne",
+            "value": 0
+          },
+          {
+            "label": "Chercher un plat",
+            "value": 0
+          },
+          {
+            "label": "Demande de table",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Carte en ligne",
+            "value": 100
+          },
+          {
+            "label": "Chercher un plat",
+            "value": 100
+          },
+          {
+            "label": "Demande de table",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Carte en ligne",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Chercher un plat",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Demande de table",
+          "note": "Inclus dans cette démo"
+        }
+      ],
+      "quote": {
+        "text": "Le paradis se boit frais.",
+        "by": "Extrait du site"
+      }
+    }
+  },
+  {
+    "slug": "riad-dar-nour",
+    "vibe": "estate",
+    "art": "estate",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "websites",
+    "tag": "Riad et maison d’hôtes",
+    "title": "Riad Dar Nour, un séjour qui se voit",
+    "featuredTitle": "",
+    "teaser": "Un site de démonstration pour un petit riad : chambres, table, expériences et demande de disponibilité.",
+    "result": "Chambres et demandes au même endroit",
+    "stats": [],
+    "case": {
+      "heroTitle": "Riad Dar Nour,",
+      "heroAccent": "du souk à la lumière.",
+      "heroLead": "Un riad fictif à Marrakech, pour montrer comment une petite maison peut se présenter et recevoir des demandes en direct.",
+      "liveSince": "Version de démonstration",
+      "facts": {
+        "client": "Démo : riad de charme",
+        "service": "Site d’hébergement",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Les plateformes racontent la moitié",
+        "lead": "Le voyageur voit une liste de chambres, pas la maison.",
+        "pains": [
+          "La maison ressemble à toutes les annonces",
+          "Les questions arrivent une à une",
+          "Les étrangers veulent leur langue"
+        ],
+        "notes": [
+          "Une annonce",
+          "Trop de messages",
+          "Une langue"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons étudié ce qu’un voyageur veut savoir avant de réserver."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Arches, motifs de zellige et lumière chaude."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Développement",
+          "text": "Chambres, table, expériences et disponibilités, en quatre langues."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Prêt",
+          "text": "Prêt à être adapté à une vraie maison."
+        }
+      ],
+      "built": [
+        {
+          "title": "Une page par chambre",
+          "text": "Photos, détails et filtres par vue et par lit.",
+          "visual": "listing"
+        },
+        {
+          "title": "Demande de disponibilité",
+          "text": "Dates et voyageurs, envoyés directement à la maison.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Quatre langues",
+          "text": "Anglais, français, espagnol et arabe, de droite à gauche compris.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Pages chambres",
+            "value": 0
+          },
+          {
+            "label": "Demandes directes",
+            "value": 0
+          },
+          {
+            "label": "Langues",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Pages chambres",
+            "value": 100
+          },
+          {
+            "label": "Demandes directes",
+            "value": 100
+          },
+          {
+            "label": "Langues",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Pages chambres",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Demandes directes",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Langues",
+          "note": "Inclus dans cette démo"
+        }
+      ],
+      "quote": {
+        "text": "Du bruit du souk à la lumière",
+        "by": "Extrait du site"
+      }
+    }
+  },
+  {
+    "slug": "wildbloom-flowers",
+    "vibe": "store",
+    "art": "store",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "stores",
+    "tag": "Fleuriste",
+    "title": "Wildbloom, des fleurs commandées en ligne",
+    "featuredTitle": "",
+    "teaser": "Un fleuriste de démonstration à Tanger : catalogue, panier et paiement à la livraison.",
+    "result": "Une boutique, paiement à la livraison",
+    "stats": [],
+    "case": {
+      "heroTitle": "Wildbloom,",
+      "heroAccent": "des fleurs sans coups de fil.",
+      "heroLead": "Un fleuriste qui vend par message peut vendre depuis un catalogue, avec les détails de livraison bien recueillis.",
+      "liveSince": "Version de démonstration",
+      "facts": {
+        "client": "Démo : fleuriste",
+        "service": "Boutique en ligne",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Les commandes par message se perdent",
+        "lead": "Chaque commande répète les mêmes questions.",
+        "pains": [
+          "Les photos envoyées une à une",
+          "Adresse et heure redemandées",
+          "Messages de carte recopiés à la main"
+        ],
+        "notes": [
+          "Sans catalogue",
+          "Répétitions",
+          "À la main"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons suivi le choix et la livraison d’un bouquet."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un style doux, les fleurs d’abord."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Développement",
+          "text": "Catalogue, panier, commande en trois étapes et WhatsApp."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Prêt",
+          "text": "Prêt à être adapté à une vraie boutique."
+        }
+      ],
+      "built": [
+        {
+          "title": "Catalogue et panier",
+          "text": "Filtres par occasion, fleur et prix, avec tailles et suppléments.",
+          "visual": "cart"
+        },
+        {
+          "title": "Jour et créneau de livraison",
+          "text": "L’acheteur choisit quand, et écrit sa carte.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Commande par WhatsApp aussi",
+          "text": "Chaque produit a son message prêt.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Catalogue en ligne",
+            "value": 0
+          },
+          {
+            "label": "Détails de livraison",
+            "value": 0
+          },
+          {
+            "label": "Paiement à la livraison",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Catalogue en ligne",
+            "value": 100
+          },
+          {
+            "label": "Détails de livraison",
+            "value": 100
+          },
+          {
+            "label": "Paiement à la livraison",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Catalogue en ligne",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Détails de livraison",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Paiement à la livraison",
+          "note": "Inclus dans cette démo"
+        }
+      ],
+      "quote": {
+        "text": "Des fleurs qui racontent votre histoire",
+        "by": "Extrait du site"
+      }
+    }
+  },
+  {
+    "slug": "riva-real-estate",
+    "vibe": "estate",
+    "art": "estate",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "websites",
+    "tag": "Immobilier",
+    "title": "Riva, un logement trouvé en quelques gestes",
+    "featuredTitle": "",
+    "teaser": "Site de démonstration d’une agence : vente, location et courts séjours, avec filtres et guides de ville.",
+    "result": "Des annonces qu’on peut filtrer",
+    "stats": [],
+    "case": {
+      "heroTitle": "Riva,",
+      "heroAccent": "des annonces qui répondent d’abord.",
+      "heroLead": "Une agence fictive à Tanger, Marrakech et Casablanca : prix, surface et quartier avant toute question.",
+      "liveSince": "Version de démonstration",
+      "facts": {
+        "client": "Démo : agence immobilière",
+        "service": "Site d’annonces",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Des biens dispersés dans des publications",
+        "lead": "Sans filtres, impossible de comparer.",
+        "pains": [
+          "Les vieilles annonces restent",
+          "Prix et surface demandés par message",
+          "Aucune comparaison possible"
+        ],
+        "notes": [
+          "Dispersé",
+          "Sans filtres",
+          "Périmé"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons noté les premières questions d’un acheteur."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un style posé, les photos devant."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Développement",
+          "text": "Recherche, filtres, fiches, guides de ville et demande."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Prêt",
+          "text": "Prêt à être adapté à une vraie agence."
+        }
+      ],
+      "built": [
+        {
+          "title": "Recherche et filtres",
+          "text": "Par ville, type, prix, pièces et équipements.",
+          "visual": "listing"
+        },
+        {
+          "title": "Guides de ville",
+          "text": "Une page par ville pour choisir où vivre.",
+          "visual": "report"
+        },
+        {
+          "title": "Dites ce qu’il vous faut",
+          "text": "Un court formulaire pour ceux qui n’ont pas trouvé.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Recherche filtrée",
+            "value": 0
+          },
+          {
+            "label": "Détails des biens",
+            "value": 0
+          },
+          {
+            "label": "Demandes",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Recherche filtrée",
+            "value": 100
+          },
+          {
+            "label": "Détails des biens",
+            "value": 100
+          },
+          {
+            "label": "Demandes",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Recherche filtrée",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Détails des biens",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Demandes",
+          "note": "Inclus dans cette démo"
+        }
+      ],
+      "quote": {
+        "text": "Une petite agence qui connaît la rue",
+        "by": "Extrait du site"
+      }
+    }
+  },
+  {
+    "slug": "idrissi-dental",
+    "vibe": "app",
+    "art": "app",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "apps",
+    "tag": "Cabinet dentaire",
+    "title": "Dr Idrissi, réserver sereinement",
+    "featuredTitle": "",
+    "teaser": "Un cabinet de démonstration : soins expliqués simplement, réservation en ligne et espace équipe.",
+    "result": "Réservation et soins réunis",
+    "stats": [],
+    "case": {
+      "heroTitle": "Dr Idrissi,",
+      "heroAccent": "une visite sereine, expliquée.",
+      "heroLead": "Un cabinet fictif à Tanger : le patient comprend ses soins et réserve sans appeler.",
+      "liveSince": "Version de démonstration",
+      "facts": {
+        "client": "Démo : cabinet dentaire",
+        "service": "Site, réservation et tableau de bord",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "La réservation par téléphone seulement",
+        "lead": "Les appels arrivent pendant les soins, et le patient s’inquiète.",
+        "pains": [
+          "Appel manqué, patient perdu",
+          "Les mêmes questions avant chaque visite",
+          "L’agenda est sur papier"
+        ],
+        "notes": [
+          "Appels manqués",
+          "Inquiétude",
+          "Agenda papier"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Étape 1",
+          "title": "Découverte",
+          "text": "Nous avons suivi une visite, de la question au fauteuil."
+        },
+        {
+          "when": "Étape 2",
+          "title": "Design",
+          "text": "Un style chaleureux et calme, des visages et des mots simples."
+        },
+        {
+          "when": "Étape 3",
+          "title": "Développement",
+          "text": "Pages de soins, réservation par étapes et espace équipe."
+        },
+        {
+          "when": "Étape 4",
+          "title": "Prêt",
+          "text": "Prêt à être adapté à un vrai cabinet."
+        }
+      ],
+      "built": [
+        {
+          "title": "Réservation en ligne",
+          "text": "Choisir le soin, le praticien, le jour et l’heure.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Un tableau de bord pour l’équipe",
+          "text": "Rendez-vous et patients derrière une connexion protégée.",
+          "visual": "admin"
+        },
+        {
+          "title": "Des soins expliqués",
+          "text": "Une page claire par soin et pour la première visite.",
+          "visual": "listing"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Réservation en ligne",
+            "value": 0
+          },
+          {
+            "label": "Informations sur les soins",
+            "value": 0
+          },
+          {
+            "label": "Espace équipe",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Réservation en ligne",
+            "value": 100
+          },
+          {
+            "label": "Informations sur les soins",
+            "value": 100
+          },
+          {
+            "label": "Espace équipe",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Réservation en ligne",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Informations sur les soins",
+          "note": "Inclus dans cette démo"
+        },
+        {
+          "value": "✓",
+          "label": "Espace équipe",
+          "note": "Inclus dans cette démo"
+        }
+      ],
+      "quote": {
+        "text": "Une visite sereine, expliquée dès le début.",
+        "by": "Extrait du site"
+      }
+    }
+  },
+  {
     "slug": "dima",
     "vibe": "estate",
     "art": "app",

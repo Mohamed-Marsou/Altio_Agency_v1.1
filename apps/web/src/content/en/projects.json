@@ -432,6 +432,661 @@
     }
   },
   {
+    "slug": "espace-jannat",
+    "vibe": "store",
+    "art": "store",
+    "featured": false,
+    "status": "live",
+    "url": "restaurant-jannat-demo.vercel.app",
+    "category": "websites",
+    "tag": "Restaurant menu",
+    "title": "Espace Jannat, the whole menu online",
+    "featuredTitle": "",
+    "teaser": "A juice and food spot in Tangier with a long menu that guests can search on their phone.",
+    "result": "The full menu, searchable",
+    "stats": [],
+    "case": {
+      "heroTitle": "Espace Jannat,",
+      "heroAccent": "a long menu that reads easily.",
+      "heroLead": "Juices, breakfasts, crêpes and street food. The site puts every dish and price one search away.",
+      "liveSince": "Demo build",
+      "facts": {
+        "client": "Juice bar and restaurant, Tangier",
+        "service": "Website and digital menu",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "A big menu, hard to share",
+        "lead": "Paper menus cannot be searched, and prices change.",
+        "pains": [
+          "Guests ask what is available",
+          "Long menus are slow to read",
+          "A price change means reprinting"
+        ],
+        "notes": [
+          "No search",
+          "Long menu",
+          "Reprints"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We went through the menu and how guests order."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "A warm, colourful look that follows the food."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Categories, search, photos and prices."
+        },
+        {
+          "when": "Step 4",
+          "title": "Ready",
+          "text": "Online as a public demo."
+        }
+      ],
+      "built": [
+        {
+          "title": "A menu by category",
+          "text": "Juices, breakfasts, crêpes and more, each with photos and prices.",
+          "visual": "listing"
+        },
+        {
+          "title": "One tap to the restaurant",
+          "text": "A WhatsApp button and a table request from any page.",
+          "visual": "whatsapp"
+        },
+        {
+          "title": "A menu the owner can edit",
+          "text": "A private admin for prices and dishes, ready for a permanent server.",
+          "visual": "admin"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Menu online",
+            "value": 0
+          },
+          {
+            "label": "Search a dish",
+            "value": 0
+          },
+          {
+            "label": "Table request",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Menu online",
+            "value": 100
+          },
+          {
+            "label": "Search a dish",
+            "value": 100
+          },
+          {
+            "label": "Table request",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Menu online",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Search a dish",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Table request",
+          "note": "Included in this demo"
+        }
+      ],
+      "quote": {
+        "text": "Paradise is drunk fresh.",
+        "by": "From the site"
+      }
+    }
+  },
+  {
+    "slug": "riad-dar-nour",
+    "vibe": "estate",
+    "art": "estate",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "websites",
+    "tag": "Riad and guesthouse",
+    "title": "Riad Dar Nour, a stay you can see",
+    "featuredTitle": "",
+    "teaser": "A demo site for a small riad: rooms, dining, experiences and an availability request.",
+    "result": "Rooms and requests in one place",
+    "stats": [],
+    "case": {
+      "heroTitle": "Riad Dar Nour,",
+      "heroAccent": "from the souk into the light.",
+      "heroLead": "A fictional riad in Marrakech, built to show how a small house can present itself and take direct requests.",
+      "liveSince": "Demo build",
+      "facts": {
+        "client": "Demo: boutique riad",
+        "service": "Hospitality website",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Booking platforms tell half the story",
+        "lead": "Guests see a list of rooms, not the house.",
+        "pains": [
+          "The house looks like every other listing",
+          "Questions arrive one message at a time",
+          "Guests abroad need their language"
+        ],
+        "notes": [
+          "One listing",
+          "Many messages",
+          "One language"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We studied what a guest wants to know before booking."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "Arches, zellige lines and warm light."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Rooms, dining, experiences and availability, in four languages."
+        },
+        {
+          "when": "Step 4",
+          "title": "Ready",
+          "text": "Ready to adapt to a real house."
+        }
+      ],
+      "built": [
+        {
+          "title": "A page for every room",
+          "text": "Photos, details and filters by view and bed.",
+          "visual": "listing"
+        },
+        {
+          "title": "Availability request",
+          "text": "Dates and guests, sent straight to the house.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Four languages",
+          "text": "English, French, Spanish and Arabic, right to left included.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Room pages",
+            "value": 0
+          },
+          {
+            "label": "Direct requests",
+            "value": 0
+          },
+          {
+            "label": "Languages",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Room pages",
+            "value": 100
+          },
+          {
+            "label": "Direct requests",
+            "value": 100
+          },
+          {
+            "label": "Languages",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Room pages",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Direct requests",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Languages",
+          "note": "Included in this demo"
+        }
+      ],
+      "quote": {
+        "text": "From the noise of the souk, into light",
+        "by": "From the site"
+      }
+    }
+  },
+  {
+    "slug": "wildbloom-flowers",
+    "vibe": "store",
+    "art": "store",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "stores",
+    "tag": "Flower shop",
+    "title": "Wildbloom, flowers ordered online",
+    "featuredTitle": "",
+    "teaser": "A demo flower shop in Tangier with a catalogue, a cart and cash on delivery.",
+    "result": "A whole shop, pay on delivery",
+    "stats": [],
+    "case": {
+      "heroTitle": "Wildbloom,",
+      "heroAccent": "flowers without the phone calls.",
+      "heroLead": "A florist that sells by message can sell from a catalogue instead, with the delivery details collected properly.",
+      "liveSince": "Demo build",
+      "facts": {
+        "client": "Demo: florist",
+        "service": "Online store",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Orders by message get lost",
+        "lead": "Every order repeats the same questions.",
+        "pains": [
+          "Photos sent one by one",
+          "Address and time asked again and again",
+          "Card messages copied by hand"
+        ],
+        "notes": [
+          "No catalogue",
+          "Repeat questions",
+          "Manual"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We mapped how a bouquet is chosen and delivered."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "Soft, editorial, with the flowers first."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Catalogue, cart, three-step checkout and WhatsApp."
+        },
+        {
+          "when": "Step 4",
+          "title": "Ready",
+          "text": "Ready to adapt to a real shop."
+        }
+      ],
+      "built": [
+        {
+          "title": "Catalogue and cart",
+          "text": "Filter by occasion, flower and price, with sizes and add-ons.",
+          "visual": "cart"
+        },
+        {
+          "title": "Delivery day and slot",
+          "text": "The buyer picks when, and adds a card message.",
+          "visual": "calendar"
+        },
+        {
+          "title": "Order by WhatsApp too",
+          "text": "Every product has its own ready message.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Online catalogue",
+            "value": 0
+          },
+          {
+            "label": "Delivery details",
+            "value": 0
+          },
+          {
+            "label": "Cash on delivery",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Online catalogue",
+            "value": 100
+          },
+          {
+            "label": "Delivery details",
+            "value": 100
+          },
+          {
+            "label": "Cash on delivery",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Online catalogue",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Delivery details",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Cash on delivery",
+          "note": "Included in this demo"
+        }
+      ],
+      "quote": {
+        "text": "Flowers that tell your story",
+        "by": "From the site"
+      }
+    }
+  },
+  {
+    "slug": "riva-real-estate",
+    "vibe": "estate",
+    "art": "estate",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "websites",
+    "tag": "Real estate",
+    "title": "Riva, homes found in a few taps",
+    "featuredTitle": "",
+    "teaser": "A demo agency site for sales, rentals and short stays, with filters and city guides.",
+    "result": "Listings people can filter",
+    "stats": [],
+    "case": {
+      "heroTitle": "Riva,",
+      "heroAccent": "listings that answer the first questions.",
+      "heroLead": "A fictional agency in Tangier, Marrakech and Casablanca, showing price, size and place before anyone has to ask.",
+      "liveSince": "Demo build",
+      "facts": {
+        "client": "Demo: real estate agency",
+        "service": "Listings website",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Homes shown in scattered posts",
+        "lead": "Buyers cannot compare what they cannot filter.",
+        "pains": [
+          "Old listings stay visible",
+          "Price and size asked by message",
+          "No way to compare homes"
+        ],
+        "notes": [
+          "Scattered",
+          "No filters",
+          "Outdated"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We listed what a buyer asks first."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "Calm and editorial, photos in front."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Search, filters, property pages, city guides and a request form."
+        },
+        {
+          "when": "Step 4",
+          "title": "Ready",
+          "text": "Ready to adapt to a real agency."
+        }
+      ],
+      "built": [
+        {
+          "title": "Search and filters",
+          "text": "By city, type, price, rooms and features.",
+          "visual": "listing"
+        },
+        {
+          "title": "City guides",
+          "text": "Each city has its own page to help choose where to live.",
+          "visual": "report"
+        },
+        {
+          "title": "Tell us what you need",
+          "text": "A short form for people who have not found it yet.",
+          "visual": "whatsapp"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Filtered search",
+            "value": 0
+          },
+          {
+            "label": "Property details",
+            "value": 0
+          },
+          {
+            "label": "Buyer requests",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Filtered search",
+            "value": 100
+          },
+          {
+            "label": "Property details",
+            "value": 100
+          },
+          {
+            "label": "Buyer requests",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Filtered search",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Property details",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Buyer requests",
+          "note": "Included in this demo"
+        }
+      ],
+      "quote": {
+        "text": "A small agency that knows the street",
+        "by": "From the site"
+      }
+    }
+  },
+  {
+    "slug": "idrissi-dental",
+    "vibe": "app",
+    "art": "app",
+    "featured": false,
+    "status": "private",
+    "url": "",
+    "category": "apps",
+    "tag": "Dental clinic",
+    "title": "Dr. Idrissi, a calm way to book",
+    "featuredTitle": "",
+    "teaser": "A demo dental clinic with care explained plainly, online booking and a staff dashboard.",
+    "result": "Booking and care in one place",
+    "stats": [],
+    "case": {
+      "heroTitle": "Dr. Idrissi,",
+      "heroAccent": "a calm visit, explained.",
+      "heroLead": "A fictional dental practice in Tangier: patients understand their care and book without calling.",
+      "liveSince": "Demo build",
+      "facts": {
+        "client": "Demo: dental clinic",
+        "service": "Website, booking and dashboard",
+        "timeline": "2026",
+        "stack": "Next.js"
+      },
+      "problem": {
+        "title": "Booking by phone only",
+        "lead": "Calls come during treatments, and patients are anxious.",
+        "pains": [
+          "Missed calls mean missed patients",
+          "The same questions before every visit",
+          "The agenda lives on paper"
+        ],
+        "notes": [
+          "Missed calls",
+          "Anxiety",
+          "Paper agenda"
+        ]
+      },
+      "journey": [
+        {
+          "when": "Step 1",
+          "title": "Discover",
+          "text": "We followed a visit from the first question to the chair."
+        },
+        {
+          "when": "Step 2",
+          "title": "Design",
+          "text": "Warm and quiet, with faces and plain words."
+        },
+        {
+          "when": "Step 3",
+          "title": "Build",
+          "text": "Care pages, step-by-step booking and a staff dashboard."
+        },
+        {
+          "when": "Step 4",
+          "title": "Ready",
+          "text": "Ready to adapt to a real clinic."
+        }
+      ],
+      "built": [
+        {
+          "title": "Online booking",
+          "text": "Choose the care, the dentist, the day and the time.",
+          "visual": "calendar"
+        },
+        {
+          "title": "A dashboard for the team",
+          "text": "Appointments and patients behind a protected login.",
+          "visual": "admin"
+        },
+        {
+          "title": "Care explained",
+          "text": "Plain pages for each treatment and the first visit.",
+          "visual": "listing"
+        }
+      ],
+      "compare": {
+        "before": [
+          {
+            "label": "Online booking",
+            "value": 0
+          },
+          {
+            "label": "Care information",
+            "value": 0
+          },
+          {
+            "label": "Team dashboard",
+            "value": 0
+          }
+        ],
+        "after": [
+          {
+            "label": "Online booking",
+            "value": 100
+          },
+          {
+            "label": "Care information",
+            "value": 100
+          },
+          {
+            "label": "Team dashboard",
+            "value": 100
+          }
+        ]
+      },
+      "results": [
+        {
+          "value": "✓",
+          "label": "Online booking",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Care information",
+          "note": "Included in this demo"
+        },
+        {
+          "value": "✓",
+          "label": "Team dashboard",
+          "note": "Included in this demo"
+        }
+      ],
+      "quote": {
+        "text": "A calm visit, explained from the start.",
+        "by": "From the site"
+      }
+    }
+  },
+  {
     "slug": "dima",
     "vibe": "estate",
     "art": "app",

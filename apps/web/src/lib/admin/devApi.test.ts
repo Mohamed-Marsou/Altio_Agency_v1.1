@@ -87,7 +87,7 @@ describe("dev API: posts", () => {
 describe("dev API: projects", () => {
   it("lists the projects", async () => {
     const list = await call("GET", "/api/projects");
-    expect((list.body as { items: unknown[] }).items).toHaveLength(4);
+    expect((list.body as { items: unknown[] }).items).toHaveLength(9);
   });
 });
 
