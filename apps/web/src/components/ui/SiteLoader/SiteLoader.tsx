@@ -136,6 +136,9 @@ export default function SiteLoader() {
       translate="no"
       role="status"
       aria-live="polite"
+      // Google reads the page while the counter runs and showed "ALTIO 98%" in its results.
+      // This keeps the loading screen out of the text shown under the title.
+      data-nosnippet=""
     >
       <span className={styles.siteLoaderHalfTop} aria-hidden="true" />
       <span className={styles.siteLoaderHalfBottom} aria-hidden="true" />
