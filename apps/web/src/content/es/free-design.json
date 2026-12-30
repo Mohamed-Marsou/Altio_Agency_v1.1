@@ -3,8 +3,8 @@
     "eyebrow": "Diseño gratuito",
     "title": "Mira tu web",
     "accent": "antes de pagar.",
-    "lead": "Cuéntanos sobre tu negocio. En 48 a 72 horas recibes un diseño de página de inicio a medida, gratis y sin compromiso. ¿Te encanta? Lo construimos. ¿No es lo tuyo? No debes nada.",
-    "clockValue": "48 a 72 h",
+    "lead": "Cuéntanos sobre tu negocio. En 48 horas recibes un diseño de página de inicio a medida, gratis y sin compromiso. ¿Te encanta? Lo construimos. ¿No es lo tuyo? No debes nada.",
+    "clockValue": "48 h",
     "clockText": ["según la complejidad", "sin pago, sin compromiso"]
   },
   "form": {
@@ -91,7 +91,7 @@
         "text": "Confirmamos lo que necesitas y preguntamos lo que falte."
       },
       {
-        "when": "48 a 72 horas",
+        "when": "48 horas",
         "title": "Recibes tu diseño",
         "text": "Tu página de inicio a medida, gratis, lista para revisar."
       },

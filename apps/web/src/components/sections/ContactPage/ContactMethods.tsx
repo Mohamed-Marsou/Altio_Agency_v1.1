@@ -52,7 +52,7 @@ export default function ContactMethods() {
         {methods.reply}
       </p>
 
-      <MapArt label={methods.mapLabel} isCompact />
+      <MapArt isCompact />
     </div>
   );
 }

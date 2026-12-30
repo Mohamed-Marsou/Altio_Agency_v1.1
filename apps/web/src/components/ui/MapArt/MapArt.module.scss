@@ -1,93 +1,114 @@
 @use "abstracts" as *;
 
-// A stylised map: a soft-blue tile with a street grid (two repeating gradients),
-// a diagonal road, the sea on the right and a bobbing pin.
+// The Tangier map. It stays light in both themes, like any street map.
 %mapArtBase {
   position: relative;
-  min-height: rem(300);
-  border-radius: rem(24);
-  background: color(accent-soft);
   overflow: hidden;
+  border-radius: rem(24);
+  background: #90daee;
+  direction: ltr;
 
-  &::before {
-    content: "";
+  img,
+  svg {
     position: absolute;
     inset: 0;
-    background:
-      repeating-linear-gradient(0deg, transparent 0 #{rem(46)}, color-mix(in srgb, #{color(accent)} 12%, transparent) #{rem(46)} #{rem(48)}),
-      repeating-linear-gradient(90deg, transparent 0 #{rem(62)}, color-mix(in srgb, #{color(accent)} 12%, transparent) #{rem(62)} #{rem(64)});
+    width: 100%;
+    height: 100%;
+  }
+
+  img {
+    object-fit: cover;
+  }
+
+  text {
+    fill: #3c4043;
+    font-size: 12px;
+    font-weight: 600;
+    text-anchor: middle;
+    paint-order: stroke;
+    stroke: #fff;
+    stroke-width: 3px;
+    stroke-linejoin: round;
   }
 }
 
+// Close to the drawing's own shape, so Spain and Gibraltar are never cut off.
 .mapArt {
   @extend %mapArtBase;
+  aspect-ratio: 600 / 520;
+
+  @include mq(lg) {
+    aspect-ratio: 1;
+  }
 }
 
 .mapArtIsCompact {
   @extend %mapArtBase;
-  min-height: rem(220);
+  aspect-ratio: 600 / 520;
 }
 
-.mapArtSea {
-  position: absolute;
-  inset: 0 0 0 auto;
-  width: 30%;
-  background: color-mix(in srgb, #{color(accent)} 22%, #{color(surface)});
-}
-
-.mapArtRoad {
-  position: absolute;
-  top: 46%;
-  right: -10%;
-  left: -10%;
-  height: rem(20);
-  background: color(surface);
-  box-shadow: 0 0 0 1px color(border);
-  transform: rotate(-12deg);
-}
-
-.mapArtPin {
-  position: absolute;
-  top: 34%;
-  left: 44%;
-  width: rem(38);
-  height: rem(38);
-  border-radius: 50% 50% 50% 0;
-  background: color(accent);
-  box-shadow: 0 #{rem(14)} #{rem(24)} #{rem(-8)} color-mix(in srgb, #{color(accent)} 60%, transparent);
-  transform: rotate(-45deg);
-  animation: mapArtBob 3s ease-in-out infinite;
-
-  &::after {
-    content: "";
-    position: absolute;
-    inset: rem(11);
-    border-radius: 50%;
-    background: color(surface);
+.city {
+  svg & {
+    font-size: 22px;
+    font-weight: 800;
+    fill: #202124;
   }
 }
 
-.mapArtLabel {
+// ---- Our mark: a white pin with the logo ----
+.pin {
+  animation: mapArtBob 3s ease-in-out infinite;
+  will-change: transform;
+
+  path {
+    fill: color(accent);
+  }
+
+  circle {
+    fill: #fff;
+  }
+}
+
+.shadow {
+  fill: rgb(0 0 0 / 25%);
+}
+
+.halo {
+  fill: color(accent);
+  animation: mapArtHalo 2.4s ease-out infinite;
+}
+
+.credit {
   position: absolute;
-  top: 52%;
-  left: 36%;
-  padding: space(2) space(3);
-  border: 1px solid color(border);
-  border-radius: radius(md);
-  background: color(surface);
-  box-shadow: shadow(card);
-  font-size: rem(12);
-  font-weight: 600;
+  right: rem(16);
+  bottom: rem(6);
+  padding: 0 rem(6);
+  background: rgb(255 255 255 / 75%);
+  color: #3c4043;
+  font-size: rem(10);
 }
 
 @keyframes mapArtBob {
   50% {
-    transform: rotate(-45deg) translate(#{rem(-4)}, #{rem(4)});
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes mapArtHalo {
+  from {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(3.5);
   }
 }
 
 @include reduced-motion {
-  .mapArtPin {
+  .pin,
+  .halo {
     animation: none;
   }
 }

@@ -73,7 +73,6 @@ export default function StoriesCarousel({ content, rebuildHref, startHref }: Sto
             onClick={() => go(i)}
             onKeyDown={onTabKey}
           >
-            <b aria-hidden="true">{`0${i + 1}`}</b>
             <span>
               <strong>{tab.title}</strong>
               <small>{tab.text}</small>

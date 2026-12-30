@@ -16,7 +16,7 @@
       { "name": "Managed", "text": "Nous gérons, vous grandissez" }
     ],
     "pins": [
-      "Design gratuit en 48 à 72 h",
+      "Design gratuit en 48 heures",
       "Code sur mesure, sans modèles",
       "Réponses sur WhatsApp, 24h/24 et 7j/7"
     ]
@@ -121,7 +121,7 @@
     "title": "Le design, le référencement et le suivi sont inclus dans les quatre.",
     "lead": "Vous ne payez jamais en plus ce qui fait fonctionner un site.",
     "items": [
-      { "icon": "design", "title": "Design gratuit d’abord", "text": "Votre page d’accueil dans Figma en 48 à 72 heures, selon la complexité. Sans engagement." },
+      { "icon": "design", "title": "Design gratuit d’abord", "text": "Votre page d’accueil dans Figma en 48 heures. Sans engagement." },
       { "icon": "search", "title": "Bases du SEO", "text": "Une structure propre et la configuration Google Business, pour que l’on vous trouve." },
       { "icon": "message", "title": "WhatsApp intégré", "text": "Un clic depuis n’importe quelle page pour discuter avec vous." },
       { "icon": "chart", "title": "Suivi dès le premier jour", "text": "Vous voyez les appels, les clics et les formulaires, pas des suppositions." },

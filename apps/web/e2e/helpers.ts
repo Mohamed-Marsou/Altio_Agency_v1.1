@@ -2,7 +2,7 @@ import type { Page } from "@playwright/test";
 
 export const LOCALES = ["en", "fr", "ar", "es"] as const;
 
-// One page of each kind, used by the accessibility, visual and smoke tests.
+// One page of each kind, used by the accessibility and smoke tests.
 export const PAGES = ["/", "/services/", "/work/", "/work/halfway-cafe/", "/blog/", "/blog/from-counter-to-screen/", "/about/", "/contact/", "/free-design/", "/referrals/", "/privacy/", "/terms/"];
 
 /** Opens a page and waits until the loading screen is gone and fonts are ready. */

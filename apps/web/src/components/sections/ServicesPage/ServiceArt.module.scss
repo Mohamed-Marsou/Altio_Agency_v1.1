@@ -28,6 +28,8 @@
   background: color(surface);
   box-shadow: 0 #{rem(30)} #{rem(60)} #{rem(-28)} color-mix(in srgb, #{color(inverse)} 30%, transparent);
   animation: serviceArtBob 7s ease-in-out infinite;
+  // Its own GPU layer: the slow float glides instead of stepping pixel by pixel.
+  will-change: transform;
 }
 
 .serviceArtWindowBar {
@@ -175,12 +177,23 @@
   font-size: rem(12);
 
   b {
+    position: relative;
     padding: rem(6) space(4);
     border-radius: radius(pill);
     background: color(accent);
     color: color(on-accent);
     font-weight: 600;
-    animation: serviceArtPulse 2.6s ease-in-out infinite;
+
+    // The glow only fades in and out: animating the shadow itself redraws every frame.
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: 0 0 0 #{rem(6)} color-mix(in srgb, #{color(accent)} 25%, transparent);
+      opacity: 0;
+      animation: serviceArtPulse 2.6s ease-in-out infinite;
+    }
   }
 }
 
@@ -279,11 +292,20 @@
 }
 
 .serviceArtHealthDot {
+  position: relative;
   width: rem(10);
   height: rem(10);
   border-radius: 50%;
   background: color(success);
-  animation: serviceArtPing 2.2s ease-out infinite;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: inherit;
+    animation: serviceArtPing 2.2s ease-out infinite;
+  }
 }
 
 .serviceArtChecks {
@@ -312,6 +334,7 @@
 
   // The pair floats gently, one up while the other is down.
   animation: serviceArtBob 6s ease-in-out infinite;
+  will-change: transform;
 }
 
 .serviceArtFloatIsGood {
@@ -386,7 +409,7 @@
 
 @keyframes serviceArtBob {
   50% {
-    transform: translateY(#{rem(-6)});
+    transform: translate3d(0, #{rem(-6)}, 0);
   }
 }
 
@@ -405,26 +428,28 @@
 
 @keyframes serviceArtPulse {
   50% {
-    box-shadow: 0 0 0 #{rem(6)} color-mix(in srgb, #{color(accent)} 25%, transparent);
+    opacity: 1;
   }
 }
 
 @keyframes serviceArtPing {
   0% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, #{color(success)} 50%, transparent);
+    opacity: 0.5;
+    transform: scale(1);
   }
 
   80%,
   100% {
-    box-shadow: 0 0 0 #{rem(9)} transparent;
+    opacity: 0;
+    transform: scale(2.8);
   }
 }
 
 @include reduced-motion {
   .serviceArtWindow,
   .serviceArtFloat,
-  .serviceArtCart b,
-  .serviceArtHealthDot {
+  .serviceArtCart b::after,
+  .serviceArtHealthDot::after {
     animation: none;
   }
 

@@ -44,8 +44,9 @@ test("the mobile menu covers the whole screen and has a close button, even after
 
 test("the blog lists the article and its page opens", async ({ page }) => {
   await open(page, "/en/blog/");
-  await expect(page.getByRole("link", { name: /From counter to screen/ }).first()).toBeVisible();
-  await page.getByRole("link", { name: /From counter to screen/ }).first().click();
+  // The featured article at the top has a heading and a "Read the article" link.
+  await expect(page.getByRole("heading", { name: /From counter to screen/ })).toBeVisible();
+  await page.getByRole("link", { name: /Read the article/ }).click();
   await expect(page).toHaveURL(/from-counter-to-screen\/$/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("From counter to screen");
 });

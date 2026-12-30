@@ -1,28 +1,144 @@
 {
   "badge": "Design gratuit en 48 heures",
-  "title": "Un site web qui travaille aussi dur que vous.",
-  "headlines": [
-    "Un site web qui travaille aussi dur que vous.",
-    "Recevez votre design gratuit maintenant.",
-    "Ne payez que si ça vous plaît.",
-    "Transformez vos visiteurs en clients.",
-    "Arrêtez de ressembler à tout le monde.",
-    "Votre entreprise, en ligne et inoubliable."
-  ],
-  "lead": "Des sites sur mesure pour les entreprises du Maroc et du monde entier. Nous concevons votre page d’accueil gratuitement en 48 heures, et vous ne payez que si elle vous plaît.",
-  "primaryCta": {
-    "label": "Recevoir mon design gratuit",
-    "hoverLabel": "Envoyez-nous un message",
-    "message": "Bonjour Altio, je souhaite recevoir un design gratuit pour mon entreprise."
-  },
-  "secondaryCta": {
-    "label": "Discuter sur WhatsApp",
-    "message": "Bonjour Altio, j’ai une question sur vos services."
-  },
+  "title": "Votre design de site est prêt en 48 heures.",
   "microcopy": "Basés à Tanger · Nous répondons sur WhatsApp, 24h/24 et 7j/7",
+  "microcopyMark": "24h/24 et 7j/7",
+  "dotsLabel": "Choisir ce qu’il faut voir",
+  "slides": [
+    {
+      "id": "design",
+      "name": "48 heures",
+      "title": "Votre design de site est prêt en 48 heures.",
+      "lead": "Parlez-nous de votre activité sur WhatsApp. Nous concevons votre page d’accueil gratuitement, et vous ne payez que si elle vous plaît.",
+      "cta": "Recevoir mon design gratuit",
+      "hoverLabel": "Envoyez-nous un message",
+      "message": "Bonjour Altio, je souhaite recevoir un design gratuit pour mon entreprise."
+    },
+    {
+      "id": "managed",
+      "name": "Site géré",
+      "title": "Nous gérons votre site. Vous gérez votre affaire.",
+      "lead": "Hébergement, mises à jour et corrections pris en charge, avec des améliorations régulières et aucune technique de votre côté.",
+      "cta": "Confiez-nous votre site",
+      "hoverLabel": "Envoyez-nous un message",
+      "message": "Bonjour Altio, je souhaite que vous gériez mon site."
+    },
+    {
+      "id": "dashboard",
+      "name": "Tableaux de bord",
+      "title": "Toute votre entreprise sur un seul tableau de bord.",
+      "lead": "Nous créons des systèmes sur mesure pour vos clients, réservations, commandes et rapports, autour de votre façon de travailler.",
+      "cta": "Préparer mon tableau de bord",
+      "hoverLabel": "Envoyez-nous un message",
+      "message": "Bonjour Altio, je souhaite un tableau de bord sur mesure pour mon entreprise."
+    },
+    {
+      "id": "seo",
+      "name": "Visibilité",
+      "title": "Soyez visible quand vos clients vous cherchent.",
+      "lead": "Nous préparons votre site pour Google et Maps, pour que plus de gens près de vous vous trouvent, vous appellent et viennent.",
+      "cta": "Me rendre visible sur Google",
+      "hoverLabel": "Envoyez-nous un message",
+      "message": "Bonjour Altio, je veux que mon entreprise soit trouvée sur Google et Maps."
+    }
+  ],
   "visual": {
     "url": "votreentreprise.ma",
-    "chipReady": "Votre design est prêt",
-    "chipTime": "48h"
+    "chipReady": "Votre design est prêt"
+  },
+  "managed": {
+    "url": "votreentreprise.ma · suivi",
+    "heading": "Ce mois-ci",
+    "online": "Site en ligne",
+    "tasks": [
+      {
+        "title": "Hébergement",
+        "text": "En marche, rien à faire",
+        "state": "Géré"
+      },
+      {
+        "title": "Mises à jour",
+        "text": "Installées et vérifiées",
+        "state": "Fait"
+      },
+      {
+        "title": "Votre correction",
+        "text": "Formulaire sur téléphone",
+        "state": "Fait"
+      },
+      {
+        "title": "Amélioration",
+        "text": "Page menu plus rapide",
+        "state": "En ligne"
+      }
+    ],
+    "reportTitle": "Rapport mensuel",
+    "reportText": "En mots simples, par e-mail",
+    "open": "Ouvrir",
+    "chip": "Votre mise à jour est en ligne"
+  },
+  "dashboard": {
+    "url": "votreentreprise.ma/admin",
+    "nav": [
+      "Aujourd’hui",
+      "Réservations",
+      "Clients",
+      "Commandes",
+      "Rapports"
+    ],
+    "tiles": [
+      {
+        "label": "Réservations",
+        "value": "14"
+      },
+      {
+        "label": "Nouveaux clients",
+        "value": "6"
+      },
+      {
+        "label": "À relancer",
+        "value": "3"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Sara B.",
+        "what": "Réservation, 14:30",
+        "state": "Confirmée"
+      },
+      {
+        "name": "Yassine M.",
+        "what": "Commande, 2 articles",
+        "state": "En cours"
+      },
+      {
+        "name": "Nadia K.",
+        "what": "Première visite",
+        "state": "À appeler"
+      }
+    ],
+    "chip": "Nouvelle réservation, 14:30"
+  },
+  "search": {
+    "url": "google.com",
+    "query": "café près de moi",
+    "tabAll": "Tout",
+    "tabMaps": "Maps",
+    "tabImages": "Images",
+    "you": "Votre commerce",
+    "open": "Ouvert",
+    "call": "Appeler",
+    "directions": "Itinéraire",
+    "website": "Site web",
+    "chip": "Un client a demandé l’itinéraire",
+    "chipText": "vers votre commerce, à l’instant",
+    "sea": "Détroit de Gibraltar",
+    "bay": "Baie de Tanger",
+    "cape": "Cap Spartel",
+    "park": "Forêt Rmilat",
+    "city": "Tanger", "spainCity": "Tarifa",
+    "west": "Mediouna",
+    "east": "Malabata",
+    "walk": "à 8 min"
   }
 }

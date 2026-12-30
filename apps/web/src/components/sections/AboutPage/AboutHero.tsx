@@ -43,7 +43,6 @@ export default function AboutHero() {
               data-index={index}
               style={{ "--node": index } as CSSProperties}
             >
-              <i>{node.letter}</i>
               <b>{node.title}</b>
               {node.text}
             </span>

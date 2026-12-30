@@ -179,11 +179,6 @@
   text-align: center;
 }
 
-.projectsBrowserNote {
-  @include text(small);
-  color: color(muted);
-}
-
 @include reduced-motion {
   .projectsBrowserChip {
     transition: none;

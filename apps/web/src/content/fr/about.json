@@ -10,15 +10,15 @@
       "message": "Bonjour Altio, je voudrais en savoir plus sur votre équipe."
     },
     "nodes": [
-      { "letter": "D", "title": "Design", "text": "Figma, avant tout code" },
-      { "letter": "E", "title": "Ingénierie", "text": "Un code propre, rapide et sur mesure" },
-      { "letter": "S", "title": "Support", "text": "De vraies personnes après la mise en ligne" }
+      { "title": "Design", "text": "Figma, avant tout code" },
+      { "title": "Ingénierie", "text": "Un code propre, rapide et sur mesure" },
+      { "title": "Support", "text": "De vraies personnes après la mise en ligne" }
     ],
     "pins": ["Basés à Tanger", "Réponses sur WhatsApp, 24h/24 et 7j/7"],
     "orbitLabel": "Design, ingénierie et support autour du symbole Altio"
   },
   "numbers": [
-    { "value": "48 à 72 h", "label": "pour un design gratuit" },
+    { "value": "48 h", "label": "pour un design gratuit" },
     { "value": "3", "label": "modifications gratuites après la mise en ligne" },
     { "value": "14 jours", "label": "en ligne avant le paiement final" },
     { "value": "24/7", "label": "réponses sur WhatsApp" }
@@ -61,7 +61,6 @@
       { "day": "Du lundi au vendredi", "time": "09:00 à 18:00" },
       { "day": "Samedi", "time": "10:00 à 14:00" },
       { "day": "WhatsApp", "time": "24h/24 et 7j/7" }
-    ],
-    "mapLabel": "Altio, Tanger"
+    ]
   }
 }

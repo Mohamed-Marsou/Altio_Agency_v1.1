@@ -2,6 +2,7 @@
 
 import clsx from "clsx";
 import {
+  ArrowUpRight,
   Check,
   Coffee,
   Flower2,
@@ -341,7 +342,6 @@ export default function DemoStage({ content, links }: { content: DemosContent; l
             </div>
           )}
         </div>
-        <p className={styles.demosHint}>{content.hint}</p>
       </div>
 
       <div key={item.id} id="demo-panel" role="tabpanel" className={styles.demosInfo}>
@@ -366,19 +366,29 @@ export default function DemoStage({ content, links }: { content: DemosContent; l
               </li>
             ))}
           </ul>
-          <div className={styles.demosActions}>
-            <Button href={links[index]!} fullWidth>
-              {content.wantCta}
-            </Button>
-            {look.live ? (
-              <Button href={look.live} variant="secondary" fullWidth>
-                {content.liveCta}
-              </Button>
-            ) : (
-              <span className={styles.demosSoon}>{content.liveSoon}</span>
-            )}
-          </div>
         </div>
+      </div>
+
+      <div className={styles.demosCta}>
+        <Button href={links[index]!} fullWidth>
+          {content.wantCta}
+        </Button>
+      </div>
+
+      <div className={styles.demosLive}>
+        {look.live ? (
+          <a className={styles.demosUrl} href={look.live} target="_blank" rel="noopener noreferrer">
+            <span className={styles.demosPulse} aria-hidden="true" />
+            <bdi key={item.id} dir="ltr">
+              {look.live.replace("https://", "")}
+            </bdi>
+            <span className={styles.demosOpen}>{content.liveCta}</span>
+            <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
+        ) : (
+          <span className={styles.demosSoon}>{content.liveSoon}</span>
+        )}
+        <p className={styles.demosHint}>{content.hint}</p>
       </div>
     </div>
   );

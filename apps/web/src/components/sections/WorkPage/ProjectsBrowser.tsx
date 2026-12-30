@@ -153,7 +153,6 @@ export default function ProjectsBrowser({ projects, content, nextHref }: Project
         </ul>
       )}
 
-      <p className={styles.projectsBrowserNote}>{content.sampleNote}</p>
     </>
   );
 }

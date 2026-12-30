@@ -10,15 +10,15 @@
       "message": "Hi Altio, I would like to know more about your team."
     },
     "nodes": [
-      { "letter": "D", "title": "Design", "text": "Figma, before any code" },
-      { "letter": "E", "title": "Engineering", "text": "Clean, fast, custom code" },
-      { "letter": "S", "title": "Support", "text": "Real people after launch" }
+      { "title": "Design", "text": "Figma, before any code" },
+      { "title": "Engineering", "text": "Clean, fast, custom code" },
+      { "title": "Support", "text": "Real people after launch" }
     ],
     "pins": ["Based in Tangier", "Answers on WhatsApp, 24/7"],
     "orbitLabel": "Design, engineering and support around the Altio mark"
   },
   "numbers": [
-    { "value": "48 to 72 h", "label": "to a free design" },
+    { "value": "48 h", "label": "to a free design" },
     { "value": "3", "label": "free changes after launch" },
     { "value": "14 days", "label": "live before the final payment" },
     { "value": "24/7", "label": "answers on WhatsApp" }
@@ -61,7 +61,6 @@
       { "day": "Monday to Friday", "time": "09:00 to 18:00" },
       { "day": "Saturday", "time": "10:00 to 14:00" },
       { "day": "WhatsApp", "time": "24/7" }
-    ],
-    "mapLabel": "Altio, Tangier"
+    ]
   }
 }

@@ -108,7 +108,6 @@ export type ServicesContent = D["services"];
 export type ServicesPageContent = D["servicesPage"];
 export type ServicesPageItem = ServicesPageContent["items"][number];
 export type ProcessContent = D["process"];
-export type WorkContent = D["work"];
 export type AboutContent = D["about"];
 export type ContactContent = D["contact"];
 // Legal pages are made of small typed blocks. Each page uses only some of the
@@ -219,9 +218,6 @@ export function getServicesPage(locale?: Locale): ServicesPageContent {
 }
 export function getProcess(locale?: Locale): ProcessContent {
   return read("process", locale);
-}
-export function getWork(locale?: Locale): WorkContent {
-  return read("work", locale);
 }
 export function getProjects(locale?: Locale): Project[] {
   const language = locale ?? getRequestLocale();

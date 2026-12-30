@@ -39,10 +39,6 @@
   @include flex(row, flex-end, center, space(3));
 }
 
-.navbarIconButton {
-  @include icon-button;
-}
-
 // CTA button: hidden on phones, shown from lg (1024px).
 .navbarCtaWrapper {
   display: none;

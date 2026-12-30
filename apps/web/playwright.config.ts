@@ -23,7 +23,6 @@ export default defineConfig({
   retries: isCI ? 1 : 0,
   reporter: isCI ? [["list"], ["html", { open: "never" }]] : [["list"]],
   use: { trace: "retain-on-failure", screenshot: "only-on-failure" },
-  snapshotPathTemplate: "{testDir}/__snapshots__/{testFilePath}/{arg}-{projectName}{ext}",
 
   projects: adminOnly
     ? [{ name: "admin", testMatch: /admin\/.*\.spec\.ts/, use: { ...devices["Desktop Chrome"], ...browser, baseURL: ADMIN_URL } }]

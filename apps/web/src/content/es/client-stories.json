@@ -1,108 +1,163 @@
 {
-  "eyebrow": "Dos puntos de partida",
-  "title": "Una web antigua, o nada en absoluto.",
-  "lead": "Así rehacemos una web anticuada y así llevamos un negocio a internet desde cero.",
-  "badge": "Proyectos de ejemplo, no de clientes",
-  "tabsLabel": "Ejemplos",
+  "eyebrow": "Del punto A al punto B",
+  "title": "De dónde partieron. Dónde están hoy.",
+  "lead": "Todo negocio parte de algún sitio. Mira cómo lo llevamos a una web que atrae clientes y es fácil de gestionar.",
+  "tabsLabel": "Historias",
   "tabs": [
     {
       "title": "Una web anticuada",
-      "text": "Un WordPress antiguo, rehecho"
+      "text": "Una inmobiliaria, rehecha"
     },
     {
-      "title": "Empezar de cero",
-      "text": "Sin logo y sin web"
+      "title": "Todavía sin web",
+      "text": "Una cafetería, en internet"
     }
   ],
   "compare": {
-    "showLabel": "Ver",
     "before": "Antes",
-    "compare": "Comparar",
     "after": "Después",
     "sizeLabel": "Tamaño de pantalla",
     "computer": "Ordenador",
     "phone": "Móvil",
     "dragLabel": "Arrastra para comparar la web antigua y la nueva",
-    "phoneNote": "La página antigua en un móvil: no se puede leer",
     "oldAlt": "Ilustración de una web inmobiliaria anticuada",
-    "newAlt": "La web rehecha, con buscador de viviendas y anuncios destacados"
+    "newAlt": "La nueva web inmobiliaria",
+    "aspectsLabel": "Qué comparar"
   },
-  "changesTitle": "Qué incluye una renovación",
-  "changes": [
+  "aspects": [
     {
-      "title": "Un diseño propio",
-      "text": "Tus colores, tipografía y fotos en lugar de una plantilla."
+      "id": "first",
+      "title": "Primera impresión",
+      "text": "Lo que se ve primero",
+      "beforeTitle": "Parece abandonada",
+      "before": [
+        "Una plantilla de hace años",
+        "Un banner que no carga",
+        "Nada que hacer después"
+      ],
+      "afterTitle": "Da confianza",
+      "after": [
+        "Un diseño propio",
+        "Fotos reales de la ciudad",
+        "El siguiente paso es claro"
+      ]
     },
     {
-      "title": "El buscador primero",
-      "text": "El visitante filtra por ciudad, presupuesto y habitaciones desde la primera pantalla."
+      "id": "search",
+      "title": "Encontrar casa",
+      "text": "Cómo se busca",
+      "beforeTitle": "Preguntar y esperar",
+      "before": [
+        "No hay buscador",
+        "Hay que enviar un correo",
+        "Y se van"
+      ],
+      "afterTitle": "En segundos",
+      "after": [
+        "Ciudad, precio y habitaciones",
+        "En la primera pantalla",
+        "Compra, alquiler o estancia"
+      ]
     },
     {
-      "title": "Lo mejor a la vista",
-      "text": "Un anuncio destacado con foto y precio antes de desplazarse."
+      "id": "listings",
+      "title": "Los anuncios",
+      "text": "Cómo se muestran",
+      "beforeTitle": "Una lista de códigos",
+      "before": [
+        "Solo referencias",
+        "Faltan fotos",
+        "Precio a consultar"
+      ],
+      "afterTitle": "Casas que se venden",
+      "after": [
+        "Foto grande y título",
+        "Precio bien visible",
+        "La mejor oferta delante"
+      ]
     },
     {
-      "title": "Un camino para propietarios",
-      "text": "Quien vende puede anunciar contigo desde la propia web."
-    },
-    {
-      "title": "Pensada para móviles",
-      "text": "El diseño se rehace para pantallas pequeñas. Compáralo en la vista móvil."
+      "id": "owners",
+      "title": "Los propietarios",
+      "text": "Cómo llegan las casas",
+      "beforeTitle": "Sin camino",
+      "before": [
+        "Hay que llamar",
+        "Se pierden datos",
+        "Faltan inmuebles"
+      ],
+      "afterTitle": "Un camino claro",
+      "after": [
+        "Un botón en cada página",
+        "La solicitud llega completa",
+        "Llegan casas nuevas"
+      ]
     }
   ],
   "rebuildCta": {
-    "label": "Renovar mi web",
+    "label": "Rehacer mi web",
     "message": "Hola Altio, mi web necesita una renovación."
   },
   "zero": {
     "steps": [
-      "Nada",
-      "Nombre y logo",
-      "Colores y letra",
-      "Web"
+      "Sin web",
+      "Carta",
+      "Web",
+      "Gestión"
     ],
-    "startTitle": "El punto de partida",
+    "startTitle": "Punto A",
     "empties": [
-      "Sin logo",
-      "Sin colores",
-      "Sin web"
+      "Sin web",
+      "Sin carta online",
+      "Difícil de encontrar"
     ],
-    "startText": "Buen café, una barra y una cola. Nada que encontrar en internet.",
-    "motto": [
-      "Pide antes.",
-      "Recoge en 8 minutos."
+    "startText": "Una cafetería que funcionaba bien, sin presencia en internet.",
+    "menuTitle": "La carta",
+    "menu": [
+      {
+        "name": "Espresso",
+        "price": "12 DH"
+      },
+      {
+        "name": "Latte frío",
+        "price": "22 DH"
+      },
+      {
+        "name": "Cruasán",
+        "price": "18 DH"
+      },
+      {
+        "name": "Zumo natural",
+        "price": "25 DH"
+      }
     ],
-    "swatches": [
-      "Tueste",
-      "Sol",
-      "Leche",
-      "Crema"
-    ],
-    "logoAlt": "El logo de halfway",
-    "siteAlt": "La web de la cafetería con pedidos en línea",
+    "manageTitle": "La gestiona el local",
+    "available": "Disponible",
+    "soldOut": "Agotado",
+    "siteAlt": "La web de la cafetería",
     "phoneAlt": "La misma web en un móvil"
   },
-  "deliveredTitle": "Todo, desde el primer boceto",
+  "deliveredTitle": "Resuelto de principio a fin",
   "delivered": [
     {
-      "title": "Un punto de partida",
-      "text": "Nos sentamos contigo y entendemos cómo funciona el negocio."
+      "title": "Trabajamos con la dirección",
+      "text": "Aprendimos cómo funciona el local cada día."
     },
     {
-      "title": "Nombre y logo",
-      "text": "Una marca que funciona en un vaso, un rótulo y un móvil."
+      "title": "La carta, online",
+      "text": "Cada producto, con su precio."
     },
     {
-      "title": "Colores, letra y tono",
-      "text": "La misma identidad en la barra y en la pantalla."
+      "title": "La web completa",
+      "text": "Hecha desde la primera página, lista para móvil."
     },
     {
-      "title": "Una web que recibe pedidos",
-      "text": "Se pide desde el móvil y se paga al recoger."
+      "title": "La gestionan ellos",
+      "text": "Cambian la carta sin llamarnos."
     }
   ],
   "startCta": {
-    "label": "Empezar de cero",
-    "message": "Hola Altio, empiezo de cero y necesito una marca y una web."
+    "label": "Crear la mía",
+    "message": "Hola Altio, todavía no tengo web y me gustaría una."
   }
 }

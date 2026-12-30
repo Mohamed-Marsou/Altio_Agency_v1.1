@@ -114,7 +114,7 @@ export default function AboutBody() {
                   ))}
                 </dl>
               </div>
-              <MapArt label={place.mapLabel} />
+              <MapArt />
             </div>
           </div>
         </section>

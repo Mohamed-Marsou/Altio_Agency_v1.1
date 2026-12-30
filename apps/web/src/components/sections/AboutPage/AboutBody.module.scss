@@ -276,7 +276,7 @@
   background: color(surface);
 
   @include mq(lg) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
     gap: space(12);
     padding: rem(40);
   }

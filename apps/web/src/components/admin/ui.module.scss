@@ -127,15 +127,6 @@
   }
 }
 
-.grid3 {
-  display: grid;
-  gap: space(3);
-
-  @include mq(md) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
 .field {
   display: flex;
   flex-direction: column;

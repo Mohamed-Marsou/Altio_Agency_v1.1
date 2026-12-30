@@ -16,27 +16,6 @@
   @include container;
 }
 
-.storiesHead {
-  @include flex(row, space-between, flex-end, space(6), wrap);
-}
-
-.storiesBadge {
-  @include flex(row, flex-start, center, space(2));
-  padding: rem(6) space(3);
-  border: 1px dashed color(warning);
-  border-radius: radius(pill);
-  color: color(muted);
-  font-size: rem(12);
-  font-weight: 600;
-
-  i {
-    width: rem(7);
-    height: rem(7);
-    border-radius: 50%;
-    background: color(warning);
-  }
-}
-
 .storiesTabs {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -62,18 +41,7 @@
     background-color var(--duration-base);
 
   @include mq(md) {
-    @include flex(row, flex-start, center, space(4));
     padding: space(4) space(6);
-  }
-
-  b {
-    color: color(muted);
-    font-family: var(--font-display-stack);
-    font-size: rem(13);
-
-    @include mq(md) {
-      font-size: rem(24);
-    }
   }
 
   strong,
@@ -111,10 +79,6 @@
   &[aria-selected="true"] {
     border-color: color(accent);
     background: color(accent-soft);
-
-    b {
-      color: color(accent);
-    }
 
     &::after {
       transform: none;
@@ -192,20 +156,183 @@
 }
 
 .storiesCta {
+  display: flex;
+  justify-content: center;
   margin-top: auto;
+  padding-top: space(2);
 
+  // Only as wide as its words, on every screen.
   a {
-    width: 100%;
+    width: auto;
+  }
+}
 
-    @include mq(sm) {
-      width: auto;
-    }
+// ---- before / after: the story across the whole width ----
+.rebuild {
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: space(3);
+  border: 1px solid color(border);
+  border-radius: radius(card);
+  background: color(page);
+
+  @include mq(md) {
+    padding: space(6);
   }
 }
 
 .compareToolbar {
-  @include flex(row, space-between, center, space(2), wrap);
-  margin-bottom: space(3);
+  @include flex(row, center, center);
+  margin-bottom: space(4);
+}
+
+// Phones: the picture, then the two lists side by side. lg+: list | picture | list.
+.rebuildStage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: space(4);
+
+  @include mq(lg) {
+    grid-template-columns: rem(190) minmax(0, 1fr) rem(190);
+    align-items: center;
+    gap: space(6);
+  }
+
+  // The picture is always old on the left and new on the right, so the two lists
+  // keep those sides in Arabic too.
+  :global([dir="rtl"]) & {
+    direction: ltr;
+
+    .side {
+      direction: rtl;
+    }
+  }
+}
+
+.rebuildScreen {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  min-width: 0;
+
+  @include mq(lg) {
+    grid-column: 2;
+  }
+}
+
+.side {
+  grid-row: 2;
+  min-width: 0;
+
+  @include mq(lg) {
+    grid-row: 1;
+  }
+
+  > span {
+    display: inline-block;
+    padding: rem(4) space(3);
+    border-radius: radius(pill);
+    color: color(white);
+    font-size: rem(12);
+    font-weight: 700;
+  }
+
+  h3 {
+    margin-top: space(3);
+    font-family: var(--font-display-stack);
+    font-size: rem(17);
+    line-height: 1.25;
+
+    @include mq(lg) {
+      font-size: rem(22);
+    }
+  }
+
+  ul {
+    @include reset-list;
+    margin-top: space(2);
+  }
+
+  li {
+    padding: space(2) 0;
+    border-top: 1px solid color(border);
+    color: color(muted);
+    font-size: rem(13);
+    line-height: 1.45;
+
+    @include mq(lg) {
+      padding: space(3) 0;
+      font-size: rem(14);
+    }
+  }
+}
+
+.sideBefore {
+  grid-column: 1;
+
+  > span {
+    background: #b0342e;
+  }
+}
+
+.sideAfter {
+  grid-column: 2;
+
+  @include mq(lg) {
+    grid-column: 3;
+  }
+
+  > span {
+    background: #097436;
+  }
+}
+
+.aspects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: space(2);
+  margin-top: space(4);
+
+  @include mq(lg) {
+    grid-template-columns: repeat(4, 1fr);
+    gap: space(3);
+    margin-top: space(6);
+  }
+
+  button {
+    @include reset-button;
+    @include focus-ring;
+    padding: space(3);
+    border: 1px solid color(border);
+    border-radius: radius(md);
+    background: color(surface);
+    text-align: start;
+    transition:
+      border-color var(--duration-base),
+      background-color var(--duration-base);
+
+    &[aria-pressed="true"] {
+      border-color: color(accent);
+      background: color(accent-soft);
+      box-shadow: inset 0 0 0 1px color(accent);
+    }
+  }
+
+  strong,
+  small {
+    display: block;
+  }
+
+  strong {
+    font-family: var(--font-display-stack);
+    font-size: rem(14);
+    line-height: 1.3;
+  }
+
+  small {
+    margin-top: rem(3);
+    color: color(muted);
+    font-size: rem(12);
+  }
 }
 
 .segmented {
@@ -239,7 +366,7 @@
 .compare {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 4 / 3.6;
   margin-inline: auto;
   overflow: hidden;
   border: 1px solid color(border);
@@ -252,7 +379,7 @@
     border-radius 0.5s;
 
   @include mq(md) {
-    aspect-ratio: 16 / 10.6;
+    aspect-ratio: 16 / 11;
   }
 
   input {
@@ -275,13 +402,13 @@
 }
 
 .compareIsPhone {
-  width: 68%;
+  width: 62%;
   aspect-ratio: 9 / 17;
   border: rem(8) solid #15171c;
   border-radius: rem(34);
 
   @include mq(md) {
-    width: 44%;
+    width: 40%;
     aspect-ratio: 9 / 17;
   }
 }
@@ -343,11 +470,17 @@
   overflow: hidden;
 }
 
+// The new site is one tall screenshot: it is zoomed and moved to the part being
+// compared (--x and --y are shares of the picture's own size).
 .compareAfter img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
+  display: block;
+  width: calc(var(--zoom) * 100%);
+  max-width: none;
+  height: auto;
+  transform: translate(calc(var(--x) * -100%), calc(var(--y) * -100%));
+  transition:
+    width 0.7s var(--ease-out),
+    transform 0.7s var(--ease-out);
 }
 
 .compareBefore {
@@ -395,27 +528,6 @@
     box-shadow: shadow(float);
     transform: translate(-50%, -50%);
   }
-}
-
-.compareTag {
-  position: absolute;
-  bottom: space(3);
-  z-index: 3;
-  padding: rem(5) space(3);
-  border-radius: radius(pill);
-  color: #fff;
-  font-size: rem(12);
-  font-weight: 700;
-}
-
-.compareTagBefore {
-  left: space(3);
-  background: #b0342e;
-}
-
-.compareTagAfter {
-  right: space(3);
-  background: #097436;
 }
 
 .compareSpot {
@@ -509,7 +621,7 @@
   height: 210px;
   border: 4px solid #fff;
   background: #aaa79c;
-  color: #444;
+  color: #333;
   font: 14px / 210px Arial, sans-serif;
   text-align: center;
 }
@@ -542,68 +654,46 @@
   }
 
   i {
-    color: #666;
+    color: #555;
     font-size: 13px;
   }
 }
 
-// ---- list of changes ----
-.changes {
-  display: grid;
-  gap: space(2);
-}
+// ---- the other old pages (same 800 x 620 drawing) ----
+.oldPage {
+  top: 176px;
+  left: 40px;
+  width: 720px;
+  font-size: 16px;
+  line-height: 1.6;
 
-.change {
-  @include reset-button;
-  @include focus-ring;
-  display: grid;
-  grid-template-columns: rem(30) 1fr;
-  gap: space(3);
-  padding: space(3);
-  border: 1px solid transparent;
-  border-radius: radius(md);
-  text-align: start;
-
-  b {
-    @include flex-center;
-    width: rem(30);
-    height: rem(30);
-    border-radius: radius(sm);
-    background: color(surface-2);
-    font-size: rem(13);
+  h4 {
+    margin-bottom: 14px;
+    font-size: 22px;
   }
 
-  strong,
-  small {
+  u {
+    color: #1a0dab;
+  }
+
+  table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    font: 14px / 2.4 Arial, sans-serif;
+  }
+
+  td {
+    padding: 0 10px;
+    border: 1px solid #888;
+    background: #efede6;
+  }
+
+  em {
     display: block;
-  }
-
-  strong {
-    font-size: rem(15);
-    line-height: rem(30);
-  }
-
-  small {
-    max-height: 0;
-    overflow: hidden;
-    color: color(muted);
-    font-size: rem(14);
-    line-height: 1.5;
-    transition: max-height 0.4s var(--ease-out);
-  }
-
-  &[aria-pressed="true"] {
-    border-color: color(border);
-    background: color(page);
-
-    b {
-      background: color(accent);
-      color: color(on-accent);
-    }
-
-    small {
-      max-height: rem(110);
-    }
+    margin-top: 14px;
+    color: #b00;
+    font-style: normal;
   }
 }
 
@@ -689,146 +779,72 @@
   }
 }
 
-.zeroLogoScene {
+.zeroMenuScene {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3cqw;
-
-  svg {
-    width: 27cqw;
-    height: 27cqw;
-    overflow: visible;
-  }
+  background: linear-gradient(150deg, #3a2a1f, #1c1612);
 }
 
-.zeroWord {
-  display: flex;
-  font-family: var(--font-display-stack);
-  font-size: 9cqw;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1;
+.zeroMenu {
+  width: 58%;
+  padding: 4cqw;
+  border-radius: 3cqw;
+  background: #fffaf2;
+  box-shadow: 0 4cqw 8cqw -3cqw rgb(0 0 0 / 60%);
+  font-size: max(2.3cqw, #{rem(12)});
 
-  .zeroSceneIsOn & span {
-    animation: storyRise 0.6s var(--ease-out) backwards;
-    animation-delay: calc(1.1s + var(--i) * 0.06s);
-  }
-}
-
-.markGuide {
-  fill: none;
-  stroke: rgb(28 22 18 / 18%);
-  stroke-width: 0.3;
-  stroke-dasharray: 1.5 1.5;
-}
-
-.markRing {
-  stroke-dasharray: 114;
-
-  .zeroSceneIsOn & {
-    animation: storyDraw 1.1s ease backwards;
-  }
-}
-
-.markHalf {
-  transform-origin: 32px 32px;
-
-  .zeroSceneIsOn & {
-    animation: storyWipe 0.8s 0.9s var(--ease-out) backwards;
-  }
-}
-
-.markFill {
-  .zeroSceneIsOn & {
-    animation: storyFade 0.6s 0.7s backwards;
-  }
-}
-
-.zeroSwatch {
-  position: absolute;
-  top: 8%;
-  left: calc(7% + var(--i) * 22%);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  width: 19%;
-  height: 48%;
-  padding: 1.6cqw;
-  border-radius: 2.4cqw;
-  box-shadow: 0 2cqw 4cqw -2cqw rgb(28 22 18 / 35%);
-  font-size: max(1.9cqw, #{rem(9)});
-  font-weight: 700;
-
-  .zeroSceneIsOn & {
-    animation: storyFan 0.8s var(--ease-out) backwards;
-    animation-delay: calc(var(--i) * 0.12s);
-  }
-}
-
-.zeroType {
-  position: absolute;
-  bottom: 8%;
-  left: 7%;
-  width: 50%;
-
-  b,
-  span {
-    display: block;
+  h4 {
+    margin-bottom: 1.6cqw;
     font-family: var(--font-display-stack);
+    font-size: 4.4cqw;
+  }
+
+  div {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.7cqw 0;
+    border-top: 1px dashed rgb(28 22 18 / 25%);
+    font-weight: 700;
+
+    .zeroSceneIsOn & {
+      animation: storyRise 0.6s var(--ease-out) backwards;
+      animation-delay: calc(0.2s + var(--i) * 0.14s);
+    }
   }
 
   b {
-    font-size: 9cqw;
-    line-height: 1;
-  }
-
-  span {
-    margin-top: 1.4cqw;
-    font-size: 3cqw;
-    font-weight: 700;
-    line-height: 1.3;
-    text-align: left;
+    color: #9a5416;
+    white-space: nowrap;
   }
 }
 
-.zeroCup {
-  @include flex-center;
-  position: absolute;
-  right: 12%;
-  bottom: 6%;
-  width: 19%;
-  aspect-ratio: 3 / 3.7;
-  background: #fff;
-  clip-path: polygon(0 8%, 100% 8%, 86% 100%, 14% 100%);
+// The shop's own menu manager: each item with an on / off switch.
+.zeroManage {
+  i {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.4cqw;
+    font-size: 0.85em;
+    font-style: normal;
+    color: #097436;
 
-  &::before {
-    content: "";
-    position: absolute;
-    inset: 40% 0 22%;
-    background: #f2b233;
+    &::after {
+      content: "";
+      width: 6.4cqw;
+      height: 3.4cqw;
+      border-radius: 99px;
+      background: radial-gradient(circle at calc(100% - 1.7cqw) 50%, #fff 1.3cqw, transparent 1.35cqw) #097436;
+    }
   }
 
-  svg {
-    position: relative;
-    width: 46%;
+  .isSoldOut i {
+    color: #8a8178;
+
+    &::after {
+      background: radial-gradient(circle at 1.7cqw 50%, #fff 1.3cqw, transparent 1.35cqw) #b9b0a6;
+    }
   }
-}
-
-.zeroLid {
-  position: absolute;
-  right: 11%;
-  bottom: calc(6% + 19cqw * 1.13);
-  width: 21%;
-  height: 3cqw;
-  border-radius: 1cqw 1cqw 0.3cqw 0.3cqw;
-  background: #1c1612;
-}
-
-.zeroSceneIsOn .zeroCup,
-.zeroSceneIsOn .zeroLid {
-  animation: storyRise 0.8s 0.5s var(--ease-out) backwards;
 }
 
 .zeroSiteScene {
@@ -895,9 +911,14 @@
   gap: space(2);
   margin-top: space(3);
 
+  // A column from the top, so the bars stay level when a name takes two lines.
   button {
     @include reset-button;
     @include focus-ring;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
     padding: space(2) rem(2);
     color: color(muted);
     font-size: rem(12);
@@ -942,11 +963,19 @@
   @include reset-list;
 
   li {
+    border-bottom: 1px solid color(border);
+  }
+
+  button {
+    @include reset-button;
+    @include focus-ring;
     display: grid;
     grid-template-columns: rem(30) 1fr;
+    align-items: start;
     gap: space(3);
+    width: 100%;
     padding: space(3) 0;
-    border-bottom: 1px solid color(border);
+    text-align: start;
 
     > b {
       @include flex-center;
@@ -955,6 +984,16 @@
       border: 2px solid color(border);
       border-radius: 50%;
       color: transparent;
+      transition: transform var(--duration-base);
+    }
+
+    &:hover > b {
+      transform: scale(1.12);
+    }
+
+    &:hover strong,
+    &[aria-current="step"] strong {
+      color: color(accent);
     }
   }
 
@@ -973,7 +1012,7 @@
     line-height: 1.45;
   }
 
-  .deliveredIsDone > b {
+  .deliveredIsDone > button > b {
     border-color: color(success);
     background: color(success);
     color: color(surface);
@@ -996,32 +1035,6 @@
   from {
     opacity: 0;
     transform: translateY(8%) scale(0.96);
-  }
-}
-
-@keyframes storyFade {
-  from {
-    opacity: 0;
-  }
-}
-
-@keyframes storyDraw {
-  from {
-    stroke-dashoffset: 114;
-  }
-}
-
-@keyframes storyWipe {
-  from {
-    opacity: 0;
-    transform: rotate(-180deg);
-  }
-}
-
-@keyframes storyFan {
-  from {
-    opacity: 0;
-    transform: translateY(30%) rotate(-10deg);
   }
 }
 

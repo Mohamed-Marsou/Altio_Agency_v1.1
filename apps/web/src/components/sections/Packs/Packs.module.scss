@@ -2,10 +2,9 @@
 
 // =============================================================================
 // PACKS SECTION  (mobile first)
-// Phone:  the four cards sit in one row you swipe sideways (scroll-snap), the next
-//         card peeks in from the right as a hint (PacksSwipe also plays a small
-//         "swipe me" animation when nobody touches the row).
-// md:     2 x 2 grid  |  lg: 4 in a row.
+// Phone and tablet: the four cards sit in one row you swipe sideways (scroll-snap).
+//         It opens with the featured card in the middle (PacksSwipe).
+// lg:     4 in a row.
 // The "featured" card (Custom, the most used) is highlighted with a blue border
 // and glow. Hover on a card: it lifts. Hover on the featured card ALSO: a
 // outline draws itself around the card (the "Most used pack" badge is always shown).
@@ -28,7 +27,7 @@
 }
 
 // Swipe row on phones. The negative margin lets the row run edge to edge while
-// the first card still lines up with the page text (padding = the gutter).
+// the end cards still line up with the page text (padding = the gutter).
 // The extra top padding is room for the badge that slides out above a card.
 .packsList {
   @include reset-list;
@@ -38,22 +37,17 @@
   padding: rem(48) var(--gutter) space(6);
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-padding-inline: var(--gutter);
   scrollbar-width: none;
 
   &::-webkit-scrollbar {
     display: none;
   }
 
-  @include mq(md) {
+  @include mq(lg) {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
     margin-inline: 0;
     padding: rem(48) 0 0;
     overflow: visible;
-  }
-
-  @include mq(lg) {
     grid-template-columns: repeat(4, 1fr);
     gap: space(6);
   }
@@ -64,10 +58,10 @@
   position: relative;
   display: flex;
   flex: 0 0 min(82%, #{rem(320)});
-  scroll-snap-align: start;
+  scroll-snap-align: center;
   transition: transform 0.5s var(--ease-out);
 
-  @include mq(md) {
+  @include mq(lg) {
     flex: none;
   }
 

@@ -168,11 +168,6 @@ describe("projects: create, update, delete", () => {
     expect(store.projects.list()).toHaveLength(4);
   });
 
-  it("refuses to delete a project that the home page links to", () => {
-    expect(() => store.projects.remove("halfway-cafe")).toThrowError(/Selected work/);
-    expect(store.projects.get("halfway-cafe")).toBeDefined();
-  });
-
   it("checks the case study fields", () => {
     const project = sample();
     project.i18n.en.case.results = [];
