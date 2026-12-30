@@ -20,7 +20,7 @@ export default function AboutHero() {
           </h1>
           <p className={styles.aboutHeroLead}>{hero.lead}</p>
           <MorphButton
-            href={getWhatsAppUrl(hero.cta.message)}
+            href={getWhatsAppUrl(hero.cta.message, "about-top")}
             label={hero.cta.label}
             hoverLabel={hero.cta.hoverLabel}
             size="large"

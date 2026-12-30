@@ -18,7 +18,7 @@ export default function Faq() {
             {faq.subtitle}{" "}
             <a
               className={styles.faqHelpLink}
-              href={getWhatsAppUrl(faq.linkMessage)}
+              href={getWhatsAppUrl(faq.linkMessage, "faq")}
               target="_blank"
               rel="noopener noreferrer"
             >

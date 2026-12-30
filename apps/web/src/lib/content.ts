@@ -14,6 +14,7 @@ import { readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { dictionaries, type Dictionary } from "@/content";
 import sharedSite from "@/content/shared/site.json";
+import { primaryEmail, primaryPhone, whatsappLink } from "./contacts";
 import mediaJson from "@/content/shared/media.json";
 import shotsJson from "@/content/shared/project-shots.json";
 import { type Locale } from "./i18n";
@@ -156,8 +157,8 @@ export type SeoContent = D["seo"];
 
 // ---- {{token}} replacement -------------------------------------------------
 const TOKENS: Record<string, string> = {
-  email: sharedSite.email,
-  phone: sharedSite.phoneDisplay,
+  email: primaryEmail.address,
+  phone: primaryPhone.display,
   domain: sharedSite.domain,
   city: sharedSite.city,
 };
@@ -290,6 +291,6 @@ export function getSite(): SharedSite {
 
 // Builds a WhatsApp link that opens a chat with our number and a ready-made
 // first message:  getWhatsAppUrl("Hello")  ->  https://wa.me/2126...?text=Hello
-export function getWhatsAppUrl(message: string): string {
-  return `https://wa.me/${sharedSite.whatsappNumber}?text=${encodeURIComponent(message)}`;
+export function getWhatsAppUrl(message: string, ref: string): string {
+  return whatsappLink(message, ref);
 }

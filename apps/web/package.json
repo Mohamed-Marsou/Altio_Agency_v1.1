@@ -20,6 +20,7 @@
     "seo:lint": "node scripts/seo-lint.mjs",
     "optimize:images": "node scripts/optimize-images.mjs",
     "build:release": "npm run check:release && node scripts/optimize-images.mjs --check && npm run build:export && npm run seo:lint",
+    "contacts": "node scripts/contacts.mjs",
     "smoke": "node scripts/smoke.mjs",
     "check": "npm run lint && npm run typecheck && npm run test && npm run build:export && npm run seo:lint",
     "og": "node scripts/generate-og.mjs",

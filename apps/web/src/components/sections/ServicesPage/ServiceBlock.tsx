@@ -57,7 +57,7 @@ export default function ServiceBlock({ item, index }: ServiceBlockProps) {
 
           {/* The catchy CTA: blue, wiped by the green WhatsApp button on hover */}
           <MorphButton
-            href={getWhatsAppUrl(item.cta.message)}
+            href={getWhatsAppUrl(item.cta.message, `service-${item.id}`)}
             label={item.cta.label}
             hoverLabel={item.cta.hoverLabel}
             size="large"

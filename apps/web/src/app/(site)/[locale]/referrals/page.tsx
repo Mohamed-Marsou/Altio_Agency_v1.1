@@ -8,7 +8,7 @@ import Navbar from "@/components/layout/Navbar/Navbar";
 import CtaBand from "@/components/sections/CtaBand/CtaBand";
 import ReferralsSections from "@/components/sections/ReferralsPage/ReferralsSections";
 import Reveal from "@/components/ui/Reveal/Reveal";
-import { getSite } from "@/lib/content";
+import { primaryPhone } from "@/lib/contacts";
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
   const { locale } = await params;
@@ -24,7 +24,7 @@ export default async function ReferralsPage({ params }: LocaleParams) {
       <PageSchema locale={locale as Locale} path="/referrals/" pageKey="referrals" />
       <Navbar currentPath="/referrals/" />
       <main>
-        <ReferralsSections whatsappNumber={getSite().whatsappNumber} />
+        <ReferralsSections whatsappNumber={primaryPhone.number} />
         <Reveal>
           <CtaBand />
         </Reveal>

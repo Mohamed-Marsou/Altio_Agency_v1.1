@@ -15,8 +15,8 @@ export default function ClientStories() {
         <SectionHeading eyebrow={content.eyebrow} title={content.title} subtitle={content.lead} />
         <StoriesCarousel
           content={content}
-          rebuildHref={getWhatsAppUrl(content.rebuildCta.message)}
-          startHref={getWhatsAppUrl(content.startCta.message)}
+          rebuildHref={getWhatsAppUrl(content.rebuildCta.message, "stories-rebuild")}
+          startHref={getWhatsAppUrl(content.startCta.message, "stories-new-website")}
         />
       </div>
     </section>

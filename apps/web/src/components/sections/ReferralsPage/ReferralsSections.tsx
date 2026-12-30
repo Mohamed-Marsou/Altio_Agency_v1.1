@@ -23,7 +23,7 @@ export default function ReferralsSections({ whatsappNumber }: { whatsappNumber: 
             <p className={styles.referralsLead}>{hero.lead}</p>
             <div className={styles.referralsActions}>
               <MorphButton
-                href={getWhatsAppUrl(hero.primary.message)}
+                href={getWhatsAppUrl(hero.primary.message, "referrals-top")}
                 label={hero.primary.label}
                 hoverLabel={hero.primary.hoverLabel}
                 size="large"

@@ -45,7 +45,7 @@ export default function NotFound() {
                   {content.home}
                 </Link>
                 <MorphButton
-                  href={getWhatsAppUrl(content.whatsapp.message)}
+                  href={getWhatsAppUrl(content.whatsapp.message, "page-not-found")}
                   label={content.whatsapp.label}
                   hoverLabel="Send us a message"
                   size="large"

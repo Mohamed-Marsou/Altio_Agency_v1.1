@@ -19,7 +19,7 @@ export default function ServicesHero() {
           </h1>
           <p className={styles.servicesHeroLead}>{hero.lead}</p>
           <MorphButton
-            href={getWhatsAppUrl(hero.cta.message)}
+            href={getWhatsAppUrl(hero.cta.message, "services-top")}
             label={hero.cta.label}
             hoverLabel={hero.cta.hoverLabel}
             size="large"

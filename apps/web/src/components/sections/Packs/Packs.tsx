@@ -52,7 +52,7 @@ export default function Packs() {
 
                 {pack.featured ? (
                   <MorphButton
-                    href={getWhatsAppUrl(pack.message)}
+                    href={getWhatsAppUrl(pack.message, `pack-${pack.id}`)}
                     label={packs.ctaLabel}
                     hoverLabel={packs.hoverLabel}
                     fullWidth
@@ -60,7 +60,7 @@ export default function Packs() {
                   />
                 ) : (
                   <Button
-                    href={getWhatsAppUrl(pack.message)}
+                    href={getWhatsAppUrl(pack.message, `pack-${pack.id}`)}
                     variant="secondary"
                     fullWidth
                     className={styles.packsCardButton}

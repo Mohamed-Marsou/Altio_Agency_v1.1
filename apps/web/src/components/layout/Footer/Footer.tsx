@@ -1,4 +1,5 @@
 import Link from "@/components/ui/LocaleLink/LocaleLink";
+import { emailLink } from "@/lib/contacts";
 import { getFooter, getWhatsAppUrl } from "@/lib/content";
 import Button from "@/components/ui/Button/Button";
 import Logo from "@/components/ui/Logo/Logo";
@@ -16,7 +17,7 @@ export default function Footer() {
           <div className={styles.footerBrand}>
             <Logo label={footer.logoLabel} />
             <p className={styles.footerDescription}>{footer.description}</p>
-            <Button href={getWhatsAppUrl(footer.ctaMessage)}>{footer.ctaLabel}</Button>
+            <Button href={getWhatsAppUrl(footer.ctaMessage, "footer")}>{footer.ctaLabel}</Button>
           </div>
 
           {footer.columns.map((column) => (
@@ -41,7 +42,7 @@ export default function Footer() {
               <li>
                 <a
                   className={styles.footerLink}
-                  href={getWhatsAppUrl(footer.ctaMessage)}
+                  href={getWhatsAppUrl(footer.ctaMessage, "footer")}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -49,7 +50,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a className={styles.footerLink} href={`mailto:${footer.contact.email}`}>
+                <a className={styles.footerLink} href={emailLink(footer.ctaLabel, footer.ctaMessage, "footer-email")}>
                   {footer.contact.email}
                 </a>
               </li>

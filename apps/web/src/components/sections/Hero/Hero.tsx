@@ -22,7 +22,7 @@ export default function Hero() {
     name: slide.name,
     title: slide.title,
     lead: slide.lead,
-    cta: <MorphButton href={getWhatsAppUrl(slide.message)} label={slide.cta} hoverLabel={slide.hoverLabel} size="large" />,
+    cta: <MorphButton href={getWhatsAppUrl(slide.message, `home-top-${slide.id}`)} label={slide.cta} hoverLabel={slide.hoverLabel} size="large" />,
     art: arts[i],
   }));
 

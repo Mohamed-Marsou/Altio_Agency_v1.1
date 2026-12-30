@@ -9,7 +9,8 @@ import ContactForm from "@/components/sections/ContactPage/ContactForm";
 import ContactMethods from "@/components/sections/ContactPage/ContactMethods";
 import ContactSteps from "@/components/sections/ContactPage/ContactSteps";
 import Reveal from "@/components/ui/Reveal/Reveal";
-import { getContact, getSite } from "@/lib/content";
+import { getContact } from "@/lib/content";
+import { primaryPhone } from "@/lib/contacts";
 import styles from "./contact.module.scss";
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
@@ -23,7 +24,7 @@ export default async function ContactPage({ params }: LocaleParams) {
   const { locale } = await params;
   setRequestLocale(locale as Locale);
   const { hero, form } = getContact();
-  const { whatsappNumber } = getSite();
+  const whatsappNumber = primaryPhone.number;
 
   return (
     <>

@@ -2,7 +2,7 @@
 
 import clsx from "clsx";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
-import site from "@/content/shared/site.json";
+import { primaryEmail, withRef } from "@/lib/contacts";
 import type { ContactContent } from "@/lib/content";
 import { contactSchema, fieldErrors } from "@/lib/forms/schemas";
 import { HONEYPOT_FIELD, checkSpam, getSessionStorage, readRecent, recordSend } from "@/lib/forms/spam";
@@ -92,7 +92,7 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
       .filter(Boolean)
       .join("\n");
 
-    const context: SubmitContext = { whatsappNumber, email: site.email, subject: form.emailSubject, message };
+    const context: SubmitContext = { whatsappNumber, email: primaryEmail.address, subject: form.emailSubject, message: withRef(message, showMessage ? "contact-form" : "free-design-form") };
     const result: SubmitResult = hasApi
       ? await submitLead(
           {
@@ -112,7 +112,9 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
       if (opened) opened.opener = null;
       setStatus({ kind: "sent", whatsappUrl: result.url, emailUrl: result.emailUrl });
     } else {
-      setStatus({ kind: "sent", whatsappUrl: `https://wa.me/${whatsappNumber}`, emailUrl: `mailto:${site.email}` });
+      // The server has it: these links are only there to chat as well.
+      const links = whatsappSubmission(context);
+      if (links.channel === "whatsapp") setStatus({ kind: "sent", whatsappUrl: links.url, emailUrl: links.emailUrl });
     }
     formElement.reset();
     setNeed("");

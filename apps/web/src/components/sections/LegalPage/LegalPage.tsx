@@ -103,7 +103,7 @@ export default function LegalPage({ doc }: { doc: LegalDoc }) {
 
           <div className={styles.legalAsk}>
             <h3>{doc.ask.title}</h3>
-            <Button href={getWhatsAppUrl(doc.ask.message)} variant="primary">
+            <Button href={getWhatsAppUrl(doc.ask.message, "legal-page")} variant="primary">
               {doc.ask.cta}
             </Button>
           </div>

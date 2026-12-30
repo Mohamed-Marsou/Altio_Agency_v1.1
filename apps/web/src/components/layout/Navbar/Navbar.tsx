@@ -42,7 +42,7 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
 
           <div className={styles.navbarCtaWrapper}>
             <MorphButton
-              href={getWhatsAppUrl(cta.message)}
+              href={getWhatsAppUrl(cta.message, "menu")}
               label={cta.label}
               hoverLabel={cta.hoverLabel}
             />
@@ -53,7 +53,7 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
             links={links}
             currentPath={currentPath}
             languages={languages}
-            ctaHref={getWhatsAppUrl(cta.message)}
+            ctaHref={getWhatsAppUrl(cta.message, "menu")}
             ctaLabel={cta.label}
             ctaHoverLabel={cta.hoverLabel}
             openLabel={labels.openMenu}
