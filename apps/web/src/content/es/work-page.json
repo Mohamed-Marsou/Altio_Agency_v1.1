@@ -7,23 +7,21 @@
   },
   "filters": {
     "typeLabel": "Filtrar por tipo",
-    "statusLabel": "Filtrar por estado",
     "all": "Todos",
     "websites": "Webs",
     "stores": "Tiendas online",
     "apps": "Apps web",
     "managed": "Gestionado",
     "live": "En línea",
-    "private": "Proyectos privados"
+    "liveOnly": "Solo en línea"
   },
-  "featuredTag": "Destacado",
-  "allProjects": "Todos los proyectos",
+  "allProjects": "Nuestras demos",
   "noResults": "Ningún proyecto coincide aún con este filtro.",
   "labels": {
     "live": "En línea",
-    "privateBuild": "Proyecto privado",
-    "privatePreview": "vista previa solo para el cliente",
-    "privateNoLink": "Proyecto privado, sin enlace público",
+    "privateBuild": "Demo",
+    "privatePreview": "vista previa de la demo",
+    "privateNoLink": "Demo, sin enlace público aún",
     "viewCase": "Ver caso de estudio →",
     "readCase": "Leer el caso de estudio →",
     "visit": "Visitar",
@@ -74,7 +72,7 @@
       "counter": "{{n}} de {{total}}",
       "hint": "Haz clic en la pantalla para ampliar. Desplázate para explorar.",
       "liveSite": "Web publicada",
-      "privateNote": "Este proyecto es privado, así que solo estas pantallas son públicas.",
+      "privateNote": "Es una demo sin enlace público todavía, así que solo se muestran estas pantallas.",
       "soonLead": "Pantallas de la página de lanzamiento. Ábrelas para ampliar y desplazarte.",
       "soonNote": "Dima aún no está publicada, así que no hay enlace público."
     },
@@ -83,5 +81,50 @@
       "resultsKicker": "El plan",
       "resultsTitle": "Lo que trae la primera versión"
     }
-  }
+  },
+  "real": {
+    "listLabel": "Elegir un proyecto de cliente",
+    "badge": "Proyecto real de cliente",
+    "facts": {
+      "client": "Negocio",
+      "work": "Qué hicimos",
+      "since": "En línea desde"
+    },
+    "visit": "Visitar la web",
+    "soon": "Enlace próximamente",
+    "picture": "Captura próximamente",
+    "items": [
+      {
+        "name": "Espace Jannat",
+        "title": "Espace Jannat: web, carta y panel de gestión",
+        "text": "Un local de zumos y comida sin presencia en internet. Creamos su web y su carta, con un back-end real para que el equipo la gestione: precios, fotos, platos agotados y cuentas.",
+        "client": "Bar de zumos y restaurante, Tánger",
+        "work": "Web, back-end y panel",
+        "since": "2026",
+        "url": "restaurant-jannat-demo.vercel.app",
+        "image": "/stories/jannat-card.webp",
+        "slug": "espace-jannat",
+        "features": [
+          "Back-end real",
+          "Gestión de la carta",
+          "Cuentas del equipo",
+          "Acceso en dos pasos"
+        ]
+      },
+      {
+        "name": "Proyecto de cliente (provisional)",
+        "title": "Provisional: aquí irá el proyecto del cliente",
+        "text": "Una historia corta y clara de lo que el negocio necesitaba y lo que construimos.",
+        "client": "Tipo de negocio",
+        "work": "Web y más",
+        "since": "Mes y año",
+        "url": "",
+        "slug": "",
+        "image": "",
+        "features": []
+      }
+    ],
+    "caseLink": "Ver el caso"
+  },
+  "demosLead": "Webs que diseñamos y construimos para mostrar cómo podría ser la tuya."
 }

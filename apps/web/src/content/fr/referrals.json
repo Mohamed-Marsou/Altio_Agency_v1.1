@@ -111,7 +111,7 @@
       "Je ne sais pas encore"
     ],
     "submit": "Envoyer sur WhatsApp",
-    "note": "Cela ouvre WhatsApp avec vos réponses déjà remplies, prêtes à être envoyées.",
+    "note": "Cela ouvre WhatsApp avec vos réponses déjà remplies, prêtes à être envoyées. Vos réponses sont aussi enregistrées pour que nous puissions répondre.",
     "promises": [
       "Elle a accepté d’être contactée",
       "Nous ne partageons jamais les coordonnées"
@@ -125,11 +125,9 @@
       "rateLimit": "Vous avez déjà envoyé plusieurs messages. Patientez quelques minutes ou écrivez-nous sur WhatsApp."
     },
     "messageTemplate": {
-      "intro": "Bonjour Altio, je souhaite parrainer quelqu’un.",
-      "yourName": "Mon nom",
-      "theirName": "Je parraine",
-      "theirPhone": "Son WhatsApp",
-      "reward": "Récompense souhaitée"
+      "hello": "Bonjour, je m’appelle {name}",
+      "their": ", je souhaite parrainer {theirName}",
+      "reward": ", et la récompense que je préfère : {reward}"
     },
     "emailFallback": "Vous préférez l’e-mail ? Envoyez-le par e-mail",
     "openWhatsapp": "WhatsApp ne s’est pas ouvert ? Touchez ici",

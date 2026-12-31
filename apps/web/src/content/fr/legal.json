@@ -21,12 +21,12 @@
         { "type": "p", "text": "Naviguer sur ce site ne nous envoie aucune donnée personnelle. Nous n’utilisons ni outil d’analyse, ni publicité, ni outil de suivi. Votre appareil ne conserve pour nous que deux réglages, décrits dans la section sur les cookies." }
       ] },
       { "id": "contact", "title": "Quand vous nous contactez", "blocks": [
-        { "type": "p", "text": "Les formulaires de contact et de design gratuit ouvrent WhatsApp avec vos réponses préremplies. Rien n’est enregistré de notre côté tant que vous n’appuyez pas sur envoyer dans WhatsApp. Quand vous le faites, nous recevons votre nom, votre numéro et les détails que vous avez écrits, et nous les utilisons uniquement pour :" },
+        { "type": "p", "text": "Les formulaires de contact, de design gratuit et de parrainage ouvrent WhatsApp avec vos réponses. Quand vous appuyez sur envoyer dans un formulaire, même incomplet, nous en gardons aussi une copie dans un tableau Google privé, pour pouvoir vous répondre. Nous l’utilisons seulement pour :" },
         { "type": "ul", "items": ["répondre à votre message et préparer votre design gratuit ;", "vous envoyer un devis, si vous en demandez un ;", "gérer votre projet, si vous devenez client."] }
       ] },
       { "id": "cookies", "title": "Cookies et stockage du navigateur", "blocks": [
-        { "type": "p", "text": "Nous n’utilisons pas de cookies de suivi. Nous enregistrons deux petites préférences dans votre navigateur, pour que le site s’en souvienne lors de votre prochaine visite :" },
-        { "type": "table", "head": ["Nom", "Utilité", "Durée"], "rows": [["altio-theme", "Mémorise le mode clair ou sombre", "Jusqu’à ce que vous l’effaciez"], ["altio-locale", "Mémorise votre langue", "Jusqu’à ce que vous l’effaciez"]] },
+        { "type": "p", "text": "Nous n’utilisons pas de cookies de suivi. Votre navigateur garde deux préférences, et conserve un formulaire envoyé jusqu’à son enregistrement :" },
+        { "type": "table", "head": ["Nom", "Utilité", "Durée"], "rows": [["altio-theme", "Mémorise le mode clair ou sombre", "Jusqu’à ce que vous l’effaciez"], ["altio-locale", "Mémorise votre langue", "Jusqu’à ce que vous l’effaciez"], ["altio-outbox", "Conserve un formulaire envoyé jusqu’à son enregistrement", "Supprimé après enregistrement, 7 jours au plus"]] },
         { "type": "p", "text": "Ce sont des préférences fonctionnelles, pas des données personnelles, elles ne nécessitent donc pas de bandeau de consentement. Si nous ajoutons des outils d’analyse plus tard, nous mettrons d’abord cette page à jour et demanderons votre consentement lorsque c’est requis." }
       ] },
       { "id": "services", "title": "Autres services que nous utilisons", "blocks": [

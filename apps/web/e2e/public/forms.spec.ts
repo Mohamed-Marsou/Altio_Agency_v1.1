@@ -46,24 +46,15 @@ test("the WhatsApp message is written in Arabic on the Arabic site", async ({ pa
   await page.getByRole("button", { name: "أرسل واحصل على تصميمي المجاني" }).click();
   const url = (await popup).url();
   const message = decodeURIComponent(url.split("text=")[1] ?? "");
-  expect(message).toContain("مرحباً Altio");
+  expect(message).toContain("مرحباً، اسمي");
   expect(message).toContain("سارة بنعلي");
   await expect(page.getByText("تم فتح واتساب ومعه رسالتك. اضغط على إرسال هناك لتنتهي.")).toBeVisible();
   await expect(page.getByRole("link", { name: "لم يُفتح واتساب؟ اضغط هنا" })).toBeVisible();
 });
 
-test("a robot that fills the hidden field is ignored", async ({ page }) => {
+test("the form has no hidden trap that autofill could fill", async ({ page }) => {
   await open(page, "/en/contact/");
-  await page.getByLabel("Your name").fill("Bot");
-  await page.getByLabel("WhatsApp number").fill("0612345678");
-  await page.getByRole("button", { name: "Business website" }).click();
-  await page.locator('input[name="company_site"]').fill("http://spam.example", { force: true });
-  await waitForFillTime(page);
-  let opened = false;
-  page.context().on("page", () => (opened = true));
-  await page.getByRole("button", { name: "Send and get my free design" }).click();
-  await page.waitForTimeout(500);
-  expect(opened).toBe(false);
+  await expect(page.locator('input[name="company_site"]')).toHaveCount(0);
 });
 
 test("the referral form works too", async ({ page }) => {

@@ -96,7 +96,8 @@
   ],
   "rebuildCta": {
     "label": "Rehacer mi web",
-    "message": "Hola Altio, mi web necesita una renovación."
+    "message": "Hola Altio, mi web necesita una renovación.",
+    "hoverLabel": "Hablemos ahora"
   },
   "zero": {
     "steps": [
@@ -111,31 +112,30 @@
       "Sin carta online",
       "Difícil de encontrar"
     ],
-    "startText": "Una cafetería que funcionaba bien, sin presencia en internet.",
+    "startText": "Espace Jannat, en Tánger, funcionaba bien, sin presencia en internet.",
     "menuTitle": "La carta",
     "menu": [
       {
-        "name": "Espresso",
-        "price": "12 DH"
+        "name": "Zumo de naranja",
+        "price": "15 DH"
       },
       {
-        "name": "Latte frío",
-        "price": "22 DH"
+        "name": "Zumo de plátano",
+        "price": "18 DH"
       },
       {
-        "name": "Cruasán",
+        "name": "Zumo de zanahoria",
         "price": "18 DH"
       },
       {
         "name": "Zumo natural",
-        "price": "25 DH"
+        "price": "20 DH"
       }
     ],
-    "manageTitle": "La gestiona el local",
-    "available": "Disponible",
-    "soldOut": "Agotado",
-    "siteAlt": "La web de la cafetería",
-    "phoneAlt": "La misma web en un móvil"
+    "manageTitle": "Panel real",
+    "siteAlt": "La web de Espace Jannat",
+    "phoneAlt": "Espace Jannat en un móvil",
+    "adminAlt": "El panel de gestión de Espace Jannat"
   },
   "deliveredTitle": "Resuelto de principio a fin",
   "delivered": [
@@ -148,16 +148,17 @@
       "text": "Cada producto, con su precio."
     },
     {
-      "title": "La web completa",
-      "text": "Hecha desde la primera página, lista para móvil."
+      "title": "Un back-end real",
+      "text": "Hecho para gestionar la carta, no solo mostrarla."
     },
     {
-      "title": "La gestionan ellos",
-      "text": "Cambian la carta sin llamarnos."
+      "title": "Su propio panel",
+      "text": "Precios, fotos, platos agotados y cuentas del equipo."
     }
   ],
   "startCta": {
     "label": "Crear la mía",
-    "message": "Hola Altio, todavía no tengo web y me gustaría una."
+    "message": "Hola Altio, todavía no tengo web y me gustaría una.",
+    "hoverLabel": "Hablemos ahora"
   }
 }

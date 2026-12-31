@@ -159,11 +159,53 @@
   display: flex;
   justify-content: center;
   margin-top: auto;
-  padding-top: space(2);
+  padding-top: space(4);
+}
 
-  // Only as wide as its words, on every screen.
-  a {
-    width: auto;
+// The main action of the section, shaped like the one in the demo section: full
+// width, with a soft shake every few seconds. On hover it turns green.
+.storiesBigCta.storiesBigCta {
+  width: 100%;
+  min-height: rem(52);
+  animation: storiesNudge 4.5s ease-in-out 2s infinite;
+
+  &:focus-visible {
+    animation: none;
+  }
+
+  @include on-hover {
+    animation: none;
+  }
+}
+
+// Still most of the time; the shake is the last fifth.
+@keyframes storiesNudge {
+  0%,
+  78%,
+  100% {
+    transform: none;
+  }
+
+  82% {
+    transform: translateX(#{rem(-6)}) rotate(-0.5deg);
+  }
+
+  86% {
+    transform: translateX(#{rem(5)}) rotate(0.4deg);
+  }
+
+  90% {
+    transform: translateX(#{rem(-3)}) rotate(-0.25deg);
+  }
+
+  94% {
+    transform: translateX(#{rem(2)}) rotate(0.12deg);
+  }
+}
+
+@include reduced-motion {
+  .storiesBigCta.storiesBigCta {
+    animation: none;
   }
 }
 
@@ -820,32 +862,6 @@
 }
 
 // The shop's own menu manager: each item with an on / off switch.
-.zeroManage {
-  i {
-    display: inline-flex;
-    align-items: center;
-    gap: 1.4cqw;
-    font-size: 0.85em;
-    font-style: normal;
-    color: #097436;
-
-    &::after {
-      content: "";
-      width: 6.4cqw;
-      height: 3.4cqw;
-      border-radius: 99px;
-      background: radial-gradient(circle at calc(100% - 1.7cqw) 50%, #fff 1.3cqw, transparent 1.35cqw) #097436;
-    }
-  }
-
-  .isSoldOut i {
-    color: #8a8178;
-
-    &::after {
-      background: radial-gradient(circle at 1.7cqw 50%, #fff 1.3cqw, transparent 1.35cqw) #b9b0a6;
-    }
-  }
-}
 
 .zeroSiteScene {
   background: linear-gradient(150deg, #f7c95f, #f2b233 55%, #d99a1c);
@@ -903,6 +919,40 @@
   .zeroSceneIsOn & {
     animation: storyRise 1s 0.35s var(--ease-out) backwards;
   }
+}
+
+.zeroAdminScene {
+  background: color(surface-2);
+}
+
+.zeroAdmin {
+  position: absolute;
+  inset: 16% 5% auto;
+  overflow: hidden;
+  border-radius: 1.8cqw;
+  box-shadow: 0 4cqw 7cqw -3cqw rgb(28 22 18 / 55%);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .zeroSceneIsOn & {
+    animation: storyRise 0.9s var(--ease-out) backwards;
+  }
+}
+
+.zeroAdminBadge {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  padding: rem(5) space(3);
+  border-radius: radius(pill);
+  background: var(--color-success-strong);
+  color: color(white);
+  font-size: rem(12);
+  font-weight: 700;
 }
 
 .zeroSteps {

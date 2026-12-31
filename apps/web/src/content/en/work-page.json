@@ -7,23 +7,21 @@
   },
   "filters": {
     "typeLabel": "Filter by type",
-    "statusLabel": "Filter by status",
     "all": "All",
     "websites": "Websites",
     "stores": "Online stores",
     "apps": "Web apps",
     "managed": "Managed",
     "live": "Live",
-    "private": "Private builds"
+    "liveOnly": "Live only"
   },
-  "featuredTag": "Featured",
-  "allProjects": "All projects",
+  "allProjects": "Our demos",
   "noResults": "No project matches this filter yet.",
   "labels": {
     "live": "Live",
-    "privateBuild": "Private build",
-    "privatePreview": "client-only preview",
-    "privateNoLink": "Private project, no public link",
+    "privateBuild": "Demo build",
+    "privatePreview": "demo preview",
+    "privateNoLink": "Demo, no public link yet",
     "viewCase": "View case study →",
     "readCase": "Read the case study →",
     "visit": "Visit",
@@ -74,7 +72,7 @@
       "counter": "{{n}} of {{total}}",
       "hint": "Click the screen to zoom. Scroll to explore.",
       "liveSite": "Live site",
-      "privateNote": "This project is private, so only these screens are public.",
+      "privateNote": "This is a demo without a public link yet, so only these screens are shown.",
       "soonLead": "Screens from the landing page. Open any of them to zoom in and scroll.",
       "soonNote": "Dima is not released yet, so there is no public link."
     },
@@ -83,5 +81,50 @@
       "resultsKicker": "The plan",
       "resultsTitle": "What the first version brings"
     }
-  }
+  },
+  "real": {
+    "listLabel": "Choose a client project",
+    "badge": "Real client project",
+    "facts": {
+      "client": "Business",
+      "work": "What we did",
+      "since": "Online since"
+    },
+    "visit": "Visit the live site",
+    "soon": "Link coming soon",
+    "picture": "Screenshot coming soon",
+    "items": [
+      {
+        "name": "Espace Jannat",
+        "title": "Espace Jannat: website, menu and back office",
+        "text": "A juice and food spot with no presence online. We built its website and menu, plus a real back end so the team can run it: prices, photos, sold-out dishes and staff accounts.",
+        "client": "Juice bar and restaurant, Tangier",
+        "work": "Website, back end and admin",
+        "since": "2026",
+        "url": "restaurant-jannat-demo.vercel.app",
+        "image": "/stories/jannat-card.webp",
+        "slug": "espace-jannat",
+        "features": [
+          "Real back end",
+          "Menu management",
+          "Staff accounts",
+          "Two-step login"
+        ]
+      },
+      {
+        "name": "Client project (placeholder)",
+        "title": "Placeholder: the client’s project goes here",
+        "text": "A short, plain story of what the business needed and what we built for them.",
+        "client": "Type of business",
+        "work": "Website and more",
+        "since": "Month and year",
+        "url": "",
+        "slug": "",
+        "image": "",
+        "features": []
+      }
+    ],
+    "caseLink": "View the case study"
+  },
+  "demosLead": "Sites we designed and built to show what yours could look like."
 }

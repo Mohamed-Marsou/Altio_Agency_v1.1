@@ -14,7 +14,7 @@ type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 
 // Keys whose value is NOT text: ids, links, icon names, flags. They must be identical.
 const TECHNICAL_KEYS = new Set([
-  "id", "key", "slug", "href", "linkHref", "icon", "vibe", "art", "visual", "category", "status", "code", "type", "letter",
+  "id", "key", "slug", "href", "linkHref", "icon", "vibe", "art", "visual", "category", "status", "code", "type", "letter", "image",
 ]);
 
 // English words that are allowed to stay in a translation (brand and tool names).

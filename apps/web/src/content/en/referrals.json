@@ -111,7 +111,7 @@
       "Not sure yet"
     ],
     "submit": "Send on WhatsApp",
-    "note": "This opens WhatsApp with your answers filled in, ready to send.",
+    "note": "This opens WhatsApp with your answers filled in, ready to send. Your answers are also saved so we can reply.",
     "promises": [
       "They agreed to be contacted",
       "We never share details"
@@ -125,11 +125,9 @@
       "rateLimit": "You already sent a few messages. Please wait a few minutes or message us on WhatsApp."
     },
     "messageTemplate": {
-      "intro": "Hi Altio, I would like to refer someone.",
-      "yourName": "My name",
-      "theirName": "Referring",
-      "theirPhone": "Their WhatsApp",
-      "reward": "Preferred reward"
+      "hello": "Hello, my name is {name}",
+      "their": ", I would like to refer {theirName}",
+      "reward": ", and my preferred reward is {reward}"
     },
     "emailFallback": "Prefer email? Send it by email instead",
     "openWhatsapp": "WhatsApp did not open? Tap here",

@@ -9,7 +9,7 @@
 // =============================================================================
 
 // WhatsApp links break when they are very long. Keep the message under this size.
-const MAX_MESSAGE_CHARS = 1400;
+const MAX_MESSAGE_CHARS = 1800;
 const API_TIMEOUT_MS = 8000;
 
 export type LeadKind = "contact" | "free-design" | "referral";
@@ -45,6 +45,14 @@ export type SubmitContext = {
   /** The ready-to-send text (already in the visitor's language). */
   message: string;
 };
+
+/** Opens the chat in a new tab, or in this one when the browser blocks pop-ups. */
+export function openChat(url: string): void {
+  // No "noopener" here: it would make window.open() return null. We cut the link ourselves.
+  const opened = window.open(url, "_blank");
+  if (opened) opened.opener = null;
+  else window.location.assign(url);
+}
 
 /** True once the backend address is configured (NEXT_PUBLIC_API_URL). */
 export const hasApi = Boolean(process.env.NEXT_PUBLIC_API_URL);

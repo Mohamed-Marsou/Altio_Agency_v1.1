@@ -21,12 +21,12 @@
         { "type": "p", "text": "Browsing this website does not send us any personal data. We do not use analytics, advertising or tracking tools. Your device only keeps one setting for us, described in the cookies section." }
       ] },
       { "id": "contact", "title": "When you contact us", "blocks": [
-        { "type": "p", "text": "The contact and free-design forms open WhatsApp with your answers pre-filled. Nothing is saved on our side until you press send in WhatsApp. When you do, we receive your name, number and the details you wrote, and use them only to:" },
+        { "type": "p", "text": "The contact, free-design and referral forms open WhatsApp with your answers pre-filled. When you press send on a form, even with fields missing, we also save a copy of what you typed in a private Google Sheet, so we can reply. We use it only to:" },
         { "type": "ul", "items": ["reply to your message and prepare your free design;", "send you a quote, if you ask for one;", "manage your project, if you become a client."] }
       ] },
       { "id": "cookies", "title": "Cookies and browser storage", "blocks": [
-        { "type": "p", "text": "We do not use cookies for tracking. We store two small preferences in your browser, so the site remembers them on your next visit:" },
-        { "type": "table", "head": ["Name", "Purpose", "Duration"], "rows": [["altio-theme", "Remembers light or dark mode", "Until you clear it"], ["altio-locale", "Remembers your language", "Until you clear it"]] },
+        { "type": "p", "text": "We do not use cookies for tracking. Your browser stores two preferences, and holds a form you send until we have saved it:" },
+        { "type": "table", "head": ["Name", "Purpose", "Duration"], "rows": [["altio-theme", "Remembers light or dark mode", "Until you clear it"], ["altio-locale", "Remembers your language", "Until you clear it"], ["altio-outbox", "Holds a form you sent until it is saved", "Removed once saved, 7 days at most"]] },
         { "type": "p", "text": "These are functional preferences, not personal data, so they do not need a consent banner. If we add analytics later, we will update this page first and ask for your consent where required." }
       ] },
       { "id": "services", "title": "Other services we use", "blocks": [

@@ -3,7 +3,7 @@
 import clsx from "clsx";
 import { ChevronsLeftRight, Laptop, Smartphone } from "lucide-react";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
-import Button from "@/components/ui/Button/Button";
+import MorphButton from "@/components/ui/MorphButton/MorphButton";
 import type { ClientStoriesContent } from "@/lib/content";
 import OldSite from "./OldSite";
 import styles from "./ClientStories.module.scss";
@@ -213,7 +213,7 @@ export default function BeforeAfter({ content, ctaHref }: { content: ClientStori
       </div>
 
       <div className={styles.storiesCta}>
-        <Button href={ctaHref}>{content.rebuildCta.label}</Button>
+        <MorphButton href={ctaHref} label={content.rebuildCta.label} hoverLabel={content.rebuildCta.hoverLabel} fullWidth className={styles.storiesBigCta} />
       </div>
     </div>
   );

@@ -242,5 +242,323 @@
       },
       "wide": true
     }
+  ],
+  "espace-jannat": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home: the house and its menu",
+        "fr": "Accueil : la maison et sa carte",
+        "ar": "الرئيسية: المحل وقائمته",
+        "es": "Inicio: la casa y su carta"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Back office: prices, photos and sold-out dishes",
+        "fr": "Back-office : prix, photos et plats épuisés",
+        "ar": "لوحة التدبير: الأثمنة والصور والأطباق النافدة",
+        "es": "Panel: precios, fotos y platos agotados"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Eight menu worlds, one tap each",
+        "fr": "Huit univers de la carte, à un geste",
+        "ar": "ثمانية أقسام، بلمسة واحدة",
+        "es": "Ocho mundos de la carta, a un toque"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "A dish up close, ordered on WhatsApp",
+        "fr": "Un plat en grand, commandé par WhatsApp",
+        "ar": "الطبق عن قرب، والطلب عبر واتساب",
+        "es": "Un plato de cerca, pedido por WhatsApp"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Back office: phone, hours and links",
+        "fr": "Back-office : téléphone, horaires et liens",
+        "ar": "لوحة التدبير: الهاتف والأوقات والروابط",
+        "es": "Panel: teléfono, horario y enlaces"
+      }
+    },
+    {
+      "file": "06",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Booking a table",
+        "fr": "Réserver une table",
+        "ar": "حجز طاولة",
+        "es": "Reservar una mesa"
+      }
+    },
+    {
+      "file": "07",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Back office: team accounts and roles",
+        "fr": "Back-office : comptes d’équipe et rôles",
+        "ar": "لوحة التدبير: حسابات الفريق والأدوار",
+        "es": "Panel: cuentas del equipo y roles"
+      }
+    },
+    {
+      "file": "08",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Search across the whole menu",
+        "fr": "La recherche dans toute la carte",
+        "ar": "البحث في القائمة كاملة",
+        "es": "Búsqueda en toda la carta"
+      }
+    }
+  ],
+  "riad-dar-nour": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home: arriving at the riad",
+        "fr": "Accueil : l’arrivée au riad",
+        "ar": "الرئيسية: الوصول إلى الرياض",
+        "es": "Inicio: la llegada al riad"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Rooms with filters",
+        "fr": "Les chambres avec filtres",
+        "ar": "الغرف مع التصفية",
+        "es": "Habitaciones con filtros"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "One room in detail",
+        "fr": "Une chambre en détail",
+        "ar": "غرفة بالتفصيل",
+        "es": "Una habitación en detalle"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Dining",
+        "fr": "La table",
+        "ar": "المائدة",
+        "es": "La comida"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Experiences around Marrakech",
+        "fr": "Les expériences autour de Marrakech",
+        "ar": "تجارب في مراكش",
+        "es": "Experiencias en Marrakech"
+      }
+    }
+  ],
+  "wildbloom-flowers": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home",
+        "fr": "L’accueil",
+        "ar": "الرئيسية",
+        "es": "Inicio"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The shop with filters",
+        "fr": "La boutique avec filtres",
+        "ar": "المتجر مع التصفية",
+        "es": "La tienda con filtros"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "A bouquet with sizes and add-ons",
+        "fr": "Un bouquet avec tailles et suppléments",
+        "ar": "بوكيه مع الأحجام والإضافات",
+        "es": "Un ramo con tamaños y extras"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Shopping by occasion",
+        "fr": "Choisir par occasion",
+        "ar": "الاختيار حسب المناسبة",
+        "es": "Comprar por ocasión"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Delivery and time slots",
+        "fr": "Livraison et créneaux",
+        "ar": "التوصيل والأوقات",
+        "es": "Entrega y franjas"
+      }
+    }
+  ],
+  "riva-real-estate": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home with search",
+        "fr": "Accueil avec recherche",
+        "ar": "الرئيسية مع البحث",
+        "es": "Inicio con búsqueda"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "All homes with filters",
+        "fr": "Tous les biens avec filtres",
+        "ar": "كل العقارات مع التصفية",
+        "es": "Todas las casas con filtros"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "One property in detail",
+        "fr": "Un bien en détail",
+        "ar": "عقار بالتفصيل",
+        "es": "Una casa en detalle"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The Tangier city guide",
+        "fr": "Le guide de Tanger",
+        "ar": "دليل طنجة",
+        "es": "La guía de Tánger"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Tell us what you need",
+        "fr": "La demande de recherche",
+        "ar": "طلب البحث",
+        "es": "Cuéntanos qué buscas"
+      }
+    }
+  ],
+  "idrissi-dental": [
+    {
+      "file": "01",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Home",
+        "fr": "L’accueil",
+        "ar": "الرئيسية",
+        "es": "Inicio"
+      }
+    },
+    {
+      "file": "02",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "All care, explained",
+        "fr": "Tous les soins, expliqués",
+        "ar": "كل العلاجات مع الشرح",
+        "es": "Los tratamientos explicados"
+      }
+    },
+    {
+      "file": "03",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Booking, step by step",
+        "fr": "Réserver, étape par étape",
+        "ar": "الحجز خطوة بخطوة",
+        "es": "Reservar paso a paso"
+      }
+    },
+    {
+      "file": "04",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "The team",
+        "fr": "L’équipe",
+        "ar": "الفريق",
+        "es": "El equipo"
+      }
+    },
+    {
+      "file": "05",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Your first visit",
+        "fr": "La première visite",
+        "ar": "الزيارة الأولى",
+        "es": "La primera visita"
+      }
+    }
   ]
 }

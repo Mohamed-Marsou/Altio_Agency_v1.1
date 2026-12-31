@@ -2,7 +2,10 @@
 
 import clsx from "clsx";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
-import { primaryEmail, withRef } from "@/lib/contacts";
+import { fillGaps, leadMessage } from "@/lib/forms/message";
+import { captureLead, newLeadId } from "@/lib/leads/capture";
+import { openChat } from "@/lib/forms/submit";
+import { primaryEmail } from "@/lib/contacts";
 import type { ContactContent } from "@/lib/content";
 import { contactSchema, fieldErrors } from "@/lib/forms/schemas";
 import { HONEYPOT_FIELD, checkSpam, getSessionStorage, readRecent, recordSend } from "@/lib/forms/spam";
@@ -37,6 +40,7 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
   const baseId = useId();
   const locale = useLocale();
   const startedAt = useRef(0);
+  const leadId = useRef("");
   const [need, setNeed] = useState("");
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<FormStatus>({ kind: "idle" });
@@ -54,7 +58,10 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
 
     const now = Date.now();
     const storage = getSessionStorage();
-    const verdict = checkSpam({
+    // The anti-spam checks protect a server. Without one the visitor still has to
+    // press send in WhatsApp, so nothing may stand in the way (browser autofill
+    // used to fill the hidden trap field and the button then did nothing).
+    const verdict = !hasApi ? "ok" : checkSpam({
       honeypot: text(HONEYPOT_FIELD),
       startedAt: startedAt.current,
       now,
@@ -69,6 +76,23 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
       need,
       details: text("message"),
     });
+    // A copy of whatever was typed, finished or not. It runs on its own: nothing
+    // below waits for it or depends on it.
+    if ([text("name"), text("phone"), text("business"), text("message")].some((v) => v.trim())) {
+      captureLead({
+        id: (leadId.current ||= newLeadId()),
+        kind: "lead",
+        form: showMessage ? "contact" : "free-design",
+        status: parsed.success ? "sent" : "incomplete",
+        name: text("name"),
+        phone: text("phone"),
+        business: text("business"),
+        need,
+        details: text("message"),
+        page: window.location.pathname,
+        language: locale,
+      });
+    }
     if (!parsed.success) {
       setErrors(fieldErrors(parsed.error));
       setStatus({ kind: "idle" });
@@ -82,17 +106,17 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
 
     const value = parsed.data;
     const t = form.messageTemplate;
-    const message = [
-      t.intro,
-      `${t.name}: ${value.name}`,
-      value.business && `${t.business}: ${value.business}`,
-      `${t.need}: ${value.need}`,
-      value.details && `${t.details}: ${value.details}`,
-    ]
-      .filter(Boolean)
-      .join("\n");
+    const message = leadMessage(
+      form.emailSubject,
+      [
+        fillGaps(t.hello, { name: value.name }),
+        value.business && fillGaps(t.business, { business: value.business }),
+        fillGaps(t.need, { need: value.need }),
+      ],
+      value.details,
+    );
 
-    const context: SubmitContext = { whatsappNumber, email: primaryEmail.address, subject: form.emailSubject, message: withRef(message, showMessage ? "contact-form" : "free-design-form") };
+    const context: SubmitContext = { whatsappNumber, email: primaryEmail.address, subject: form.emailSubject, message: message };
     const result: SubmitResult = hasApi
       ? await submitLead(
           {
@@ -107,9 +131,7 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
 
     recordSend(storage, now);
     if (result.channel === "whatsapp") {
-      // No "noopener" here: it would make window.open() return null. We cut the link ourselves.
-      const opened = window.open(result.url, "_blank");
-      if (opened) opened.opener = null;
+      openChat(result.url);
       setStatus({ kind: "sent", whatsappUrl: result.url, emailUrl: result.emailUrl });
     } else {
       // The server has it: these links are only there to chat as well.
@@ -117,6 +139,7 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
       if (links.channel === "whatsapp") setStatus({ kind: "sent", whatsappUrl: links.url, emailUrl: links.emailUrl });
     }
     formElement.reset();
+    leadId.current = ""; // the next message is a new lead
     setNeed("");
   };
 
@@ -136,7 +159,7 @@ export default function ContactForm({ form, whatsappNumber, showMessage = true }
     <form className={styles.contactForm} onSubmit={onSubmit} noValidate>
       <h2 className={styles.contactFormTitle}>{form.title}</h2>
       <p className={styles.contactFormSubtitle}>{form.subtitle}</p>
-      <Honeypot />
+      {hasApi && <Honeypot />}
 
       <div className={styles.contactFormRow}>
         <label className={styles.contactFormField}>

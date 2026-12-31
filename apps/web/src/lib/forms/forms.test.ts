@@ -170,7 +170,7 @@ describe("sending", () => {
 
   it("cuts a very long message so the link still opens", () => {
     const long = "a".repeat(5000);
-    expect(limitMessage(long).length).toBeLessThanOrEqual(1400);
+    expect(limitMessage(long).length).toBeLessThanOrEqual(1800);
     expect(limitMessage(long).endsWith("…")).toBe(true);
     expect(limitMessage("short")).toBe("short");
   });

@@ -61,18 +61,16 @@
       "tooFast": "Please check your answers once more, then send again.",
       "rateLimit": "You already sent a few messages. Please wait a few minutes or message us on WhatsApp."
     },
-    "note": "This opens WhatsApp with your answers filled in, ready to send.",
+    "note": "This opens WhatsApp with your answers filled in, ready to send. Your answers are also saved so we can reply.",
     "promises": [
       "Design in 48 hours",
       "No payment before you see it",
       "We never share your details"
     ],
     "messageTemplate": {
-      "intro": "Hi Altio, I would like a free design.",
-      "name": "Name",
-      "business": "Business",
-      "need": "I need",
-      "details": "About it"
+      "hello": "Hello, my name is {name}, I would like a free design",
+      "business": " for my business {business}",
+      "need": ", and the service I need is {need}"
     },
     "emailFallback": "Prefer email? Send it by email instead",
     "openWhatsapp": "WhatsApp did not open? Tap here",
