@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { dictionaries } from "@/content";
@@ -22,16 +22,9 @@ describe("ContactForm", () => {
     vi.useRealTimers();
   });
 
-  // The form refuses to send in the first 3 seconds, so the tests move the clock forward.
-  const waitedEnough = () => {
-    const start = Date.now();
-    vi.spyOn(Date, "now").mockReturnValue(start + 5000);
-  };
-
   it("shows every error in French and sends nothing when the form is empty", async () => {
     const user = userEvent.setup();
     render(<ContactForm form={form} whatsappNumber="212612345678" />);
-    waitedEnough();
 
     await user.click(screen.getByRole("button", { name: form.submit }));
 
@@ -44,7 +37,6 @@ describe("ContactForm", () => {
   it("marks the bad fields for screen readers and focuses the first one", async () => {
     const user = userEvent.setup();
     render(<ContactForm form={form} whatsappNumber="212612345678" />);
-    waitedEnough();
 
     await user.click(screen.getByRole("button", { name: form.submit }));
 
@@ -56,7 +48,6 @@ describe("ContactForm", () => {
   it("opens WhatsApp with the answers written in the visitor language", async () => {
     const user = userEvent.setup();
     render(<ContactForm form={form} whatsappNumber="212612345678" />);
-    waitedEnough();
 
     await user.type(screen.getByLabelText(form.fields.name.label), "Sara Benali");
     await user.type(screen.getByLabelText(form.fields.phone.label), "06 12 34 56 78");
@@ -67,7 +58,10 @@ describe("ContactForm", () => {
     const url = String(open.mock.calls[0]![0]);
     expect(url.startsWith("https://wa.me/212612345678?text=")).toBe(true);
     const message = decodeURIComponent(url.split("text=")[1]!);
-    expect(message).toContain(form.messageTemplate.intro);
+    expect(message.startsWith(`${form.emailSubject}\n\n`)).toBe(true);
+    expect(message).not.toContain("06 12");
+    // No free text here (nothing typed), so the sentence ends with a full stop.
+    expect(message.endsWith(`${form.needs[0]!}.`)).toBe(true);
     expect(message).toContain("Sara Benali");
     expect(message).toContain(form.needs[0]!);
 
@@ -77,37 +71,49 @@ describe("ContactForm", () => {
     expect(screen.getByRole("link", { name: form.emailFallback }).getAttribute("href")).toMatch(/^mailto:/);
   });
 
-  it("ignores a robot that fills the hidden field", async () => {
+  // Without a server nothing may block a real visitor: no hidden trap that a
+  // browser's autofill could fill, no minimum time, no limit.
+  it("sends right away, again and again, with no hidden field", async () => {
     const user = userEvent.setup();
     const { container } = render(<ContactForm form={form} whatsappNumber="212612345678" />);
-    waitedEnough();
+    expect(container.querySelector('input[name="company_site"]')).toBeNull();
 
-    await user.type(screen.getByLabelText(form.fields.name.label), "Bot");
-    await user.type(screen.getByLabelText(form.fields.phone.label), "0612345678");
-    await user.click(screen.getByRole("button", { name: form.needs[0]! }));
-    const trap = container.querySelector<HTMLInputElement>('input[name="company_site"]')!;
-    // A person cannot click it (pointer-events: none), but a robot fills it without clicking.
-    fireEvent.change(trap, { target: { value: "http://spam" } });
-    await user.click(screen.getByRole("button", { name: form.submit }));
-
-    expect(open).not.toHaveBeenCalled();
-    expect(screen.queryByText(form.sent)).not.toBeInTheDocument();
+    for (let i = 1; i <= 4; i += 1) {
+      await user.clear(screen.getByLabelText(form.fields.name.label));
+      await user.type(screen.getByLabelText(form.fields.name.label), "Sara");
+      await user.clear(screen.getByLabelText(form.fields.phone.label));
+      await user.type(screen.getByLabelText(form.fields.phone.label), "0612345678");
+      await user.click(screen.getByRole("button", { name: form.needs[0]! }));
+      await user.click(screen.getByRole("button", { name: form.submit }));
+      await waitFor(() => expect(open).toHaveBeenCalledTimes(i));
+    }
   });
 
-  it("asks to check again when the form is sent too fast", async () => {
+  it("saves unfinished answers, and a failing save never stops WhatsApp", async () => {
+    vi.stubEnv("NEXT_PUBLIC_LEADS_URL", "https://script.google.com/macros/s/test/exec");
+    const send = vi.fn(async (): Promise<Response> => {
+      throw new TypeError("offline");
+    });
+    vi.stubGlobal("fetch", send);
     const user = userEvent.setup();
     render(<ContactForm form={form} whatsappNumber="212612345678" />);
+    const saved = () => JSON.parse(String((send.mock.calls.at(-1) as unknown as [string, RequestInit])[1].body));
 
-    await user.type(screen.getByLabelText(form.fields.name.label), "Sara");
     await user.type(screen.getByLabelText(form.fields.phone.label), "0612345678");
+    await user.click(screen.getByRole("button", { name: form.submit }));
+    expect(saved()).toMatchObject({ status: "incomplete", phone: "0612345678" });
+    expect(open).not.toHaveBeenCalled();
+
+    await user.type(screen.getByRole("textbox", { name: new RegExp(form.fields.name.label) }), "Sara");
     await user.click(screen.getByRole("button", { name: form.needs[0]! }));
     await user.click(screen.getByRole("button", { name: form.submit }));
-
-    expect(await screen.findByText(form.errors.tooFast)).toBeInTheDocument();
-    expect(open).not.toHaveBeenCalled();
+    await waitFor(() => expect(open).toHaveBeenCalledTimes(1));
+    expect(saved()).toMatchObject({ status: "sent", name: "Sara" });
+    window.localStorage.clear();
+    vi.unstubAllEnvs();
   });
 
-  it("keeps the phone field left to right (also in Arabic)", () => {
+  it("keeps the phone field left to right left to right (also in Arabic)", () => {
     render(<ContactForm form={form} whatsappNumber="212612345678" />);
     expect(screen.getByLabelText(form.fields.phone.label)).toHaveAttribute("dir", "ltr");
   });

@@ -438,23 +438,23 @@
     "featured": false,
     "status": "live",
     "url": "restaurant-jannat-demo.vercel.app",
-    "category": "websites",
+    "category": "apps",
     "tag": "Carta de restaurante",
-    "title": "Espace Jannat, toda la carta en línea",
+    "title": "Espace Jannat: web, carta y panel de gestión",
     "featuredTitle": "",
     "teaser": "Un local de zumos y comida en Tánger con una carta larga que se puede buscar desde el móvil.",
-    "result": "La carta completa, con buscador",
+    "result": "Back-end real · Gestión de la carta",
     "stats": [],
     "case": {
       "heroTitle": "Espace Jannat,",
       "heroAccent": "una carta larga, fácil de leer.",
-      "heroLead": "Zumos, desayunos, crepes y comida callejera. La web deja cada plato y su precio a una búsqueda.",
-      "liveSince": "Versión de demostración",
+      "heroLead": "Más que una carta en línea: una web para los clientes y un panel protegido para el equipo, sobre un back-end real.",
+      "liveSince": "En línea",
       "facts": {
         "client": "Bar de zumos y restaurante, Tánger",
-        "service": "Web y carta digital",
+        "service": "Web, back-end y panel",
         "timeline": "2026",
-        "stack": "Next.js"
+        "stack": "Next.js · Node.js"
       },
       "problem": {
         "title": "Una carta grande, difícil de compartir",
@@ -489,10 +489,25 @@
         {
           "when": "Paso 4",
           "title": "Listo",
-          "text": "En línea como demostración pública."
+          "text": "En línea para los clientes."
         }
       ],
       "built": [
+        {
+          "title": "Un panel para la carta",
+          "text": "Cambiar precios y fotos, marcar un plato agotado, añadir u ocultar categorías.",
+          "visual": "admin"
+        },
+        {
+          "title": "Cuentas del equipo",
+          "text": "Roles de propietario y equipo, con acceso en dos pasos.",
+          "visual": "admin"
+        },
+        {
+          "title": "Registro de actividad",
+          "text": "Quién cambió qué y cuándo.",
+          "visual": "report"
+        },
         {
           "title": "Una carta por categorías",
           "text": "Zumos, desayunos, crepes y más, con fotos y precios.",
@@ -502,11 +517,6 @@
           "title": "El restaurante a un toque",
           "text": "Un botón de WhatsApp y petición de mesa desde cualquier página.",
           "visual": "whatsapp"
-        },
-        {
-          "title": "Una carta que edita el dueño",
-          "text": "Un panel privado para precios y platos, listo para un servidor fijo.",
-          "visual": "admin"
         }
       ],
       "compare": {
@@ -543,17 +553,17 @@
         {
           "value": "✓",
           "label": "Carta en línea",
-          "note": "Incluido en esta demo"
+          "note": "En la web publicada"
         },
         {
           "value": "✓",
           "label": "Buscar un plato",
-          "note": "Incluido en esta demo"
+          "note": "En la web publicada"
         },
         {
           "value": "✓",
           "label": "Pedir mesa",
-          "note": "Incluido en esta demo"
+          "note": "En la web publicada"
         }
       ],
       "quote": {

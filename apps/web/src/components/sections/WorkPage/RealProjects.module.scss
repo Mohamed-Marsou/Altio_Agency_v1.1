@@ -1,0 +1,212 @@
+@use "abstracts" as *;
+
+// The card of our real client work. The green accent and the "verified" badge
+// set it apart from the demos listed below.
+.realCard {
+  @include flex-col(space(6));
+  padding: space(4);
+  border: 2px solid color(success);
+  border-radius: rem(30);
+  background: color(surface);
+  box-shadow: 0 #{rem(24)} #{rem(60)} #{rem(-36)} color-mix(in srgb, #{color(success)} 60%, transparent);
+
+  @include mq(lg) {
+    padding: rem(32);
+  }
+}
+
+.realTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: space(3);
+
+  button {
+    @include reset-button;
+    @include focus-ring;
+    position: relative;
+    flex: 1 1 rem(180);
+    overflow: hidden;
+    padding: space(3) space(4);
+    border: 1px solid color(border);
+    border-radius: radius(md);
+    color: color(muted);
+    font-size: rem(14);
+    font-weight: 600;
+    text-align: start;
+
+    &[aria-pressed="true"] {
+      border-color: color(success);
+      color: color(text);
+    }
+  }
+
+  i {
+    position: absolute;
+    inset: auto 0 0;
+    height: rem(3);
+    background: color(success);
+    transform: scaleX(var(--p, 0));
+    transform-origin: left;
+
+    :global([dir="rtl"]) & {
+      transform-origin: right;
+    }
+  }
+}
+
+.realBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: space(8);
+  align-items: center;
+  animation: realIn 0.6s var(--ease-out);
+
+  @include mq(lg) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: space(12);
+  }
+}
+
+.realText {
+  @include flex-col(space(4), flex-start);
+
+  h2 {
+    @include text(display-3);
+  }
+
+  p {
+    color: color(muted);
+  }
+
+  dl {
+    @include flex-col(space(2));
+    width: 100%;
+    margin: 0;
+
+    div {
+      @include flex-between(center, space(3));
+      padding-bottom: space(2);
+      border-bottom: 1px solid color(border);
+      font-size: rem(14);
+    }
+
+    dt {
+      color: color(muted);
+    }
+
+    dd {
+      margin: 0;
+      font-weight: 700;
+      text-align: end;
+    }
+  }
+}
+
+.realBadge {
+  @include flex(row, flex-start, center, space(2));
+  padding: rem(6) space(3);
+  border-radius: radius(pill);
+  background: var(--color-success-strong);
+  color: color(white);
+  font-size: rem(13);
+  font-weight: 700;
+}
+
+.realVisit {
+  @include button-base;
+  @include button-size(large);
+  gap: space(2);
+  background: var(--color-success-strong);
+  color: color(white);
+  text-decoration: none;
+}
+
+.realSoon {
+  padding: space(3) space(4);
+  border: 1px dashed color(border);
+  border-radius: radius(pill);
+  color: color(muted);
+  font-size: rem(14);
+}
+
+.realFeatures {
+  @include reset-list;
+  @include flex-wrap-row(space(2));
+
+  li {
+    @include flex(row, flex-start, center, space(2));
+    padding: rem(6) space(3);
+    border: 1px solid color(success);
+    border-radius: radius(pill);
+    font-size: rem(13);
+    font-weight: 700;
+  }
+
+  svg {
+    color: color(success);
+  }
+}
+
+.realActions {
+  @include flex(row, flex-start, center, space(4), wrap);
+}
+
+.realCase {
+  @include focus-ring;
+  font-size: rem(14);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: rem(4);
+}
+
+.realPicture {
+  @include flex-col(0);
+  overflow: hidden;
+  aspect-ratio: 16 / 11;
+  border: 1px solid color(border);
+  border-radius: rem(18);
+  background: color(surface-2);
+
+  img {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+
+.realBar {
+  display: flex;
+  gap: rem(6);
+  padding: space(3);
+  border-bottom: 1px solid color(border);
+
+  i {
+    width: rem(9);
+    height: rem(9);
+    border-radius: 50%;
+    background: color(border);
+  }
+}
+
+.realEmpty {
+  @include flex-col(space(3), center);
+  flex: 1;
+  justify-content: center;
+  color: color(muted);
+  font-size: rem(14);
+}
+
+@keyframes realIn {
+  from {
+    opacity: 0;
+    transform: translateY(#{rem(12)});
+  }
+}
+
+@include reduced-motion {
+  .realBody {
+    animation: none;
+  }
+}

@@ -8,6 +8,8 @@ export default defineConfig({
   resolve: { alias: { "@": path.resolve(__dirname, "src") } },
   test: {
     environment: "jsdom",
+    // Tests must never write to the real lead sheet: any other value switches saving off.
+    env: { NEXT_PUBLIC_LEADS_URL: "off" },
     globals: true,
     css: { modules: { classNameStrategy: "non-scoped" } },
     setupFiles: ["./vitest.setup.ts"],

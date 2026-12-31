@@ -30,10 +30,19 @@ test("every contact link on every page has a real number and a written message",
   expect(bad).toEqual([]);
 });
 
-test("a click adds the page to the reference", async ({ page }) => {
+test("an email link adds the page and opens Gmail on a computer", async ({ page, context, isMobile }) => {
+  await context.route("https://mail.google.com/**", (route) => route.fulfill({ body: "gmail" }));
   await page.goto("/en/services/");
   const link = page.locator('footer a[href^="mailto:"]');
+  // Phones keep the mail app: stop the browser from leaving the page there.
   await link.evaluate((a) => a.addEventListener("click", (event) => event.preventDefault()));
+  const popup = isMobile ? null : context.waitForEvent("page");
   await link.click();
   expect(decodeURIComponent((await link.getAttribute("href")) ?? "")).toContain("Ref: footer-email · /en/services/");
+  if (popup) {
+    const gmail = new URL((await popup).url());
+    expect(gmail.hostname).toBe("mail.google.com");
+    expect(gmail.searchParams.get("to")).toBe(emails[0]);
+    expect(gmail.searchParams.get("body")).toContain("Ref: footer-email");
+  }
 });

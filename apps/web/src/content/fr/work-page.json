@@ -7,17 +7,15 @@
   },
   "filters": {
     "typeLabel": "Filtrer par type",
-    "statusLabel": "Filtrer par statut",
     "all": "Tous",
     "websites": "Sites web",
     "stores": "Boutiques en ligne",
     "apps": "Applications web",
     "managed": "Gestion complète",
     "live": "En ligne",
-    "private": "Démos"
+    "liveOnly": "En ligne seulement"
   },
-  "featuredTag": "À la une",
-  "allProjects": "Tous les projets",
+  "allProjects": "Nos démos",
   "noResults": "Aucun projet ne correspond à ce filtre pour l’instant.",
   "labels": {
     "live": "En ligne",
@@ -83,5 +81,50 @@
       "resultsKicker": "Le plan",
       "resultsTitle": "Ce qu’apporte la première version"
     }
-  }
+  },
+  "real": {
+    "listLabel": "Choisir un projet client",
+    "badge": "Vrai projet client",
+    "facts": {
+      "client": "Activité",
+      "work": "Ce que nous avons fait",
+      "since": "En ligne depuis"
+    },
+    "visit": "Voir le site en ligne",
+    "soon": "Lien bientôt disponible",
+    "picture": "Capture bientôt disponible",
+    "items": [
+      {
+        "name": "Espace Jannat",
+        "title": "Espace Jannat : site, carte et back-office",
+        "text": "Une adresse de jus et de cuisine sans présence en ligne. Nous avons construit son site et sa carte, avec un vrai back-end pour que l’équipe la gère : prix, photos, plats épuisés et comptes.",
+        "client": "Bar à jus et restaurant, Tanger",
+        "work": "Site, back-end et back-office",
+        "since": "2026",
+        "url": "restaurant-jannat-demo.vercel.app",
+        "image": "/stories/jannat-card.webp",
+        "slug": "espace-jannat",
+        "features": [
+          "Vrai back-end",
+          "Gestion de la carte",
+          "Comptes d’équipe",
+          "Connexion en deux étapes"
+        ]
+      },
+      {
+        "name": "Projet client (provisoire)",
+        "title": "Provisoire : le projet du client viendra ici",
+        "text": "Un récit court et simple de ce dont l’entreprise avait besoin et de ce que nous avons construit.",
+        "client": "Type d’activité",
+        "work": "Site web et plus",
+        "since": "Mois et année",
+        "url": "",
+        "slug": "",
+        "image": "",
+        "features": []
+      }
+    ],
+    "caseLink": "Voir l’étude de cas"
+  },
+  "demosLead": "Des sites que nous avons conçus pour montrer à quoi le vôtre pourrait ressembler."
 }

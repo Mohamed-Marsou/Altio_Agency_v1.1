@@ -438,23 +438,23 @@
     "featured": false,
     "status": "live",
     "url": "restaurant-jannat-demo.vercel.app",
-    "category": "websites",
+    "category": "apps",
     "tag": "Restaurant menu",
-    "title": "Espace Jannat, the whole menu online",
+    "title": "Espace Jannat: website, menu and back office",
     "featuredTitle": "",
     "teaser": "A juice and food spot in Tangier with a long menu that guests can search on their phone.",
-    "result": "The full menu, searchable",
+    "result": "Real back end · Menu management",
     "stats": [],
     "case": {
       "heroTitle": "Espace Jannat,",
       "heroAccent": "a long menu that reads easily.",
-      "heroLead": "Juices, breakfasts, crêpes and street food. The site puts every dish and price one search away.",
-      "liveSince": "Demo build",
+      "heroLead": "More than a menu page: a public site for guests and a protected back office for the team, on a real back end.",
+      "liveSince": "Live",
       "facts": {
         "client": "Juice bar and restaurant, Tangier",
-        "service": "Website and digital menu",
+        "service": "Website, back end and admin",
         "timeline": "2026",
-        "stack": "Next.js"
+        "stack": "Next.js · Node.js"
       },
       "problem": {
         "title": "A big menu, hard to share",
@@ -489,10 +489,25 @@
         {
           "when": "Step 4",
           "title": "Ready",
-          "text": "Online as a public demo."
+          "text": "Online for guests."
         }
       ],
       "built": [
+        {
+          "title": "A back office for the menu",
+          "text": "Change prices and photos, mark a dish sold out, add or hide categories.",
+          "visual": "admin"
+        },
+        {
+          "title": "Team accounts",
+          "text": "Owner and staff roles, with two-step sign-in.",
+          "visual": "admin"
+        },
+        {
+          "title": "Activity log",
+          "text": "Who changed what, and when.",
+          "visual": "report"
+        },
         {
           "title": "A menu by category",
           "text": "Juices, breakfasts, crêpes and more, each with photos and prices.",
@@ -502,11 +517,6 @@
           "title": "One tap to the restaurant",
           "text": "A WhatsApp button and a table request from any page.",
           "visual": "whatsapp"
-        },
-        {
-          "title": "A menu the owner can edit",
-          "text": "A private admin for prices and dishes, ready for a permanent server.",
-          "visual": "admin"
         }
       ],
       "compare": {
@@ -543,17 +553,17 @@
         {
           "value": "✓",
           "label": "Menu online",
-          "note": "Included in this demo"
+          "note": "Part of the live site"
         },
         {
           "value": "✓",
           "label": "Search a dish",
-          "note": "Included in this demo"
+          "note": "Part of the live site"
         },
         {
           "value": "✓",
           "label": "Table request",
-          "note": "Included in this demo"
+          "note": "Part of the live site"
         }
       ],
       "quote": {

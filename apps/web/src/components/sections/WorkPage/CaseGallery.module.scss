@@ -14,7 +14,7 @@
 
 .galleryContent {
   @include container;
-  @include flex-col(space(10));
+  @include flex-col(space(12));
 }
 
 // ---- Heading + visit card ------------------------------------------------------------------
@@ -62,7 +62,7 @@
 
 // The live address as a big, obviously clickable card.
 .galleryVisit {
-  @include flex(row, space-between, center, space(5));
+  @include flex(row, space-between, center, space(4));
   @include focus-ring;
   flex-shrink: 0;
   min-width: min(100%, rem(340));
@@ -129,7 +129,7 @@
   @include reset-list;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: rem(22);
+  gap: space(8) rem(22);
 
   @include mq(md) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -256,7 +256,7 @@
 .galleryMoreWrap {
   display: grid;
   grid-template-rows: 0fr;
-  margin-top: calc(#{space(10)} * -1);
+  margin-top: calc(#{space(12)} * -1); // cancels the gap while closed
   transition:
     grid-template-rows 0.7s var(--ease-out),
     margin-top 0.7s var(--ease-out);

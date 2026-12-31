@@ -260,10 +260,10 @@
       "width": 1440,
       "height": 1600,
       "caption": {
-        "en": "The menu with search and categories",
-        "fr": "La carte avec recherche et catégories",
-        "ar": "القائمة مع البحث والأقسام",
-        "es": "La carta con buscador y categorías"
+        "en": "Back office: prices, photos and sold-out dishes",
+        "fr": "Back-office : prix, photos et plats épuisés",
+        "ar": "لوحة التدبير: الأثمنة والصور والأطباق النافدة",
+        "es": "Panel: precios, fotos y platos agotados"
       }
     },
     {
@@ -271,10 +271,10 @@
       "width": 1440,
       "height": 1600,
       "caption": {
-        "en": "Breakfast formulas with prices",
-        "fr": "Les formules du petit-déjeuner avec prix",
-        "ar": "وجبات الفطور مع الأثمنة",
-        "es": "Desayunos con precios"
+        "en": "Eight menu worlds, one tap each",
+        "fr": "Huit univers de la carte, à un geste",
+        "ar": "ثمانية أقسام، بلمسة واحدة",
+        "es": "Ocho mundos de la carta, a un toque"
       }
     },
     {
@@ -282,10 +282,10 @@
       "width": 1440,
       "height": 1600,
       "caption": {
-        "en": "The house speciality, Za3za3",
-        "fr": "La spécialité de la maison, le za3za3",
-        "ar": "تخصص المحل، زعزع",
-        "es": "La especialidad de la casa, za3za3"
+        "en": "A dish up close, ordered on WhatsApp",
+        "fr": "Un plat en grand, commandé par WhatsApp",
+        "ar": "الطبق عن قرب، والطلب عبر واتساب",
+        "es": "Un plato de cerca, pedido por WhatsApp"
       }
     },
     {
@@ -293,10 +293,43 @@
       "width": 1440,
       "height": 1600,
       "caption": {
-        "en": "Desserts",
-        "fr": "Les desserts",
-        "ar": "التحليات",
-        "es": "Los postres"
+        "en": "Back office: phone, hours and links",
+        "fr": "Back-office : téléphone, horaires et liens",
+        "ar": "لوحة التدبير: الهاتف والأوقات والروابط",
+        "es": "Panel: teléfono, horario y enlaces"
+      }
+    },
+    {
+      "file": "06",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Booking a table",
+        "fr": "Réserver une table",
+        "ar": "حجز طاولة",
+        "es": "Reservar una mesa"
+      }
+    },
+    {
+      "file": "07",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Back office: team accounts and roles",
+        "fr": "Back-office : comptes d’équipe et rôles",
+        "ar": "لوحة التدبير: حسابات الفريق والأدوار",
+        "es": "Panel: cuentas del equipo y roles"
+      }
+    },
+    {
+      "file": "08",
+      "width": 1440,
+      "height": 1600,
+      "caption": {
+        "en": "Search across the whole menu",
+        "fr": "La recherche dans toute la carte",
+        "ar": "البحث في القائمة كاملة",
+        "es": "Búsqueda en toda la carta"
       }
     }
   ],

@@ -96,7 +96,8 @@
   ],
   "rebuildCta": {
     "label": "Rebuild my website",
-    "message": "Hi Altio, my website needs a rebuild."
+    "message": "Hi Altio, my website needs a rebuild.",
+    "hoverLabel": "Chat with us now"
   },
   "zero": {
     "steps": [
@@ -111,31 +112,30 @@
       "No online menu",
       "Hard to find"
     ],
-    "startText": "A coffee shop that was working well, with no presence online.",
+    "startText": "Espace Jannat in Tangier was working well, with no presence online.",
     "menuTitle": "The menu",
     "menu": [
       {
-        "name": "Espresso",
-        "price": "12 DH"
+        "name": "Orange juice",
+        "price": "15 DH"
       },
       {
-        "name": "Iced latte",
-        "price": "22 DH"
+        "name": "Banana juice",
+        "price": "18 DH"
       },
       {
-        "name": "Croissant",
+        "name": "Carrot juice",
         "price": "18 DH"
       },
       {
         "name": "Fresh juice",
-        "price": "25 DH"
+        "price": "20 DH"
       }
     ],
-    "manageTitle": "Managed by the shop",
-    "available": "Available",
-    "soldOut": "Sold out",
-    "siteAlt": "The coffee shop website",
-    "phoneAlt": "The same website on a phone"
+    "manageTitle": "Real back office",
+    "siteAlt": "The Espace Jannat website",
+    "phoneAlt": "Espace Jannat on a phone",
+    "adminAlt": "The back office of Espace Jannat"
   },
   "deliveredTitle": "Taken care of, end to end",
   "delivered": [
@@ -148,16 +148,17 @@
       "text": "Every item, with its price."
     },
     {
-      "title": "The whole website",
-      "text": "Built from the first page, ready for phones."
+      "title": "A real back end",
+      "text": "Built to run the menu, not only to show it."
     },
     {
-      "title": "They manage it themselves",
-      "text": "They update the menu without calling us."
+      "title": "Their own back office",
+      "text": "Prices, photos, sold-out dishes and staff accounts."
     }
   ],
   "startCta": {
     "label": "Make mine",
-    "message": "Hi Altio, I have no website yet and I would like one for my business."
+    "message": "Hi Altio, I have no website yet and I would like one for my business.",
+    "hoverLabel": "Chat with us now"
   }
 }

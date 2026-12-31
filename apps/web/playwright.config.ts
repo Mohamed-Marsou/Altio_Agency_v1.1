@@ -8,7 +8,9 @@ import { defineConfig, devices } from "@playwright/test";
 // On your computer the tests use the Chrome you already have installed. On the CI
 // server Playwright installs its own browser (npx playwright install chromium).
 const isCI = Boolean(process.env.CI);
-const browser = isCI ? {} : { channel: "chrome" as const };
+// The browser cannot reach the real lead sheet: test submissions never become leads.
+const launchOptions = { args: ["--host-resolver-rules=MAP script.google.com 0.0.0.0"] };
+const browser = isCI ? { launchOptions } : { channel: "chrome" as const, launchOptions };
 const adminOnly = process.env.E2E_ADMIN === "1";
 
 const PUBLIC_URL = "http://127.0.0.1:4173";

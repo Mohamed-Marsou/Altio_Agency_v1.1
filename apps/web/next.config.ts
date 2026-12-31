@@ -4,8 +4,15 @@ import type { NextConfig } from "next";
 // Static export is only switched on for the Hostinger build (npm run build:export).
 const isExport = process.env.NEXT_OUTPUT === "export";
 
+// The dashboard has no real login until the backend exists, so it is only part of
+// the site on a developer's computer (`npm run dev`). Its pages are named
+// page.admin.tsx: a production build does not see them. To put it online again,
+// add "admin.tsx" to the production list too.
+const isDev = process.env.NODE_ENV === "development";
+
 const nextConfig: NextConfig = {
   output: isExport ? "export" : undefined,
+  pageExtensions: isDev ? ["tsx", "ts", "admin.tsx"] : ["tsx", "ts"],
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,

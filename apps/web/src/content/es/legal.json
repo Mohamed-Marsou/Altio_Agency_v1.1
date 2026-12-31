@@ -40,7 +40,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Los formularios de contacto y de diseño gratuito abren WhatsApp con tus respuestas ya escritas. No se guarda nada por nuestra parte hasta que pulsas enviar en WhatsApp. Cuando lo haces, recibimos tu nombre, tu número y los datos que escribiste, y los usamos solo para:"
+            "text": "Los formularios de contacto, diseño gratuito y recomendación abren WhatsApp con tus respuestas. Al pulsar enviar en un formulario, aunque falten datos, guardamos también una copia en una hoja privada de Google para poder contestarte. Solo la usamos para:"
           },
           {
             "type": "ul",
@@ -58,7 +58,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "No usamos cookies de seguimiento. Guardamos dos pequeñas preferencias en tu navegador para que la web las recuerde en tu próxima visita:"
+            "text": "No usamos cookies de seguimiento. Tu navegador guarda dos preferencias y conserva un formulario enviado hasta que lo hayamos guardado:"
           },
           {
             "type": "table",
@@ -69,7 +69,7 @@
                 "Recuerda el modo claro u oscuro",
                 "Hasta que lo borres"
               ],
-              ["altio-locale", "Recuerda tu idioma", "Hasta que lo borres"]
+              ["altio-locale", "Recuerda tu idioma", "Hasta que lo borres"], ["altio-outbox", "Conserva un formulario enviado hasta guardarlo", "Se borra al guardarse, 7 días como máximo"]
             ]
           },
           {

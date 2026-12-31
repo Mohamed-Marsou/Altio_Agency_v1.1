@@ -329,7 +329,7 @@
 // ---- dialog ----------------------------------------------------------------
 .dialog {
   width: min(32rem, calc(100vw - 2rem));
-  padding: space(5);
+  padding: space(6);
   border: 1px solid color(border);
   border-radius: radius(card);
   background: color(surface);

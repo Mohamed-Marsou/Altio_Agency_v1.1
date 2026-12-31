@@ -61,18 +61,16 @@
       "tooFast": "Revisa tus respuestas una vez más y vuelve a enviar.",
       "rateLimit": "Ya has enviado varios mensajes. Espera unos minutos o escríbenos por WhatsApp."
     },
-    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar.",
+    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar. Tus respuestas también se guardan para poder contestarte.",
     "promises": [
       "Diseño en 48 horas",
       "Sin pago antes de que lo veas",
       "Nunca compartimos tus datos"
     ],
     "messageTemplate": {
-      "intro": "Hola Altio, me gustaría un diseño gratuito.",
-      "name": "Nombre",
-      "business": "Negocio",
-      "need": "Necesito",
-      "details": "Sobre ello"
+      "hello": "Hola, me llamo {name}, quisiera un diseño gratuito",
+      "business": " para mi negocio {business}",
+      "need": ", y el servicio que necesito es {need}"
     },
     "emailFallback": "¿Prefieres el correo? Envíalo por correo",
     "openWhatsapp": "¿No se abrió WhatsApp? Toca aquí",

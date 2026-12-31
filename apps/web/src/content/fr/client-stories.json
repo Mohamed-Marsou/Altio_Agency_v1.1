@@ -96,7 +96,8 @@
   ],
   "rebuildCta": {
     "label": "Refaire mon site",
-    "message": "Bonjour Altio, mon site a besoin d’être refait."
+    "message": "Bonjour Altio, mon site a besoin d’être refait.",
+    "hoverLabel": "Parlons-en maintenant"
   },
   "zero": {
     "steps": [
@@ -111,31 +112,30 @@
       "Pas de menu en ligne",
       "Difficile à trouver"
     ],
-    "startText": "Un café qui tournait bien, sans aucune présence en ligne.",
+    "startText": "Espace Jannat, à Tanger, tournait bien sans aucune présence en ligne.",
     "menuTitle": "Le menu",
     "menu": [
       {
-        "name": "Espresso",
-        "price": "12 DH"
+        "name": "Jus d’orange",
+        "price": "15 DH"
       },
       {
-        "name": "Latte glacé",
-        "price": "22 DH"
+        "name": "Jus de banane",
+        "price": "18 DH"
       },
       {
-        "name": "Croissant",
+        "name": "Jus de carotte",
         "price": "18 DH"
       },
       {
         "name": "Jus frais",
-        "price": "25 DH"
+        "price": "20 DH"
       }
     ],
-    "manageTitle": "Géré par le café",
-    "available": "Disponible",
-    "soldOut": "Épuisé",
-    "siteAlt": "Le site du café",
-    "phoneAlt": "Le même site sur téléphone"
+    "manageTitle": "Vrai back-office",
+    "siteAlt": "Le site d’Espace Jannat",
+    "phoneAlt": "Espace Jannat sur téléphone",
+    "adminAlt": "Le back-office d’Espace Jannat"
   },
   "deliveredTitle": "Pris en charge de bout en bout",
   "delivered": [
@@ -148,16 +148,17 @@
       "text": "Chaque article, avec son prix."
     },
     {
-      "title": "Le site complet",
-      "text": "Construit dès la première page, prêt pour mobile."
+      "title": "Un vrai back-end",
+      "text": "Fait pour gérer la carte, pas seulement la montrer."
     },
     {
-      "title": "Ils le gèrent eux-mêmes",
-      "text": "Ils modifient le menu sans nous appeler."
+      "title": "Leur propre back-office",
+      "text": "Prix, photos, plats épuisés et comptes d’équipe."
     }
   ],
   "startCta": {
     "label": "Créer le mien",
-    "message": "Bonjour Altio, je n’ai pas encore de site et j’en voudrais un."
+    "message": "Bonjour Altio, je n’ai pas encore de site et j’en voudrais un.",
+    "hoverLabel": "Parlons-en maintenant"
   }
 }

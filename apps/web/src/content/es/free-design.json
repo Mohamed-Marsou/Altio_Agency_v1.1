@@ -5,7 +5,10 @@
     "accent": "antes de pagar.",
     "lead": "Cuéntanos sobre tu negocio. En 48 horas recibes un diseño de página de inicio a medida, gratis y sin compromiso. ¿Te encanta? Lo construimos. ¿No es lo tuyo? No debes nada.",
     "clockValue": "48 h",
-    "clockText": ["según la complejidad", "sin pago, sin compromiso"]
+    "clockText": [
+      "según la complejidad",
+      "sin pago, sin compromiso"
+    ]
   },
   "form": {
     "title": "Consigue tu diseño gratuito",
@@ -31,7 +34,12 @@
         "placeholder": ""
       }
     },
-    "needs": ["Web de empresa", "Tienda online", "App web", "Aún no lo sé"],
+    "needs": [
+      "Web de empresa",
+      "Tienda online",
+      "App web",
+      "Aún no lo sé"
+    ],
     "submit": "Enviar y recibir mi diseño gratuito",
     "errors": {
       "name": "Escribe tu nombre.",
@@ -41,17 +49,15 @@
       "tooFast": "Revisa tus respuestas una vez más y vuelve a enviar.",
       "rateLimit": "Ya has enviado varios mensajes. Espera unos minutos o escríbenos por WhatsApp."
     },
-    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar.",
+    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar. Tus respuestas también se guardan para poder contestarte.",
     "promises": [
       "Sin pago antes de que lo veas",
       "Nunca compartimos tus datos"
     ],
     "messageTemplate": {
-      "intro": "Hola Altio, me gustaría un diseño gratuito.",
-      "name": "Nombre",
-      "business": "Negocio",
-      "need": "Necesito",
-      "details": "Sobre ello"
+      "hello": "Hola, me llamo {name}, quisiera un diseño gratuito",
+      "business": " para mi negocio {business}",
+      "need": ", y el servicio que necesito es {need}"
     },
     "emailFallback": "¿Prefieres el correo? Envíalo por correo",
     "openWhatsapp": "¿No se abrió WhatsApp? Toca aquí",

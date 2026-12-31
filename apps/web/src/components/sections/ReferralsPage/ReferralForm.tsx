@@ -2,7 +2,10 @@
 
 import clsx from "clsx";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
-import { primaryEmail, withRef } from "@/lib/contacts";
+import { fillGaps, leadMessage } from "@/lib/forms/message";
+import { captureLead, newLeadId } from "@/lib/leads/capture";
+import { openChat } from "@/lib/forms/submit";
+import { primaryEmail } from "@/lib/contacts";
 import type { ReferralsContent } from "@/lib/content";
 import { fieldErrors, referralSchema } from "@/lib/forms/schemas";
 import { HONEYPOT_FIELD, checkSpam, getSessionStorage, readRecent, recordSend } from "@/lib/forms/spam";
@@ -25,6 +28,7 @@ export default function ReferralForm({ form, whatsappNumber }: ReferralFormProps
   const baseId = useId();
   const locale = useLocale();
   const startedAt = useRef(0);
+  const leadId = useRef("");
   const [reward, setReward] = useState(form.rewardOptions[0] ?? "");
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<FormStatus>({ kind: "idle" });
@@ -41,7 +45,8 @@ export default function ReferralForm({ form, whatsappNumber }: ReferralFormProps
 
     const now = Date.now();
     const storage = getSessionStorage();
-    const verdict = checkSpam({ honeypot: text(HONEYPOT_FIELD), startedAt: startedAt.current, now, recent: readRecent(storage, now) });
+    // Only a server needs the anti-spam checks (see ContactForm).
+    const verdict = !hasApi ? "ok" : checkSpam({ honeypot: text(HONEYPOT_FIELD), startedAt: startedAt.current, now, recent: readRecent(storage, now) });
     if (verdict === "honeypot") return;
 
     const parsed = referralSchema(form.errors).safeParse({
@@ -51,6 +56,22 @@ export default function ReferralForm({ form, whatsappNumber }: ReferralFormProps
       theirPhone: text("theirPhone"),
       reward,
     });
+    // Saved on its own, finished or not (see ContactForm).
+    if ([text("yourName"), text("yourPhone"), text("theirName"), text("theirPhone")].some((v) => v.trim())) {
+      captureLead({
+        id: (leadId.current ||= newLeadId()),
+        kind: "lead",
+        form: "referral",
+        status: parsed.success ? "sent" : "incomplete",
+        name: text("yourName"),
+        phone: text("yourPhone"),
+        theirName: text("theirName"),
+        theirPhone: text("theirPhone"),
+        reward,
+        page: window.location.pathname,
+        language: locale,
+      });
+    }
     if (!parsed.success) {
       setErrors(fieldErrors(parsed.error));
       setStatus({ kind: "idle" });
@@ -64,25 +85,21 @@ export default function ReferralForm({ form, whatsappNumber }: ReferralFormProps
 
     const value = parsed.data;
     const t = form.messageTemplate;
-    const message = [
-      t.intro,
-      `${t.yourName}: ${value.yourName} (${value.yourPhone})`,
-      `${t.theirName}: ${value.theirName}`,
-      value.theirPhone && `${t.theirPhone}: ${value.theirPhone}`,
-      `${t.reward}: ${value.reward}`,
-    ]
-      .filter(Boolean)
-      .join("\n");
+    const message = leadMessage(form.emailSubject, [
+      fillGaps(t.hello, { name: value.yourName }),
+      fillGaps(t.their, { theirName: value.theirName }),
+      value.theirPhone && ` (${value.theirPhone})`,
+      fillGaps(t.reward, { reward: value.reward }),
+    ]);
 
-    const context: SubmitContext = { whatsappNumber, email: primaryEmail.address, subject: form.emailSubject, message: withRef(message, "referral-form") };
+    const context: SubmitContext = { whatsappNumber, email: primaryEmail.address, subject: form.emailSubject, message: message };
     const result: SubmitResult = hasApi
       ? await submitLead({ kind: "referral", locale, page: window.location.pathname, fields: { ...value } }, context)
       : whatsappSubmission(context);
 
     recordSend(storage, now);
     if (result.channel === "whatsapp") {
-      const opened = window.open(result.url, "_blank");
-      if (opened) opened.opener = null;
+      openChat(result.url);
       setStatus({ kind: "sent", whatsappUrl: result.url, emailUrl: result.emailUrl });
     } else {
       // The server has it: these links are only there to chat as well.
@@ -90,6 +107,7 @@ export default function ReferralForm({ form, whatsappNumber }: ReferralFormProps
       if (links.channel === "whatsapp") setStatus({ kind: "sent", whatsappUrl: links.url, emailUrl: links.emailUrl });
     }
     formElement.reset();
+    leadId.current = "";
   };
 
   const fieldProps = (key: keyof Errors) => ({
@@ -109,7 +127,7 @@ export default function ReferralForm({ form, whatsappNumber }: ReferralFormProps
     <form className={styles.contactForm} onSubmit={onSubmit} noValidate>
       <h2 className={styles.contactFormTitle}>{form.title}</h2>
       <p className={styles.contactFormSubtitle}>{form.subtitle}</p>
-      <Honeypot />
+      {hasApi && <Honeypot />}
 
       <div className={styles.contactFormRow}>
         <label className={styles.contactFormField}>

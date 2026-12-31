@@ -111,8 +111,11 @@
       "Aún no lo sé"
     ],
     "submit": "Enviar por WhatsApp",
-    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar.",
-    "promises": ["Han aceptado que los contactemos", "Nunca compartimos datos"],
+    "note": "Esto abre WhatsApp con tus respuestas ya escritas, listas para enviar. Tus respuestas también se guardan para poder contestarte.",
+    "promises": [
+      "Han aceptado que los contactemos",
+      "Nunca compartimos datos"
+    ],
     "errors": {
       "yourName": "Escribe tu nombre.",
       "yourPhone": "Escribe un número en el que podamos contactarte por WhatsApp.",
@@ -122,11 +125,9 @@
       "rateLimit": "Ya has enviado varios mensajes. Espera unos minutos o escríbenos por WhatsApp."
     },
     "messageTemplate": {
-      "intro": "Hola Altio, me gustaría recomendar a alguien.",
-      "yourName": "Mi nombre",
-      "theirName": "Recomiendo a",
-      "theirPhone": "Su WhatsApp",
-      "reward": "Recompensa preferida"
+      "hello": "Hola, me llamo {name}",
+      "their": ", quisiera recomendar a {theirName}",
+      "reward": ", y la recompensa que prefiero es {reward}"
     },
     "emailFallback": "¿Prefieres el correo? Envíalo por correo",
     "openWhatsapp": "¿No se abrió WhatsApp? Toca aquí",

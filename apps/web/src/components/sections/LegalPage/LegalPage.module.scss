@@ -221,7 +221,7 @@
 }
 
 .legalAsk {
-  @include flex-between(center, space(5));
+  @include flex-between(center, space(6));
   flex-wrap: wrap;
   padding: rem(24) rem(28);
   border: 1px solid color(border);

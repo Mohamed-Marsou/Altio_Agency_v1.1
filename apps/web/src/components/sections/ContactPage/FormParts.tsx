@@ -38,7 +38,7 @@ export function FormFeedback({ status, labels }: FormStatusProps) {
     );
   }
   return (
-    <div role="status" aria-live="polite" className={styles.contactFormNote}>
+    <div role="status" aria-live="polite" className={styles.contactFormNote} ref={(el) => el?.scrollIntoView?.({ block: "nearest" })}>
       <p>{labels.sent}</p>
       <p>
         <a href={status.whatsappUrl} target="_blank" rel="noopener noreferrer">

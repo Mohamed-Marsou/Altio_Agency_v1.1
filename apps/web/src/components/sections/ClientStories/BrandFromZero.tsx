@@ -3,7 +3,7 @@
 import clsx from "clsx";
 import { Check } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import Button from "@/components/ui/Button/Button";
+import MorphButton from "@/components/ui/MorphButton/MorphButton";
 import type { ClientStoriesContent } from "@/lib/content";
 import styles from "./ClientStories.module.scss";
 
@@ -98,23 +98,20 @@ export default function BrandFromZero({ content, ctaHref, isActive }: BrandFromZ
           <div className={scene(2, styles.zeroSiteScene)} dir="ltr">
             <div className={styles.zeroDesk}>
               {/* eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files */}
-              <img src="/demos/halfway-desktop.webp" width={1200} height={2167} alt={text.siteAlt} loading="lazy" decoding="async" />
+              <img src="/stories/jannat-desktop.webp" width={1200} height={2167} alt={text.siteAlt} loading="lazy" decoding="async" />
             </div>
             <div className={styles.zeroPhone}>
               {/* eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP files */}
-              <img src="/demos/halfway-phone.webp" width={520} height={2933} alt={text.phoneAlt} loading="lazy" decoding="async" />
+              <img src="/stories/jannat-phone.webp" width={520} height={2933} alt={text.phoneAlt} loading="lazy" decoding="async" />
             </div>
           </div>
 
-          <div className={scene(3, styles.zeroMenuScene)}>
-            <div className={clsx(styles.zeroMenu, styles.zeroManage)}>
-              <h4>{text.manageTitle}</h4>
-              {text.menu.map((item, i) => (
-                <div key={item.name} style={order(i)} className={clsx(i === 2 && styles.isSoldOut)}>
-                  <span>{item.name}</span>
-                  <i>{i === 2 ? text.soldOut : text.available}</i>
-                </div>
-              ))}
+          {/* The real back office, as it looks. */}
+          <div className={scene(3, styles.zeroAdminScene)} dir="ltr">
+            <span className={styles.zeroAdminBadge}>{text.manageTitle}</span>
+            <div className={styles.zeroAdmin}>
+              {/* eslint-disable-next-line @next/next/no-img-element -- static export: pre-sized WebP file */}
+              <img src="/stories/jannat-admin.webp" width={1200} height={750} alt={text.adminAlt} loading="lazy" decoding="async" />
             </div>
           </div>
         </div>
@@ -152,7 +149,7 @@ export default function BrandFromZero({ content, ctaHref, isActive }: BrandFromZ
           ))}
         </ul>
         <div className={styles.storiesCta}>
-          <Button href={ctaHref}>{content.startCta.label}</Button>
+          <MorphButton href={ctaHref} label={content.startCta.label} hoverLabel={content.startCta.hoverLabel} fullWidth className={styles.storiesBigCta} />
         </div>
       </div>
     </>

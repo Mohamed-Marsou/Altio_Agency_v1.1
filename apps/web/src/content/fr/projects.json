@@ -438,23 +438,23 @@
     "featured": false,
     "status": "live",
     "url": "restaurant-jannat-demo.vercel.app",
-    "category": "websites",
+    "category": "apps",
     "tag": "Carte de restaurant",
-    "title": "Espace Jannat, toute la carte en ligne",
+    "title": "Espace Jannat : site, carte et back-office",
     "featuredTitle": "",
     "teaser": "Une adresse de jus et de cuisine à Tanger, avec une longue carte que l’on parcourt et fouille sur son téléphone.",
-    "result": "Toute la carte, avec recherche",
+    "result": "Vrai back-end · Gestion de la carte",
     "stats": [],
     "case": {
       "heroTitle": "Espace Jannat,",
       "heroAccent": "une longue carte, facile à lire.",
-      "heroLead": "Jus, petits-déjeuners, crêpes et cuisine de rue. Le site met chaque plat et son prix à une recherche de distance.",
-      "liveSince": "Version de démonstration",
+      "heroLead": "Plus qu’une carte en ligne : un site pour les clients et un back-office protégé pour l’équipe, sur un vrai back-end.",
+      "liveSince": "En ligne",
       "facts": {
         "client": "Bar à jus et restaurant, Tanger",
-        "service": "Site et carte numérique",
+        "service": "Site, back-end et back-office",
         "timeline": "2026",
-        "stack": "Next.js"
+        "stack": "Next.js · Node.js"
       },
       "problem": {
         "title": "Une grande carte, difficile à partager",
@@ -489,10 +489,25 @@
         {
           "when": "Étape 4",
           "title": "Prêt",
-          "text": "En ligne en démonstration publique."
+          "text": "En ligne pour les clients."
         }
       ],
       "built": [
+        {
+          "title": "Un back-office pour la carte",
+          "text": "Changer prix et photos, marquer un plat épuisé, ajouter ou masquer des catégories.",
+          "visual": "admin"
+        },
+        {
+          "title": "Des comptes d’équipe",
+          "text": "Rôles propriétaire et équipe, avec connexion en deux étapes.",
+          "visual": "admin"
+        },
+        {
+          "title": "Journal d’activité",
+          "text": "Qui a changé quoi, et quand.",
+          "visual": "report"
+        },
         {
           "title": "Une carte par catégories",
           "text": "Jus, petits-déjeuners, crêpes et plus, avec photos et prix.",
@@ -502,11 +517,6 @@
           "title": "Le restaurant à un geste",
           "text": "Un bouton WhatsApp et une demande de table depuis chaque page.",
           "visual": "whatsapp"
-        },
-        {
-          "title": "Une carte que le patron modifie",
-          "text": "Un espace privé pour les prix et les plats, prêt pour un serveur permanent.",
-          "visual": "admin"
         }
       ],
       "compare": {
@@ -543,17 +553,17 @@
         {
           "value": "✓",
           "label": "Carte en ligne",
-          "note": "Inclus dans cette démo"
+          "note": "Sur le site en ligne"
         },
         {
           "value": "✓",
           "label": "Chercher un plat",
-          "note": "Inclus dans cette démo"
+          "note": "Sur le site en ligne"
         },
         {
           "value": "✓",
           "label": "Demande de table",
-          "note": "Inclus dans cette démo"
+          "note": "Sur le site en ligne"
         }
       ],
       "quote": {
